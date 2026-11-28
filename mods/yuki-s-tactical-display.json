@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:08:17.833185Z",
+  "generatedAt": "2026-11-28T19:08:03.322155Z",
   "listing": {
     "id": "yuki-s-tactical-display",
     "name": "Yuki's Tactical Display",
@@ -17,6 +17,7 @@
     "sources": [
       "forum"
     ],
+    "onModIndex": true,
     "gameVersion": "0.98a",
     "modVersion": "1.1.3",
     "imageUrl": "https://i.imgur.com/ODhsOr5.png",
@@ -43,7 +44,7 @@
       "required": [
         {
           "name": "MagicLib",
-          "id": "magiclib"
+          "id": "magiclib-2"
         },
         {
           "name": "LunaLib",
@@ -52,7 +53,7 @@
         {
           "name": "LazyLib",
           "id": "lazylib",
-          "via": "MagicLib"
+          "via": "LunaLib"
         }
       ]
     }
@@ -64,7 +65,7 @@
   "aiDescription": "Adds a tactical display widget to the combat UI anchored to the left side of the screen with configurable position. It displays your fleet's assignments, status, flux bars, and CR/PPT visually, with sprites turning red as hull damage is taken. Players can use it to issue orders such as retreat, seek escorts, or search & destroy without entering the command UI.",
   "aiUse": {},
   "rawCategories": [
-    "Standalone Utilities"
+    "Utility mods"
   ],
   "gallery": [
     {
@@ -109,7 +110,7 @@
     "required": [
       {
         "name": "MagicLib",
-        "id": "magiclib"
+        "id": "magiclib-2"
       },
       {
         "name": "LunaLib",
@@ -118,7 +119,7 @@
       {
         "name": "LazyLib",
         "id": "lazylib",
-        "via": "MagicLib"
+        "via": "LunaLib"
       }
     ]
   }
