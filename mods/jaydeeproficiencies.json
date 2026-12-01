@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:08:46.910808Z",
+  "generatedAt": "2026-12-01T07:07:30.762071Z",
   "listing": {
     "id": "jaydeeproficiencies",
     "name": "JaydeeProficiencies",
@@ -35,7 +35,6 @@
     "sourceIsPublic": true,
     "isWorkInProgress": false,
     "addedOn": "2026-10-24",
-    "threadLastPostOn": "2026-10-28",
     "editedOn": "2026-11-20"
   },
   "description": "JaydeeProficiencies\n\nJaydeeProficiencies is a generic Library Mod used by JaydeePiracy and related projects.\n\nFor Players\nEnables the full customisation of the Player Faction and UI color palette in game\n\nRuns a series of validator functions\nValidator functions are run on game load.\n\nAttempts to find broken fighter specs, orbits, systems and other common issues. Logged with the prefix JDP_DEBUG.\nAdds some console commands\n-AddAdmin (Adds administrator, optional starting skill)\n-AddFleet (Generates a fleet of the specified faction and adds all officers, ships and crew to the player fleet)\n-GenerateEvent (Generate an event, includes Abyssal Lights, Abyssal Planets, Slipstream Ambush etc)\n-ListSpecialists (List all active Specialists)\n-LevelSpecialist (Add Proficiency XP to a Specialist)\n\nFor Developers\nContains the Specialist/Proficiency framework\nThe Proficiency framework is a system for creating unique hireable NPC Admins, Officers and AI cores with their own skill trees similar to those of the Player Character.\n\nThese Specialists are managed within a new Core UI tab, which will appear above the Character Tab when a Specialist is available to manage. See JaydeePiracy for example usecases.\n\nExposes several vanilla functions to an API like interface using PatchLib, this currently includes new listeners such as WeaponFired and ExperienceGained, and new mutable stats such as a Pather Interest multiplier for markets.\n\nAdds a new hullmod incompatiblity framework that can be used to create automatically reciprocal incompatibility relationships with a \"data\\config\\JaydeeProficiencies\\HullmodIncompatibilities.csv\". Incompatabilities are loaded and applied automatically.\n\nSeveral other generic utility functions of varying utility.",
@@ -137,7 +136,6 @@
   "supportLinks": [],
   "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=36201.0",
   "releases": [],
-  "threadLastPostOn": "2026-10-28",
   "sameNameMods": [],
   "addons": []
 }

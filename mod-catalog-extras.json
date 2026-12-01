@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T19:08:46.910808Z",
+  "generatedAt": "2026-12-01T07:07:30.762071Z",
   "mods": {
     "outdated-the-thule-legacy": {
       "summary": "MY BROTHERS. WE WERE FORGED IN VICTORY. A VICTORY THAT ENDED THE GREAT WAR AND BROUGHT",
@@ -496,7 +496,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Combat Chatter",
@@ -664,7 +664,7 @@
         "optional": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -1044,7 +1044,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -2058,7 +2058,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -2838,7 +2838,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -3054,7 +3054,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -3436,7 +3436,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Second-in-Command"
           },
           {
@@ -3574,7 +3574,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -3642,8 +3642,17 @@
         ]
       },
       "addedOn": "2026-10-28",
-      "lastReleaseDate": "2026-11-29T00:00:00.000Z",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
+        {
+          "modId": "advanced-modifications",
+          "modName": "Advanced Modifications",
+          "seenOn": "2026-12-01",
+          "oldVersion": "1.4.1",
+          "newVersion": "1.4.3",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "- Hypervelocity Acceleration:\n Current SMod bonus made the hullmod a default choice for SModding, hence it was changed to no longer grant 10% more Projectile damage.\n Smod now increases projectile hit strength by 25% (for armor damage reduction calculation only).\n A recent change made Alpha upgrade influence total damage against armor based on projectile speed, the engine doesn't inherently have a baseline stat for increasing final damage to armor so i had to improvise, unfortunately the work-around implemented overwrote the default damage multipliers of HE and Kinetic weapons across every ship in combat hence it must to be changed.\n Alpha upgrade now causes increases and reductions to projectile speed to also apply to damage at 20% the value.\n No longer applies at weapon level since that has high computational cost and only benefits very few weapons across existing mods.\n - Thermal conduits:\n Fixed a bug with increased damage taken by weapons and engines not applying correctly.\n - Infinity Targeting Core:\n Network size calculation for Player fleet is no longer dependant on Player ship, this helps avoid potential crashes (none reported so far but just in-case).\n Fixed Crit chance starting at 6% rather than 5%.\n - Galvanized Armor:\n Fixed hull damage reduction with Delta upgrade applying significantly weaker effect than intended.\n - Enhanced Structure:\n Fixed a bug with Delta upgrade that caused hull repairs to never apply (f**king hell).\n -Added safety guardrails against crashes for total shield conversion mods if Shield gets completely removed mid-combat.\n -Fixed a bug that caused required item deduction to apply multiple times when installing item-dependent Hullmods while having 2 or more sufficiently sized stacks of said item in your inventory.\n -Other code optimizations."
+        },
         {
           "modId": "advanced-modifications",
           "modName": "Advanced Modifications",
@@ -3698,7 +3707,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -4107,7 +4116,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -4208,7 +4217,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -4590,7 +4599,7 @@
         "optional": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -5215,7 +5224,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Particle Engine",
@@ -5421,7 +5430,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Nexerelin",
@@ -6291,6 +6300,32 @@
         }
       ]
     },
+    "apex-design-collective-2": {
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "otherAuthorNames": {
+        "theDragn": [
+          "iryx.gay"
+        ]
+      },
+      "sameNameMods": [
+        {
+          "title": "Apex Design Collective",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=30074.0",
+          "id": "apex-design-collective",
+          "authors": [
+            "theDragn"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "1.2.16",
+          "threadLastPostOn": "2026-11-28"
+        }
+      ]
+    },
     "apex-design-collective": {
       "summary": "A collectivist, high-tech faction with a focus on durability and fleet cohesiveness. Requires Magiclib, Lazylib, Graphicslib, and Lunalib. Save compatible, even with existing saves. The faction and exploration stuff will automatically be added.",
       "categories": [
@@ -6322,7 +6357,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -6407,32 +6442,6 @@
         }
       ]
     },
-    "apex-design-collective-2": {
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "otherAuthorNames": {
-        "theDragn": [
-          "iryx.gay"
-        ]
-      },
-      "sameNameMods": [
-        {
-          "title": "Apex Design Collective",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=30074.0",
-          "id": "apex-design-collective",
-          "authors": [
-            "theDragn"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "1.2.16",
-          "threadLastPostOn": "2026-11-28"
-        }
-      ]
-    },
     "apex-design-collective-skin-basalt": {
       "displayName": "Apex Design Collective Skin - BASALT",
       "summary": "Custom paintjobs for the Apex Design Collective ships, weapons and fighters, access them in the refit screen!",
@@ -6456,27 +6465,7 @@
         "required": [
           {
             "name": "Apex Design Collective",
-            "id": "apex-design-collective"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib-2",
-            "via": "Apex Design Collective"
-          },
-          {
-            "name": "LazyLib",
-            "id": "lazylib",
-            "via": "Apex Design Collective"
-          },
-          {
-            "name": "GraphicsLib",
-            "id": "graphicslib",
-            "via": "Apex Design Collective"
-          },
-          {
-            "name": "LunaLib",
-            "id": "lunalib",
-            "via": "Apex Design Collective"
+            "id": "apex-design-collective-2"
           }
         ]
       },
@@ -6548,27 +6537,7 @@
         "required": [
           {
             "name": "Apex Design Collective",
-            "id": "apex-design-collective"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib-2",
-            "via": "Apex Design Collective"
-          },
-          {
-            "name": "LazyLib",
-            "id": "lazylib",
-            "via": "Apex Design Collective"
-          },
-          {
-            "name": "GraphicsLib",
-            "id": "graphicslib",
-            "via": "Apex Design Collective"
-          },
-          {
-            "name": "LunaLib",
-            "id": "lunalib",
-            "via": "Apex Design Collective"
+            "id": "apex-design-collective-2"
           }
         ]
       },
@@ -6639,7 +6608,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -6796,7 +6765,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -6878,7 +6847,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -7018,7 +6987,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Appro-Light"
           },
           {
@@ -7262,7 +7231,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -7378,7 +7347,7 @@
           },
           {
             "name": "Unknown Skies",
-            "id": "unknown-skies-2"
+            "id": "unknown-skies-3"
           },
           {
             "name": "Ruthless Sector",
@@ -7868,7 +7837,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -8167,7 +8136,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -8525,7 +8494,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -8674,7 +8643,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -8950,7 +8919,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -9952,7 +9926,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Kalian"
@@ -10128,7 +10102,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -11886,7 +11860,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -14544,7 +14518,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -14628,7 +14602,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -14865,7 +14839,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -15103,7 +15077,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -15186,7 +15160,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -15695,7 +15669,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -16005,7 +15979,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -16446,7 +16420,7 @@
         "optional": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -16688,13 +16662,12 @@
       "requirements": {
         "required": [
           {
-            "name": "LunaLib",
-            "id": "lunalib"
+            "name": "LazyLib",
+            "id": "lazylib"
           },
           {
-            "name": "LazyLib",
-            "id": "lazylib",
-            "via": "LunaLib"
+            "name": "LunaLib",
+            "id": "lunalib"
           }
         ]
       },
@@ -16702,11 +16675,19 @@
         "mod"
       ],
       "aiUse": {
-        "quote": "Artificial intelligence was extensively used to assist with programming, data export and import systems, localization, debugging and documentation.\nCreative direction, gameplay design, development decisions and in-game testing are led by MR. JULIUS.",
+        "quote": "Artificial intelligence was extensively used to assist with programming, data export and import systems, localization, debugging and documentation.",
         "usesAi": true,
         "uses": [
           {
             "area": "code",
+            "how": "assisted"
+          },
+          {
+            "area": "other",
+            "how": "assisted"
+          },
+          {
+            "area": "translation",
             "how": "assisted"
           },
           {
@@ -17344,7 +17325,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -17456,7 +17437,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -17514,7 +17495,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -18853,7 +18839,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Hazard Mining Incorporated"
           }
         ]
@@ -18977,6 +18963,34 @@
       ],
       "aiUse": {}
     },
+    "combat-alarm-sounds-2": {
+      "summary": "Description: CAS adds a variety of warning sounds triggered by things that are happening to your ship in combat (ex.: high flux, low hull, engines disabled etc.).",
+      "categories": [
+        "Utilities"
+      ],
+      "rawCategories": [
+        "Utility mods"
+      ],
+      "addedOn": "2016-08-05",
+      "editedOn": "2021-08-23",
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Combat Alarm Sounds",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=31870.0",
+          "id": "combat-alarm-sounds",
+          "authors": [
+            "AyyLuska"
+          ],
+          "gameVersion": "0.98a",
+          "modVersion": "1.4",
+          "threadLastPostOn": "2026-11-16"
+        }
+      ]
+    },
     "combat-alarm-sounds": {
       "summary": "Description: Combat Alarm Sounds (CAS for short) adds personalized audio queues to in-combat situations, like high flux, hull health, highly damaging impacts, and flameouts. Pressing \"O\" shuts off continuous alarms until you receive damage again.",
       "categories": [
@@ -19004,34 +19018,6 @@
           "gameVersion": "0.95a",
           "modVersion": "1.4",
           "threadLastPostOn": "2025-03-06"
-        }
-      ]
-    },
-    "combat-alarm-sounds-2": {
-      "summary": "Description: CAS adds a variety of warning sounds triggered by things that are happening to your ship in combat (ex.: high flux, low hull, engines disabled etc.).",
-      "categories": [
-        "Utilities"
-      ],
-      "rawCategories": [
-        "Utility mods"
-      ],
-      "addedOn": "2016-08-05",
-      "editedOn": "2021-08-23",
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Combat Alarm Sounds",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=31870.msg468795#msg468795",
-          "id": "combat-alarm-sounds",
-          "authors": [
-            "AyyLuska"
-          ],
-          "gameVersion": "0.98a",
-          "modVersion": "1.4",
-          "threadLastPostOn": "2026-11-16"
         }
       ]
     },
@@ -19137,7 +19123,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -19208,7 +19194,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Combat Chatter"
           }
         ],
@@ -19969,7 +19955,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Combat Chatter"
           }
         ]
@@ -20151,7 +20137,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -21165,7 +21151,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -21174,7 +21160,7 @@
           {
             "name": "LazyLib",
             "id": "lazylib",
-            "via": "GraphicsLib"
+            "via": "MagicLib"
           }
         ],
         "optional": [
@@ -21523,7 +21509,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -21994,7 +21980,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Combat Chatter"
           }
         ]
@@ -22515,7 +22501,17 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics"
+            "id": "diable-avionics-2"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Diable Avionics"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib",
+            "via": "Diable Avionics"
           }
         ]
       },
@@ -22856,11 +22852,11 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics"
+            "id": "diable-avionics-2"
           }
         ]
       },
@@ -23204,7 +23200,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -24169,7 +24165,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -24186,7 +24182,7 @@
           {
             "name": "LazyLib",
             "id": "lazylib",
-            "via": "GraphicsLib"
+            "via": "MagicLib"
           }
         ]
       },
@@ -24465,7 +24461,7 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics"
+            "id": "diable-avionics-2"
           },
           {
             "name": "Arma Armatura",
@@ -24477,7 +24473,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -24502,6 +24498,326 @@
         {
           "url": "https://trilink.wispborne.com/badges/install-badge-red.svg",
           "small": true,
+          "source": "forum"
+        }
+      ]
+    },
+    "diable-avionics-2": {
+      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2015-11-30",
+      "editedOn": "2024-03-08",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29432.0",
+          "id": "diable-avionics",
+          "authors": [
+            "Caymon Joestar",
+            "Tartiflette"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "2.9.6",
+          "threadLastPostOn": "2026-11-25"
+        },
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29302.0",
+          "id": "diable-avionics-4",
+          "authors": [
+            "presidentmattdamon"
+          ],
+          "gameVersion": "0.97a",
+          "modVersion": "2.8.4",
+          "threadLastPostOn": "2024-03-08"
+        },
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
+          "id": "diable-avionics-3",
+          "authors": [
+            "FlashFrozen"
+          ],
+          "gameVersion": "0.65.1a",
+          "modVersion": "1.05",
+          "threadLastPostOn": "2015-12-19"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215721644182609950/dacrest.png?ex=6af5ff82&is=6af4ae02&hm=3a9927f950d0831d7c8b47f5c10c3bd81b459c93fe09490b6637f96ba5f39095&",
+          "aiCaption": "A logo featuring the letters 'DA' in a stylized font with speed lines, set against a background of red and blue stripes with white stars.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "discord"
+        },
+        {
+          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215742483615711252/image.png?ex=6af612eb&is=6af4c16b&hm=028a364591b48e9773b490b9647543ff8d2eba4dc64a35821f33ffc0bc9f6235&",
+          "source": "discord"
+        },
+        {
+          "url": "https://i.imgur.com/81PQJJdh.png",
+          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/puXqg0M.png",
+          "aiCaption": "A banner featuring a large 'DA' logo and the text 'Enlist TODAY!'.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/xuaQHch.gif",
+          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/XVMGrtC.gif",
+          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/GG7XXH7.gif",
+          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/hmLIsZ3.gif",
+          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/KUKuZId.gif",
+          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/YtNXmWb.jpg",
+          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Vhg1jae.jpg",
+          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qlvjzf6.png",
+          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/xLtStPZ.png",
+          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
+          "aiKind": "banner",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/GtFknuW.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bAIZOoi.png",
+          "aiCaption": "A blue button labeled 'Paypal'.",
+          "aiKind": "button",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/odD0uZQ.png",
+          "aiCaption": "An orange button labeled 'Patreon'.",
+          "aiKind": "button",
+          "aiFit": "poor",
+          "source": "forum"
+        }
+      ]
+    },
+    "diable-avionics-4": {
+      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
+      "addedOn": "2024-02-26",
+      "editedOn": "2024-03-08",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Earliest save-compatible version: 2.70",
+          "answer": "depends"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29432.0",
+          "id": "diable-avionics",
+          "authors": [
+            "Caymon Joestar",
+            "Tartiflette"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "2.9.6",
+          "threadLastPostOn": "2026-11-25"
+        },
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=10046.0",
+          "id": "diable-avionics-2",
+          "authors": [
+            "FlashFrozen",
+            "ruddygreat",
+            "Tartiflette"
+          ],
+          "gameVersion": "0.95.1a",
+          "modVersion": "2.70rc3",
+          "threadLastPostOn": "2024-08-23"
+        },
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
+          "id": "diable-avionics-3",
+          "authors": [
+            "FlashFrozen"
+          ],
+          "gameVersion": "0.65.1a",
+          "modVersion": "1.05",
+          "threadLastPostOn": "2015-12-19"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/81PQJJdh.png",
+          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/xuaQHch.gif",
+          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/XVMGrtC.gif",
+          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/GG7XXH7.gif",
+          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/hmLIsZ3.gif",
+          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/KUKuZId.gif",
+          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/YtNXmWb.jpg",
+          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Vhg1jae.jpg",
+          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qlvjzf6.png",
+          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/xLtStPZ.png",
+          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
+          "aiKind": "banner",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/GtFknuW.gif",
           "source": "forum"
         }
       ]
@@ -24700,181 +25016,6 @@
         }
       ]
     },
-    "diable-avionics-2": {
-      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2015-11-30",
-      "editedOn": "2024-03-08",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib-2"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29432.0",
-          "id": "diable-avionics",
-          "authors": [
-            "Caymon Joestar",
-            "Tartiflette"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "2.9.6",
-          "threadLastPostOn": "2026-11-25"
-        },
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29302.0",
-          "id": "diable-avionics-4",
-          "authors": [
-            "presidentmattdamon"
-          ],
-          "gameVersion": "0.97a",
-          "modVersion": "2.8.4",
-          "threadLastPostOn": "2024-03-08"
-        },
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
-          "id": "diable-avionics-3",
-          "authors": [
-            "FlashFrozen"
-          ],
-          "gameVersion": "0.65.1a",
-          "modVersion": "1.05",
-          "threadLastPostOn": "2015-12-19"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215721644182609950/dacrest.png?ex=6af5ff82&is=6af4ae02&hm=3a9927f950d0831d7c8b47f5c10c3bd81b459c93fe09490b6637f96ba5f39095&",
-          "aiCaption": "A logo featuring the letters 'DA' in a stylized font with speed lines, set against a background of red and blue stripes with white stars.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "discord"
-        },
-        {
-          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215742483615711252/image.png?ex=6af612eb&is=6af4c16b&hm=028a364591b48e9773b490b9647543ff8d2eba4dc64a35821f33ffc0bc9f6235&",
-          "source": "discord"
-        },
-        {
-          "url": "https://i.imgur.com/81PQJJdh.png",
-          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/puXqg0M.png",
-          "aiCaption": "A banner featuring a large 'DA' logo and the text 'Enlist TODAY!'.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/xuaQHch.gif",
-          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/XVMGrtC.gif",
-          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/GG7XXH7.gif",
-          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/hmLIsZ3.gif",
-          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/KUKuZId.gif",
-          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/YtNXmWb.jpg",
-          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Vhg1jae.jpg",
-          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qlvjzf6.png",
-          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/xLtStPZ.png",
-          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
-          "aiKind": "banner",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/GtFknuW.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bAIZOoi.png",
-          "aiCaption": "A blue button labeled 'Paypal'.",
-          "aiKind": "button",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/odD0uZQ.png",
-          "aiCaption": "An orange button labeled 'Patreon'.",
-          "aiKind": "button",
-          "aiFit": "poor",
-          "source": "forum"
-        }
-      ]
-    },
     "diable-avionics-3": {
       "categories": [
         "Factions"
@@ -25059,151 +25200,6 @@
         }
       ]
     },
-    "diable-avionics-4": {
-      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
-      "addedOn": "2024-02-26",
-      "editedOn": "2024-03-08",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib-2"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Earliest save-compatible version: 2.70",
-          "answer": "depends"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29432.0",
-          "id": "diable-avionics",
-          "authors": [
-            "Caymon Joestar",
-            "Tartiflette"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "2.9.6",
-          "threadLastPostOn": "2026-11-25"
-        },
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=10046.0",
-          "id": "diable-avionics-2",
-          "authors": [
-            "FlashFrozen",
-            "ruddygreat",
-            "Tartiflette"
-          ],
-          "gameVersion": "0.95.1a",
-          "modVersion": "2.70rc3",
-          "threadLastPostOn": "2024-08-23"
-        },
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
-          "id": "diable-avionics-3",
-          "authors": [
-            "FlashFrozen"
-          ],
-          "gameVersion": "0.65.1a",
-          "modVersion": "1.05",
-          "threadLastPostOn": "2015-12-19"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/81PQJJdh.png",
-          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/xuaQHch.gif",
-          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/XVMGrtC.gif",
-          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/GG7XXH7.gif",
-          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/hmLIsZ3.gif",
-          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/KUKuZId.gif",
-          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/YtNXmWb.jpg",
-          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Vhg1jae.jpg",
-          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qlvjzf6.png",
-          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/xLtStPZ.png",
-          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
-          "aiKind": "banner",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/GtFknuW.gif",
-          "source": "forum"
-        }
-      ]
-    },
     "diable-avionics-original-flavor": {
       "summary": "A different, more hardcore take on Diable Avionics, with tighter combat balance, roster-wide viability, additional polish, and a few tentative story additions.",
       "categories": [
@@ -25233,7 +25229,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -25408,7 +25404,17 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics"
+            "id": "diable-avionics-2"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Diable Avionics"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib",
+            "via": "Diable Avionics"
           }
         ]
       },
@@ -25555,8 +25561,20 @@
       },
       "addedOn": "2021-10-20",
       "editedOn": "2026-11-29",
-      "lastReleaseDate": "2026-11-12T00:00:00.000Z",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
+        {
+          "modId": "diktat-enhancement",
+          "modName": "Diktat Enhancement",
+          "seenOn": "2026-12-01",
+          "oldVersion": "1.3.0b",
+          "newVersion": "1.3.0c",
+          "gameVersion": "0.98.5a-RC3",
+          "updateNote": {
+            "quote": "PAGSM versions 1.11 and above are compatible ONLY with DE versions 1.2.0f and above.",
+            "answer": "depends"
+          }
+        },
         {
           "modId": "diktat-enhancement",
           "modName": "Diktat Enhancement",
@@ -25588,7 +25606,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -26835,7 +26853,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Console Commands",
@@ -27100,7 +27118,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -27190,7 +27208,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -27363,7 +27381,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Second-in-Command"
           },
           {
@@ -27620,7 +27638,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -27732,7 +27750,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -28375,7 +28393,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -28995,7 +29013,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -29335,7 +29353,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "BoxUtil",
@@ -29518,7 +29536,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -29861,7 +29879,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -30205,7 +30223,6 @@
       "displayName": "Exiled Sector",
       "summary": "Exiled Sector adds three things: a skill tree for every ship, hull upgrades (basically equipment for ships), and an Atlas of the Outer Reaches: a procedurally generated endgame area full of anomalies and loot to explore.",
       "addedOn": "2026-09-27",
-      "editedOn": "2026-11-21",
       "lastReleaseDate": "2026-10-21T00:00:00.000Z",
       "releases": [
         {
@@ -30278,7 +30295,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -30425,6 +30442,56 @@
         }
       ]
     },
+    "exotica-technologies": {
+      "summary": "Inspired by Extra Systems Reloaded, Exotica Technologies offers an RPG element to Starsector that makes your ships AND enemies harder, better, faster, stronger through upgrades and exotics! These upgrades do not take OP or hullmod slots!",
+      "categories": [
+        "Campaign and exploration",
+        "Content expansions",
+        "Miscellaneous"
+      ],
+      "rawCategories": [
+        "Content Expansions",
+        "Misc. Campaign Mods",
+        "Other/Misc."
+      ],
+      "addedOn": "2025-04-05",
+      "editedOn": "2025-04-25",
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Save Compatible",
+          "answer": "yes"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Exotica Technologies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29538.msg432789#new",
+          "id": "exotica-technologies-2",
+          "authors": [
+            "Kaysaar",
+            "presidentmattdamon"
+          ],
+          "gameVersion": "0.97a",
+          "modVersion": "1.8.6",
+          "threadLastPostOn": "2025-03-27"
+        },
+        {
+          "title": "Exotica Technologies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=24660.0",
+          "id": "exotica-technologies-4",
+          "authors": [
+            "presidentmattdamon"
+          ],
+          "gameVersion": "0.96a",
+          "modVersion": "1.8.5",
+          "threadLastPostOn": "2024-03-08"
+        }
+      ]
+    },
     "exotica-technologies-2": {
       "summary": "Inspired by Extra Systems Reloaded, Exotica Technologies offers an RPG element to Starsector that makes your ships AND enemies harder, better, faster, stronger through upgrades and exotics! These upgrades do not take OP or hullmod slots!",
       "categories": [
@@ -30447,7 +30514,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -30556,56 +30623,6 @@
         }
       ]
     },
-    "exotica-technologies": {
-      "summary": "Inspired by Extra Systems Reloaded, Exotica Technologies offers an RPG element to Starsector that makes your ships AND enemies harder, better, faster, stronger through upgrades and exotics! These upgrades do not take OP or hullmod slots!",
-      "categories": [
-        "Campaign and exploration",
-        "Content expansions",
-        "Miscellaneous"
-      ],
-      "rawCategories": [
-        "Content Expansions",
-        "Misc. Campaign Mods",
-        "Other/Misc."
-      ],
-      "addedOn": "2025-04-05",
-      "editedOn": "2025-04-25",
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Save Compatible",
-          "answer": "yes"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Exotica Technologies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29538.msg432789#new",
-          "id": "exotica-technologies-2",
-          "authors": [
-            "Kaysaar",
-            "presidentmattdamon"
-          ],
-          "gameVersion": "0.97a",
-          "modVersion": "1.8.6",
-          "threadLastPostOn": "2025-03-27"
-        },
-        {
-          "title": "Exotica Technologies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=24660.0",
-          "id": "exotica-technologies-4",
-          "authors": [
-            "presidentmattdamon"
-          ],
-          "gameVersion": "0.96a",
-          "modVersion": "1.8.5",
-          "threadLastPostOn": "2024-03-08"
-        }
-      ]
-    },
     "exotica-technologies-4": {
       "categories": [
         "Content expansions"
@@ -30623,7 +30640,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -30906,7 +30923,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -31116,7 +31133,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -31416,7 +31433,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -31509,7 +31526,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -32257,7 +32274,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -33588,7 +33605,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -33597,7 +33614,7 @@
           {
             "name": "LazyLib",
             "id": "lazylib",
-            "via": "LunaLib"
+            "via": "MagicLib"
           }
         ]
       },
@@ -33665,7 +33682,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Console Commands",
@@ -33718,7 +33735,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -34435,7 +34452,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -34561,7 +34578,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -34629,7 +34646,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -35098,7 +35115,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -35455,7 +35472,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -35625,7 +35642,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -36246,7 +36263,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -36603,7 +36620,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -36777,7 +36794,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -37066,7 +37083,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Nexerelin",
@@ -37191,7 +37208,7 @@
           },
           {
             "name": "Unknown Skies",
-            "id": "unknown-skies-2"
+            "id": "unknown-skies-3"
           }
         ]
       },
@@ -37315,7 +37332,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -37626,6 +37643,124 @@
       ],
       "aiUse": {}
     },
+    "gladiator-society": {
+      "summary": "ARE YOU READY TO FIGHT?! DO YOU CRAVE BLOOD? DO YOU HUNGER FOR FORTUNE? DO YOU DREAM OF SPILLING BLOOD TO EARN MORE? TOO BAD IF IT'S YOURS THAT STAINS THE ARENA FLOOR. BUT IF YOU'VE COME FOR GLORY,",
+      "categories": [
+        "Factions",
+        "Campaign and exploration",
+        "Miscellaneous"
+      ],
+      "rawCategories": [
+        "Faction Mods",
+        "Misc. Campaign Mods",
+        "Miscellaneous Mods",
+        "Other/Misc."
+      ],
+      "otherAuthorNames": {
+        "NicoBBQ": [
+          "carolinlove"
+        ],
+        "Snrasha": [
+          "snrasha, the tinkerer"
+        ]
+      },
+      "addedOn": "2025-07-09",
+      "editedOn": "2026-10-03",
+      "requirements": {
+        "required": [
+          {
+            "name": "Nexerelin",
+            "id": "nexerelin"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib",
+            "via": "Nexerelin"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Can be added to an existing save",
+          "answer": "yes"
+        },
+        "removing": {
+          "quote": "but not removed once installed.",
+          "answer": "no"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Gladiator Society",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=13457.0",
+          "id": "gladiator-society-2",
+          "authors": [
+            "Snrasha"
+          ],
+          "gameVersion": "0.95a",
+          "modVersion": "1.3 beta",
+          "threadLastPostOn": "2023-07-22"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1396671909453631549/1396671909780783144/icon.png?ex=6afbb414&is=6afa6294&hm=bc2040673c073958c5b82d7f4c208785daa00a9d81674f67c11210f721b7cb2b&",
+          "aiCaption": "A white emblem featuring a central blade and crossed swords against a red hexagonal background.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "small": true,
+          "source": "discord"
+        },
+        {
+          "url": "https://cdn.discordapp.com/attachments/1396671909453631549/1396944498562437301/image.png?ex=6afb6072&is=6afa0ef2&hm=c21dcce500a08211b965c7f667e12388bd9c224984f9798d79678b7ee3247473&",
+          "source": "discord"
+        },
+        {
+          "url": "https://cdn.discordapp.com/attachments/1396671909453631549/1481306607739732201/image.png?ex=6afbc408&is=6afa7288&hm=caf6c4d9e0217df7b56de395fa1a1483bef5772dfd91ef143127800dd734cbd0&",
+          "source": "discord"
+        },
+        {
+          "url": "https://cdn.discordapp.com/attachments/1396671909453631549/1481322577447354458/image.png?ex=6afbd2e8&is=6afa8168&hm=fc86d0d1182c268d50462af1934f527532534ab577d8cec267e7fc436eb2ea95&",
+          "source": "discord"
+        },
+        {
+          "url": "https://i.imgur.com/RUyocEz.png",
+          "aiCaption": "A white emblem featuring a central blade and crossed swords on a dark red background.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/klfohFk.png",
+          "aiCaption": "A tactical map view showing ship icons in a circular interface.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/EKRzbKG.png",
+          "aiCaption": "A game menu showing an image of the Jangala Relay with options including 'Gladiator Society [G]'.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/isamTEb.png",
+          "aiCaption": "A text menu displaying options for 'Bounty directory', 'Endless Battle', and 'Back'.",
+          "aiKind": "screenshot",
+          "aiFit": "poor",
+          "source": "forum"
+        }
+      ]
+    },
     "gladiator-society-2": {
       "summary": "The Gladiator Society gives you the option to put your life on the line to become popular. Each Gladiator match is being broadcasted on every inhabited planet and station in the Sector.",
       "categories": [
@@ -37726,124 +37861,6 @@
         }
       ]
     },
-    "gladiator-society": {
-      "summary": "ARE YOU READY TO FIGHT?! DO YOU CRAVE BLOOD? DO YOU HUNGER FOR FORTUNE? DO YOU DREAM OF SPILLING BLOOD TO EARN MORE? TOO BAD IF IT'S YOURS THAT STAINS THE ARENA FLOOR. BUT IF YOU'VE COME FOR GLORY,",
-      "categories": [
-        "Factions",
-        "Campaign and exploration",
-        "Miscellaneous"
-      ],
-      "rawCategories": [
-        "Faction Mods",
-        "Misc. Campaign Mods",
-        "Miscellaneous Mods",
-        "Other/Misc."
-      ],
-      "otherAuthorNames": {
-        "NicoBBQ": [
-          "carolinlove"
-        ],
-        "Snrasha": [
-          "snrasha, the tinkerer"
-        ]
-      },
-      "addedOn": "2025-07-09",
-      "editedOn": "2026-10-03",
-      "requirements": {
-        "required": [
-          {
-            "name": "Nexerelin",
-            "id": "nexerelin"
-          },
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib-2",
-            "via": "Nexerelin"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Can be added to an existing save",
-          "answer": "yes"
-        },
-        "removing": {
-          "quote": "but not removed once installed.",
-          "answer": "no"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Gladiator Society",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=13457.0",
-          "id": "gladiator-society-2",
-          "authors": [
-            "Snrasha"
-          ],
-          "gameVersion": "0.95a",
-          "modVersion": "1.3 beta",
-          "threadLastPostOn": "2023-07-22"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://cdn.discordapp.com/attachments/1396671909453631549/1396671909780783144/icon.png?ex=6afbb414&is=6afa6294&hm=bc2040673c073958c5b82d7f4c208785daa00a9d81674f67c11210f721b7cb2b&",
-          "aiCaption": "A white emblem featuring a central blade and crossed swords against a red hexagonal background.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "small": true,
-          "source": "discord"
-        },
-        {
-          "url": "https://cdn.discordapp.com/attachments/1396671909453631549/1396944498562437301/image.png?ex=6afb6072&is=6afa0ef2&hm=c21dcce500a08211b965c7f667e12388bd9c224984f9798d79678b7ee3247473&",
-          "source": "discord"
-        },
-        {
-          "url": "https://cdn.discordapp.com/attachments/1396671909453631549/1481306607739732201/image.png?ex=6afbc408&is=6afa7288&hm=caf6c4d9e0217df7b56de395fa1a1483bef5772dfd91ef143127800dd734cbd0&",
-          "source": "discord"
-        },
-        {
-          "url": "https://cdn.discordapp.com/attachments/1396671909453631549/1481322577447354458/image.png?ex=6afbd2e8&is=6afa8168&hm=fc86d0d1182c268d50462af1934f527532534ab577d8cec267e7fc436eb2ea95&",
-          "source": "discord"
-        },
-        {
-          "url": "https://i.imgur.com/RUyocEz.png",
-          "aiCaption": "A white emblem featuring a central blade and crossed swords on a dark red background.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/klfohFk.png",
-          "aiCaption": "A tactical map view showing ship icons in a circular interface.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/EKRzbKG.png",
-          "aiCaption": "A game menu showing an image of the Jangala Relay with options including 'Gladiator Society [G]'.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/isamTEb.png",
-          "aiCaption": "A text menu displaying options for 'Bounty directory', 'Endless Battle', and 'Back'.",
-          "aiKind": "screenshot",
-          "aiFit": "poor",
-          "source": "forum"
-        }
-      ]
-    },
     "goathead-aviation-bureau-en-edition": {
       "summary": "After a lengthy evacuation process, the Aviation Bureau eventually settled in two restored orbital stations, located in the Taivassija system south-west of the Core Worlds.",
       "categories": [
@@ -37862,7 +37879,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -38850,7 +38867,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -39068,7 +39085,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -39493,7 +39510,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -39920,7 +39937,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -40038,7 +40055,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -40312,7 +40329,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -40421,7 +40438,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -40501,42 +40518,6 @@
         }
       ]
     },
-    "hegemony-expeditionary-auxiliary-fleet-2": {
-      "summary": "Hegemony Expeditionary Auxiliary variants of both civillian ships and armed freighters. \"Expeditionary\" upgrades go a bit further than the typical Auxiliary upgrade package. Expeditionary Auxiliary ships include: Shepherd, Cerberus, Mule, and Venture.",
-      "categories": [
-        "Content expansions"
-      ],
-      "rawCategories": [
-        "Content Expansions"
-      ],
-      "addedOn": "2020-11-25",
-      "editedOn": "2021-04-12",
-      "requirements": {
-        "optional": [
-          {
-            "name": "Nexerelin",
-            "id": "nexerelin"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Hegemony Expeditionary Auxiliary Fleet",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=11948.0",
-          "id": "hegemony-expeditionary-auxiliary-fleet",
-          "authors": [
-            "PCCL"
-          ],
-          "gameVersion": "0.8a",
-          "modVersion": "1.1",
-          "threadLastPostOn": "2022-07-19"
-        }
-      ]
-    },
     "hegemony-expeditionary-auxiliary-fleet": {
       "summary": "Reskinned Venture, Mule, and Sheppherd class ships with hegemony upgrades upgraded variants and campaign integration",
       "categories": [
@@ -40571,6 +40552,42 @@
           "aiKind": "screenshot",
           "aiFit": "good",
           "source": "forum"
+        }
+      ]
+    },
+    "hegemony-expeditionary-auxiliary-fleet-2": {
+      "summary": "Hegemony Expeditionary Auxiliary variants of both civillian ships and armed freighters. \"Expeditionary\" upgrades go a bit further than the typical Auxiliary upgrade package. Expeditionary Auxiliary ships include: Shepherd, Cerberus, Mule, and Venture.",
+      "categories": [
+        "Content expansions"
+      ],
+      "rawCategories": [
+        "Content Expansions"
+      ],
+      "addedOn": "2020-11-25",
+      "editedOn": "2021-04-12",
+      "requirements": {
+        "optional": [
+          {
+            "name": "Nexerelin",
+            "id": "nexerelin"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Hegemony Expeditionary Auxiliary Fleet",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=11948.0",
+          "id": "hegemony-expeditionary-auxiliary-fleet",
+          "authors": [
+            "PCCL"
+          ],
+          "gameVersion": "0.8a",
+          "modVersion": "1.1",
+          "threadLastPostOn": "2022-07-19"
         }
       ]
     },
@@ -40651,7 +40668,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -40727,7 +40744,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -40840,7 +40857,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -41135,7 +41152,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -41910,7 +41927,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Arma Armatura"
           }
         ]
@@ -41960,7 +41977,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Arma Armatura"
           }
         ]
@@ -41997,7 +42014,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -43257,12 +43274,12 @@
         "Misc. Campaign Mods"
       ],
       "addedOn": "2020-02-17",
-      "editedOn": "2026-11-01",
+      "editedOn": "2025-10-23",
       "requirements": {
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -43275,16 +43292,13 @@
           {
             "name": "GraphicsLib",
             "id": "graphicslib"
+          },
+          {
+            "name": "PatchLib",
+            "id": "patchlib"
           }
         ]
       },
-      "conflicts": [
-        {
-          "name": "AoTD Governments",
-          "quote": "Limited compatibility with AoTD Governments",
-          "type": "withNotes"
-        }
-      ],
       "types": [
         "mod"
       ],
@@ -43298,18 +43312,17 @@
           "answer": "no"
         },
         "latestUpdateNote": {
-          "quote": "Save compatible with 4.1.a",
-          "answer": "yes"
+          "quote": "Not save compatible with 4.1",
+          "answer": "no"
         }
       },
       "aiUse": {
-        "quote": "The following assets in this mod have been created via the Stable Diffusion model \"Midjourney\", varying versions. Midjourney is a commercial Stable Diffusion model trained on a closed-source dataset:\nPet Images (some, not all)\nIllustration for Automated Shipyards (scheduled for replacement)",
+        "quote": "Some or all assets and code in this mod were created using AI tools:\nCode: Claude, from 5.0.a onwards\nImages: Midjourney, varying versions. Used for some of the pet images and the illustration for Automated Shipyards (scheduled for replacement). Midjourney is a commercial Stable Diffusion model trained on a closed-source dataset.\nThis mod started out made completely by hand. With the growing maturity of AI coding tools, I've come to rely on them for menial tasks and code work.\nLast release with completely hand-made code: 4.1.b",
         "usesAi": true,
         "uses": [
           {
-            "area": "portraits",
-            "how": "generated",
-            "extent": "some"
+            "area": "code",
+            "how": "generated"
           },
           {
             "area": "illustrations",
@@ -43318,6 +43331,7 @@
           }
         ],
         "tools": [
+          "Claude",
           "Midjourney"
         ]
       },
@@ -43348,15 +43362,15 @@
           "source": "forum"
         },
         {
-          "url": "https://i.imgur.com/lOzPAzb.png",
-          "aiCaption": "A game menu showing fleet detachment options and behavior modes.",
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/detach-live.png",
+          "aiCaption": "A game menu showing fleet detachment management with resource bars and officer lists.",
           "aiKind": "screenshot",
           "aiFit": "okay",
           "source": "forum"
         },
         {
-          "url": "https://i.imgur.com/aRg256b.png",
-          "aiCaption": "A research project interface listing projects like 'Project Eureka' and 'Project Snowblind'.",
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/research-cards.png",
+          "aiCaption": "A research tracks interface listing projects like 'Project Pulse' and 'Project Sonic' with progress bars.",
           "aiKind": "screenshot",
           "aiFit": "okay",
           "source": "forum"
@@ -43383,10 +43397,55 @@
           "source": "forum"
         },
         {
-          "url": "https://i.imgur.com/u3EIgY8.png",
-          "aiCaption": "A pet management menu listing pets like 'Feesh' and 'Rattus the 2nd' with options to rename or euthanize.",
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-list.png",
+          "aiCaption": "A pet management screen displaying a list of dogs including one named 'Ace' with stats and portraits.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-husbandry.png",
+          "aiCaption": "A breeding interface showing adult dogs and a pairing calculation for traits like 'Ward'.",
           "aiKind": "screenshot",
           "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-young.png",
+          "aiCaption": "A results screen showing three new puppies named Tango, Gizmo, and Clover with their stats.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-tree.png",
+          "aiCaption": "A family tree view for a dog named Kidone showing ancestors and descendants.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-tree-stub.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-planner.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-bestiary.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-adopt.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-memorial.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/pets-fleet.png",
           "source": "forum"
         },
         {
@@ -43397,10 +43456,11 @@
           "source": "forum"
         },
         {
-          "url": "https://i.imgur.com/Uese49V.png",
-          "aiCaption": "An Academy menu with options for officer training and an image of a city on a planet.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/academy-trainee.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/academy-admins.png",
           "source": "forum"
         },
         {
@@ -43411,7 +43471,19 @@
           "source": "forum"
         },
         {
-          "url": "https://i.imgur.com/xlJkkYV.png",
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/salvage-assembly.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/salvage-dmods.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/salvage-smods.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/salvage-registry.png",
           "source": "forum"
         },
         {
@@ -43487,7 +43559,15 @@
           "source": "forum"
         },
         {
-          "url": "http://image%20here",
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/graphics/stations/IndEvo_station_04.png",
+          "source": "forum"
+        },
+        {
+          "url": "http://meteor_gif_url",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/gov-picked.png",
           "source": "forum"
         },
         {
@@ -43567,6 +43647,10 @@
           "source": "forum"
         },
         {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/edict-active.png",
+          "source": "forum"
+        },
+        {
           "url": "https://i.imgur.com/7cPp1zT.png",
           "source": "forum"
         },
@@ -43587,7 +43671,19 @@
           "source": "forum"
         },
         {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/hub-reverse.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/hub-hullmods.png",
+          "source": "forum"
+        },
+        {
           "url": "https://i.imgur.com/2uqWiQn.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/forum/courier-list.png",
           "source": "forum"
         },
         {
@@ -43624,6 +43720,14 @@
         },
         {
           "url": "https://i.imgur.com/kwHlWkx.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/graphics/industry/museum.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/master/graphics/industry/warehouse.png",
           "source": "forum"
         },
         {
@@ -43692,6 +43796,10 @@
           "aiCaption": "A black and white octagonal icon featuring a central fan or turbine-like symbol.",
           "aiKind": "logo",
           "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/KJEQGu7.png",
           "source": "forum"
         },
         {
@@ -44618,7 +44726,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Nexerelin",
@@ -44754,7 +44862,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -44987,7 +45095,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -45519,7 +45627,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -45528,7 +45636,7 @@
           {
             "name": "LazyLib",
             "id": "lazylib",
-            "via": "LunaLib"
+            "via": "MagicLib"
           }
         ]
       },
@@ -46156,7 +46264,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -46500,7 +46608,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -46522,9 +46630,8 @@
           "authors": [
             "Timid"
           ],
-          "gameVersion": "0.98a",
-          "modVersion": "3.2.4support3",
-          "threadLastPostOn": "2026-10-02"
+          "gameVersion": "0.98.5a-RC8",
+          "modVersion": "3.2.4support4"
         }
       ],
       "gallery": [
@@ -46734,7 +46841,7 @@
       ]
     },
     "kadur-remnant-2": {
-      "summary": "Hello! I have obtained permission to bring Kadur Remnant into a relative 0.98a-RC8 support! However, these changes may or may not reflect Vayra's intent, but I hope it makes the Kadur Remnants more playable and brings a better experience!",
+      "summary": "Two colonies, both alike in zealotry, in fair Mirage-Truth, we lay our scene... -Original and more detailed information on the faction here-",
       "categories": [
         "Factions",
         "Content expansions"
@@ -46761,12 +46868,6 @@
       "types": [
         "mod"
       ],
-      "saveCompat": {
-        "latestUpdateNote": {
-          "quote": "Save-game compatible with 3.2.4support1 and 3.2.4support2 saves",
-          "answer": "yes"
-        }
-      },
       "aiUse": {},
       "sameNameMods": [
         {
@@ -47242,7 +47343,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -47716,7 +47817,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -47891,7 +47997,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -48710,7 +48816,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -48846,7 +48952,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -48864,7 +48970,7 @@
           },
           {
             "name": "Exotica Technologies",
-            "id": "exotica-technologies-2"
+            "id": "exotica-technologies"
           }
         ]
       },
@@ -49396,7 +49502,7 @@
         ]
       },
       "addedOn": "2014-04-19",
-      "editedOn": "2026-11-25",
+      "editedOn": "2026-11-29",
       "lastReleaseDate": "2026-11-26T00:00:00.000Z",
       "releases": [
         {
@@ -49557,7 +49663,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -50531,7 +50637,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -50582,7 +50688,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -50642,66 +50748,6 @@
         }
       ]
     },
-    "loadout-sharing": {
-      "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
-      "addedOn": "2026-06-28",
-      "editedOn": "2026-07-08",
-      "requirements": {
-        "required": [
-          {
-            "name": "WrapUI"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Can be added mid-save",
-          "answer": "yes"
-        },
-        "removing": {
-          "quote": "Can be removed mid-save",
-          "answer": "yes"
-        },
-        "latestUpdateNote": {
-          "quote": "Releases are always compatible with previous ones",
-          "answer": "yes"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Loadout Sharing",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=36358.0",
-          "id": "loadout-sharing-2",
-          "authors": [
-            "WolframSegler"
-          ],
-          "gameVersion": "0.98.5a"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/loadout_sharing.png",
-          "aiCaption": "A teal logo featuring a stylized ship schematic with a white square icon in the top left corner.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://img.shields.io/github/downloads/WolframSegler/LoadoutSharing/total?label=Download%20Latest&style=for-the-badge",
-          "small": true,
-          "source": "forum"
-        },
-        {
-          "url": "https://img.shields.io/github/v/release/WolframSegler/LoadoutSharing?label=Other%20Versions&style=for-the-badge",
-          "small": true,
-          "source": "forum"
-        }
-      ]
-    },
     "loadout-sharing-2": {
       "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
       "categories": [
@@ -50741,18 +50787,6 @@
         "quote": "None",
         "usesAi": false
       },
-      "sameNameMods": [
-        {
-          "title": "Loadout Sharing",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=35658.0",
-          "id": "loadout-sharing",
-          "authors": [
-            "WolframSegler"
-          ],
-          "gameVersion": "0.98a",
-          "threadLastPostOn": "2026-06-28"
-        }
-      ],
       "gallery": [
         {
           "url": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/loadout_sharing.png",
@@ -50887,7 +50921,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -50929,7 +50968,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -51013,6 +51057,18 @@
         "mod"
       ],
       "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Logistics Notifications",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=35658.0",
+          "id": "loadout-sharing",
+          "authors": [
+            "SafariJohn"
+          ],
+          "gameVersion": "0.98.5a",
+          "threadLastPostOn": "2026-06-28"
+        }
+      ],
       "gallery": [
         {
           "url": "https://i.imgur.com/OmonWE1.png",
@@ -51026,6 +51082,74 @@
           "aiCaption": "A game interface showing supply statistics, including credits, crew numbers, and '~607 days of supply'.",
           "aiKind": "screenshot",
           "aiFit": "okay",
+          "source": "forum"
+        }
+      ]
+    },
+    "loadout-sharing": {
+      "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
+      "categories": [
+        "Utilities"
+      ],
+      "rawCategories": [
+        "Utility mods"
+      ],
+      "addedOn": "2026-06-28",
+      "editedOn": "2026-07-08",
+      "requirements": {
+        "required": [
+          {
+            "name": "WrapUI"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Can be added mid-save",
+          "answer": "yes"
+        },
+        "removing": {
+          "quote": "Can be removed mid-save",
+          "answer": "yes"
+        },
+        "latestUpdateNote": {
+          "quote": "Releases are always compatible with previous ones",
+          "answer": "yes"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Logistics Notifications",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=17379.0",
+          "id": "logistics-notifications",
+          "authors": [
+            "SafariJohn"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "1.7.3",
+          "threadLastPostOn": "2026-11-25"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/loadout_sharing.png",
+          "aiCaption": "A teal logo featuring a stylized ship schematic with a white square icon in the top left corner.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://img.shields.io/github/downloads/WolframSegler/LoadoutSharing/total?label=Download%20Latest&style=for-the-badge",
+          "small": true,
+          "source": "forum"
+        },
+        {
+          "url": "https://img.shields.io/github/v/release/WolframSegler/LoadoutSharing?label=Other%20Versions&style=for-the-badge",
+          "small": true,
           "source": "forum"
         }
       ]
@@ -51087,7 +51211,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -51166,7 +51290,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "BoxUtil",
@@ -51229,7 +51353,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "BoxUtil",
@@ -51345,7 +51469,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -51533,7 +51657,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -51621,7 +51745,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -51900,7 +52024,17 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics"
+            "id": "diable-avionics-2"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Diable Avionics"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib",
+            "via": "Diable Avionics"
           }
         ]
       },
@@ -51960,7 +52094,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -51988,39 +52127,6 @@
           "aiCaption": "The Achievements screen showing a list of unlocked achievements including 'BIG DECIMAL', 'Doomguy', and 'I'm Sorry, Dave'.",
           "aiKind": "screenshot",
           "aiFit": "okay",
-          "source": "forum"
-        }
-      ]
-    },
-    "magiclib-2": {
-      "categories": [
-        "Libraries"
-      ],
-      "rawCategories": [
-        "Libraries"
-      ],
-      "addedOn": "2018-10-26",
-      "editedOn": "2023-03-07",
-      "sameNameMods": [
-        {
-          "title": "MagicLib",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=25868.0",
-          "id": "magiclib",
-          "authors": [
-            "Tartiflette",
-            "Wispborne"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "1.5.8-dev14",
-          "threadLastPostOn": "2026-11-29"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/IvuvzLk.jpg",
-          "aiCaption": "A wide banner with the text 'MagicLib' in large white letters against a dark blue background featuring swirling magical energy lines and particles.",
-          "aiKind": "banner",
-          "aiFit": "good",
           "source": "forum"
         }
       ]
@@ -52135,6 +52241,39 @@
         }
       ]
     },
+    "magiclib-2": {
+      "categories": [
+        "Libraries"
+      ],
+      "rawCategories": [
+        "Libraries"
+      ],
+      "addedOn": "2018-10-26",
+      "editedOn": "2023-03-07",
+      "sameNameMods": [
+        {
+          "title": "MagicLib",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=25868.0",
+          "id": "magiclib",
+          "authors": [
+            "Tartiflette",
+            "Wispborne"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "1.5.8-dev14",
+          "threadLastPostOn": "2026-11-29"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/IvuvzLk.jpg",
+          "aiCaption": "A wide banner with the text 'MagicLib' in large white letters against a dark blue background featuring swirling magical energy lines and particles.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        }
+      ]
+    },
     "magician-s-mod-wip": {
       "summary": "For now it's only 2 ships with mission and unbalanced numbers. Alot of things I don't know how to implement properly. But hey, at least its moving on its own without crashing! Well, most of the time.",
       "addedOn": "2013-11-04",
@@ -52190,7 +52329,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -52556,7 +52695,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Arma Armatura"
           }
         ]
@@ -52676,6 +52815,7 @@
     "mech-expansion-module-english": {
       "summary": "Before the Collapse, the Miles Group made its fortune on mech-themed games, tourism and model kits. After a century sealed beneath a planetary shield, it has returned to space as the Miles Gigas Military Industrial Group, and now it builds humanoid mechs for anyone who can pay.",
       "addedOn": "2026-11-28",
+      "editedOn": "2026-11-29",
       "requirements": {
         "required": [
           {
@@ -52684,7 +52824,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -52738,7 +52878,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -53227,7 +53367,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -53313,7 +53453,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -53645,7 +53785,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -53908,287 +54048,6 @@
         "mod"
       ],
       "aiUse": {}
-    },
-    "missing-ships-mod-2": {
-      "displayName": "Missing ships mod",
-      "summary": "i felt like some ships were missing from the rooster. Felt like adding them. So i did. I split the mod into 6 submods, as i know some people will prefer approach of other modders to certain factions.",
-      "categories": [
-        "Content expansions"
-      ],
-      "rawCategories": [
-        "Content Expansions"
-      ],
-      "addedOn": "2019-08-19",
-      "editedOn": "2025-03-29",
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Missing Ships Mod",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=31181.0",
-          "id": "missing-ships-mod",
-          "authors": [
-            "IceFire",
-            "scarface"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "0.98.5a-RC9",
-          "threadLastPostOn": "2026-11-26"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/WcsEEdM.png",
-          "aiCaption": "A title banner reading 'CECFIRE PRESENTS SCARFACE'S MISSING SHIPS MOD'.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/vMQPeCD.png",
-          "aiCaption": "A section header button labeled 'Supercapital ships'.",
-          "aiKind": "divider",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/fDc9Kkz.png",
-          "aiCaption": "Ship art showing a large, detailed supercapital ship sprite on a white background.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/o7CnRPR.png",
-          "aiCaption": "Ship art showing another tall supercapital ship design with green accents.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/AUxlCnG.png",
-          "aiCaption": "Ship art of a complex supercapital vessel with gold and white coloring.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/vpxuX0t.png",
-          "aiCaption": "Ship art of a wide, horizontal supercapital ship with copper tones.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/2s0ELMN.png",
-          "aiCaption": "Ship art of a massive supercapital ship featuring prominent red spherical structures.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/n2sMuaS.png",
-          "aiCaption": "A section header button labeled 'Midline ships'.",
-          "aiKind": "divider",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qE3oFG2.png",
-          "aiCaption": "Ship art of a midline ship with a beige hull and multiple circular weapon ports.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/2uOnKSz.png",
-          "aiCaption": "Ship art of another midline vessel design with intricate mechanical details.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/eni3RvE.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/AtXgK9q.png",
-          "aiCaption": "A smaller ship sprite on a black background.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bBwoFR3.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Pam8DUr.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/7HqLfet.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Om00REI.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/L4uapoY.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/wx2FxN1.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/BPtsSqA.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/IOVrrWH.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/oc89AzK.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/C54Yevg.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/rvA7wRF.png",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/wAItPqB.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/jHo0fq0.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/2DOZ8P9.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/NrSAl3T.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/FaZ2PMg.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/VYZoy3z.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/v5TRzPT.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/mqHqYmC.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/fQYTIiq.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/oqtEPH2.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/a4zPWAM.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/OYSgOkl.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/DWkBelB.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/lxbPxBJ.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/N3eqMyN.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/wCb0bnW.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/SRw77c1.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/zKr7kQI.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/UYzWM6R.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/uCbsZLs.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Vsq1eSK.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Ddxciyc.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/z52JmBX.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/iK3S9gb.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/R04oPcV.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/6buTCPK.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/hF9sFkr.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/u0WdAPE.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/E8ZtVuy.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/4fDbt06.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/lCTDvrh.png",
-          "source": "forum"
-        }
-      ]
     },
     "missing-ships-mod": {
       "summary": "This mod is divided into 12 submods. These submods add a combined total of 44 ships 5 Fighters 6 weapons and 3 missions to your game. Changelog inside of the modfolder.",
@@ -54577,6 +54436,286 @@
         }
       ]
     },
+    "missing-ships-mod-2": {
+      "displayName": "Missing ships mod",
+      "summary": "i felt like some ships were missing from the rooster. Felt like adding them. So i did. I split the mod into 6 submods, as i know some people will prefer approach of other modders to certain factions.",
+      "categories": [
+        "Content expansions"
+      ],
+      "rawCategories": [
+        "Content Expansions"
+      ],
+      "addedOn": "2019-08-19",
+      "editedOn": "2025-03-29",
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Missing Ships Mod",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=31181.0",
+          "id": "missing-ships-mod",
+          "authors": [
+            "IceFire",
+            "scarface"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "0.98.5a-RC9"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/WcsEEdM.png",
+          "aiCaption": "A title banner reading 'CECFIRE PRESENTS SCARFACE'S MISSING SHIPS MOD'.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/vMQPeCD.png",
+          "aiCaption": "A section header button labeled 'Supercapital ships'.",
+          "aiKind": "divider",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/fDc9Kkz.png",
+          "aiCaption": "Ship art showing a large, detailed supercapital ship sprite on a white background.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/o7CnRPR.png",
+          "aiCaption": "Ship art showing another tall supercapital ship design with green accents.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/AUxlCnG.png",
+          "aiCaption": "Ship art of a complex supercapital vessel with gold and white coloring.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/vpxuX0t.png",
+          "aiCaption": "Ship art of a wide, horizontal supercapital ship with copper tones.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/2s0ELMN.png",
+          "aiCaption": "Ship art of a massive supercapital ship featuring prominent red spherical structures.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/n2sMuaS.png",
+          "aiCaption": "A section header button labeled 'Midline ships'.",
+          "aiKind": "divider",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qE3oFG2.png",
+          "aiCaption": "Ship art of a midline ship with a beige hull and multiple circular weapon ports.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/2uOnKSz.png",
+          "aiCaption": "Ship art of another midline vessel design with intricate mechanical details.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/eni3RvE.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/AtXgK9q.png",
+          "aiCaption": "A smaller ship sprite on a black background.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bBwoFR3.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Pam8DUr.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/7HqLfet.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Om00REI.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/L4uapoY.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/wx2FxN1.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/BPtsSqA.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/IOVrrWH.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/oc89AzK.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/C54Yevg.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/rvA7wRF.png",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/wAItPqB.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/jHo0fq0.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/2DOZ8P9.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/NrSAl3T.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/FaZ2PMg.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/VYZoy3z.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/v5TRzPT.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/mqHqYmC.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/fQYTIiq.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/oqtEPH2.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/a4zPWAM.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/OYSgOkl.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/DWkBelB.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/lxbPxBJ.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/N3eqMyN.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/wCb0bnW.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/SRw77c1.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/zKr7kQI.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/UYzWM6R.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/uCbsZLs.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Vsq1eSK.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Ddxciyc.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/z52JmBX.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/iK3S9gb.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/R04oPcV.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/6buTCPK.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/hF9sFkr.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/u0WdAPE.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/E8ZtVuy.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/4fDbt06.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/lCTDvrh.png",
+          "source": "forum"
+        }
+      ]
+    },
     "mission-pack": {
       "summary": "A very large collection of missions using vanilla ships generated with MissionMaker",
       "categories": [
@@ -54615,7 +54754,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -54918,7 +55057,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -55100,7 +55244,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -55260,7 +55404,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -55269,7 +55413,7 @@
           {
             "name": "LazyLib",
             "id": "lazylib",
-            "via": "LunaLib"
+            "via": "MagicLib"
           }
         ]
       },
@@ -55826,7 +55970,7 @@
         }
       ]
     },
-    "my-little-pony-76": {
+    "my-little-pony-78": {
       "summary": "So it's finally happening. Be it your worst fear or your dream of a pony mod is coming to Starfarer come true.",
       "addedOn": "2012-05-17",
       "editedOn": "2012-07-07",
@@ -56130,7 +56274,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -56263,7 +56407,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -56463,7 +56607,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -56667,7 +56811,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -57411,7 +57555,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -57505,7 +57649,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -57626,7 +57770,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -57796,7 +57940,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -57994,7 +58138,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -58117,7 +58261,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ],
         "optional": [
@@ -59021,7 +59170,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -60071,7 +60220,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -60088,7 +60237,7 @@
           {
             "name": "LazyLib",
             "id": "lazylib",
-            "via": "GraphicsLib"
+            "via": "MagicLib"
           }
         ]
       },
@@ -60613,7 +60762,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -60960,7 +61109,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -61355,7 +61504,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -61514,7 +61663,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -62144,7 +62293,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -62278,7 +62427,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -62455,7 +62604,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -63430,7 +63579,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -63530,7 +63679,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -65277,7 +65426,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -66915,7 +67064,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -67203,7 +67352,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -68210,11 +68359,11 @@
           },
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics"
+            "id": "diable-avionics-2"
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -68414,7 +68563,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -68477,7 +68626,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -68672,7 +68826,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "prv Starworks"
           }
         ],
@@ -69236,7 +69390,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ],
         "optional": [
@@ -69444,7 +69603,7 @@
         },
         {
           "name": "Diable Avionics",
-          "id": "diable-avionics",
+          "id": "diable-avionics-2",
           "quote": "Diable Avionics: All ship systems that switch player control to fighters, under certain conditions, will CTD.",
           "type": "withNotes"
         },
@@ -69936,7 +70095,7 @@
         "optional": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -70089,7 +70248,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "PatchLib",
@@ -70327,7 +70486,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -70483,7 +70642,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -70881,7 +71040,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Gundam UC Mod"
           },
           {
@@ -70995,7 +71154,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           },
           {
@@ -72109,7 +72268,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -72126,7 +72285,7 @@
           {
             "name": "LazyLib",
             "id": "lazylib",
-            "via": "GraphicsLib"
+            "via": "MagicLib"
           }
         ]
       },
@@ -72421,7 +72580,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -72760,7 +72919,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -72849,7 +73008,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -72987,7 +73146,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -73203,7 +73362,7 @@
       "conflicts": [
         {
           "name": "Unknown Skies",
-          "id": "unknown-skies-2",
+          "id": "unknown-skies-3",
           "quote": "Unknown Skies - Rogue Planets runs after normal sector generation. Its new planet types are made by converting existing worlds, so they appear alongside Unknown Skies' types rather than competing with them, and its conditions can roll on Unknown Skies planets too. Mods that replace the whole sector layout haven't been tested.",
           "type": "withNotes"
         }
@@ -73343,7 +73502,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Roider Union"
           },
           {
@@ -73404,7 +73563,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "RetroLib",
@@ -73478,7 +73637,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -73579,7 +73738,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -73969,7 +74128,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -74099,7 +74258,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -74191,7 +74350,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -74332,7 +74491,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -74473,7 +74632,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -74674,6 +74833,9 @@
         },
         {
           "url": "https://i.imgur.com/oNryaLy.png",
+          "aiCaption": "A screenshot of the SF Sector Ed interface displaying orbital paths for planets around a central star in the Mayasura Star System.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
           "source": "forum"
         },
         {
@@ -74781,6 +74943,9 @@
         },
         {
           "url": "https://i.imgur.com/oNryaLy.png",
+          "aiCaption": "A screenshot of the SF Sector Ed interface displaying orbital paths for planets around a central star in the Mayasura Star System.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
           "source": "forum"
         },
         {
@@ -75211,6 +75376,31 @@
         }
       ]
     },
+    "starsector-ship-weapon-editor": {
+      "summary": "This is an update of Trylobot's ship editor, forked from Trylobot's original works.",
+      "categories": [
+        "Utilities"
+      ],
+      "addedOn": "2016-12-13",
+      "editedOn": "2022-05-06",
+      "types": [
+        "tool"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "STARSECTOR Ship&Weapon Editor",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=375.0",
+          "id": "starsector-ship-weapon-editor-v",
+          "authors": [
+            "Trylobot"
+          ],
+          "gameVersion": "0.8.1a",
+          "modVersion": "2.7.4",
+          "threadLastPostOn": "2022-02-04"
+        }
+      ]
+    },
     "starsector-ship-weapon-editor-v": {
       "categories": [
         "Utilities"
@@ -75258,31 +75448,6 @@
         }
       ]
     },
-    "starsector-ship-weapon-editor": {
-      "summary": "This is an update of Trylobot's ship editor, forked from Trylobot's original works.",
-      "categories": [
-        "Utilities"
-      ],
-      "addedOn": "2016-12-13",
-      "editedOn": "2022-05-06",
-      "types": [
-        "tool"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "STARSECTOR Ship&Weapon Editor",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=375.0",
-          "id": "starsector-ship-weapon-editor-v",
-          "authors": [
-            "Trylobot"
-          ],
-          "gameVersion": "0.8.1a",
-          "modVersion": "2.7.4",
-          "threadLastPostOn": "2022-02-04"
-        }
-      ]
-    },
     "stdf-weapons-pack": {
       "displayName": "STDF Weapons Pack",
       "summary": "STDF Weapons Pack 0.0.2",
@@ -75309,7 +75474,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "ScalarTech Solutions"
           }
         ]
@@ -75421,7 +75586,7 @@
         "optional": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -75811,7 +75976,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -75939,7 +76104,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -76092,7 +76257,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -76661,7 +76826,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -76850,7 +77015,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -76949,7 +77114,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -77053,7 +77218,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "PatchLib",
@@ -77307,7 +77472,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Second-in-Command"
           },
           {
@@ -77503,7 +77668,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -77549,7 +77714,7 @@
         "Quests and Bars"
       ],
       "addedOn": "2019-08-04",
-      "editedOn": "2026-11-24",
+      "editedOn": "2025-10-19",
       "lastReleaseDate": "2026-11-25T00:00:00.000Z",
       "releases": [
         {
@@ -77582,7 +77747,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -78179,7 +78344,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -78342,7 +78507,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Nexerelin",
@@ -78617,7 +78782,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -79078,7 +79243,12 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -79626,7 +79796,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -80508,7 +80678,7 @@
           },
           {
             "name": "Unknown Skies",
-            "id": "unknown-skies-2"
+            "id": "unknown-skies-3"
           },
           {
             "name": "Hyperdrive",
@@ -81308,7 +81478,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -81987,6 +82157,87 @@
         }
       ]
     },
+    "star-lords-2": {
+      "summary": "Star Lords attempts to bring the world of Starsector to life with many character-centric features. No longer will your only allies be nameless faction fleets who you'll meet once and never again.",
+      "categories": [
+        "Total conversions"
+      ],
+      "rawCategories": [
+        "Megamods"
+      ],
+      "addedOn": "2024-08-25",
+      "editedOn": "2024-10-25",
+      "requirements": {
+        "optional": [
+          {
+            "name": "Nexerelin",
+            "id": "nexerelin"
+          }
+        ]
+      },
+      "conflicts": [
+        {
+          "name": "MMM",
+          "quote": "There is a known incompatibility with MMM, since they overwrite some base game missions in a way which lords cannot give those missions. Accepting these missions will cause CTD.",
+          "type": "technical"
+        }
+      ],
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "This mod may be added to existing savegames, but may not be removed after being added.",
+          "answer": "yes"
+        },
+        "removing": {
+          "quote": "may not be removed after being added",
+          "answer": "no"
+        },
+        "latestUpdateNote": {
+          "quote": "All updates are save-compatible unless stated otherwise.",
+          "answer": "yes"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Star Lords",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=34114.0",
+          "id": "star-lords",
+          "authors": [
+            "alaricdragon",
+            "Deluth"
+          ],
+          "gameVersion": "0.98a",
+          "modVersion": "0.3.78",
+          "threadLastPostOn": "2026-11-28"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/Deluth-git/Starlords/master/example/starlords_readme1.PNG",
+          "aiCaption": "A character profile screen showing COO Valeria Melci with a list of lords and fleet composition.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Deluth-git/Starlords/master/example/starlords_readme5.PNG",
+          "aiCaption": "Fleets moving through hyperspace lanes near a large red star.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Deluth-git/Starlords/master/example/starlords_readme3.PNG",
+          "aiCaption": "A Hegemony Council voting chamber screen showing a vote on tariff levels with various lords voting Aye or Nay.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        }
+      ]
+    },
     "star-lords": {
       "summary": "Star Lords attempts to bring the world of Starsector to life with many character-centric features. No longer will your only allies be nameless faction fleets who you'll meet once and never again.",
       "categories": [
@@ -82083,87 +82334,6 @@
         }
       ]
     },
-    "star-lords-2": {
-      "summary": "Star Lords attempts to bring the world of Starsector to life with many character-centric features. No longer will your only allies be nameless faction fleets who you'll meet once and never again.",
-      "categories": [
-        "Total conversions"
-      ],
-      "rawCategories": [
-        "Megamods"
-      ],
-      "addedOn": "2024-08-25",
-      "editedOn": "2024-10-25",
-      "requirements": {
-        "optional": [
-          {
-            "name": "Nexerelin",
-            "id": "nexerelin"
-          }
-        ]
-      },
-      "conflicts": [
-        {
-          "name": "MMM",
-          "quote": "There is a known incompatibility with MMM, since they overwrite some base game missions in a way which lords cannot give those missions. Accepting these missions will cause CTD.",
-          "type": "technical"
-        }
-      ],
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "This mod may be added to existing savegames, but may not be removed after being added.",
-          "answer": "yes"
-        },
-        "removing": {
-          "quote": "may not be removed after being added",
-          "answer": "no"
-        },
-        "latestUpdateNote": {
-          "quote": "All updates are save-compatible unless stated otherwise.",
-          "answer": "yes"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Star Lords",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=34114.0",
-          "id": "star-lords",
-          "authors": [
-            "alaricdragon",
-            "Deluth"
-          ],
-          "gameVersion": "0.98a",
-          "modVersion": "0.3.78",
-          "threadLastPostOn": "2026-11-28"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/Deluth-git/Starlords/master/example/starlords_readme1.PNG",
-          "aiCaption": "A character profile screen showing COO Valeria Melci with a list of lords and fleet composition.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Deluth-git/Starlords/master/example/starlords_readme5.PNG",
-          "aiCaption": "Fleets moving through hyperspace lanes near a large red star.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Deluth-git/Starlords/master/example/starlords_readme3.PNG",
-          "aiCaption": "A Hegemony Council voting chamber screen showing a vote on tariff levels with various lords voting Aye or Nay.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        }
-      ]
-    },
     "star-lords-mount-blade-campaign-in-space-update-deluth-alaricdragon": {
       "displayName": "Star Lords - Mount & Blade Campaign in Space - Update [Deluth/Alaricdragon]",
       "summary": "I forgot to actually upload the update. so it should be online now im going to bed goodnight",
@@ -82226,7 +82396,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -82366,7 +82536,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -82570,6 +82740,13 @@
           "name": "Tradewinds II",
           "id": "tradewinds-ii",
           "quote": "Tradewinds II is currently incompatible with Starsector+, as we both modify the same core files.",
+          "type": "technical",
+          "fromOtherMod": true
+        },
+        {
+          "name": "Underworld",
+          "id": "underworld",
+          "quote": "DOES NOT WORK WITH STARSECTOR+",
           "type": "technical",
           "fromOtherMod": true
         }
@@ -82999,7 +83176,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -83381,7 +83558,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -83876,7 +84053,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -84884,7 +85061,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -85654,7 +85831,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -85762,7 +85939,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -86569,7 +86746,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -86772,7 +86949,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "AdvancedGunneryControl",
@@ -87070,6 +87247,18 @@
     "threat-detected-2": {
       "summary": "silly little sidbar plugin that helps locating threat fleets only enabled enabled after finding the onslaught mk1, or obtaining threat detection mem flag through other means only active when panel is added to sidebar, remove panel to turn it off when active will check current system for any threat fleets in it will beep at you if there are any in system will beep faster the closer you are to any of them only tracks one closest fleet at a time",
       "addedOn": "2025-04-16",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "threat-detected-2",
+          "modName": "THREAT DETECTED",
+          "seenOn": "2026-12-01",
+          "oldVersion": "20260110",
+          "newVersion": "20261108",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "- update for sidebarLib compatibility\n- added userConfig.txt\n- added userConfig option for beep volume"
+        }
+      ],
       "requirements": {
         "required": [
           {
@@ -87138,7 +87327,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -87202,7 +87396,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -87480,7 +87674,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -87571,7 +87770,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -87691,7 +87890,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -88366,7 +88565,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -88950,7 +89149,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -89665,7 +89864,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ],
@@ -89761,7 +89960,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -91835,7 +92034,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -92183,7 +92382,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -92421,7 +92625,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -93016,7 +93220,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -93033,7 +93237,7 @@
           {
             "name": "LazyLib",
             "id": "lazylib",
-            "via": "GraphicsLib"
+            "via": "MagicLib"
           }
         ]
       },
@@ -93335,7 +93539,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -93383,7 +93587,7 @@
           },
           {
             "name": "Unknown Skies",
-            "id": "unknown-skies-2"
+            "id": "unknown-skies-3"
           },
           {
             "name": "Upgraded Rotary Weapons",
@@ -93704,7 +93908,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -94390,7 +94594,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -94604,7 +94808,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "WVNU"
@@ -94866,7 +95070,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -94919,7 +95123,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -95171,7 +95375,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -95339,7 +95543,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Nexerelin",
@@ -95506,7 +95710,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Nexerelin",
@@ -95602,7 +95806,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -96262,7 +96466,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -96719,16 +96923,11 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Arma Armatura"
           },
           {
             "name": "Ashlib",
-            "via": "United Aurora Federation"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib",
             "via": "United Aurora Federation"
           },
           {
@@ -97121,7 +97320,7 @@
         "optional": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -97155,7 +97354,7 @@
         ]
       },
       "addedOn": "2016-04-20",
-      "editedOn": "2026-11-29",
+      "editedOn": "2025-06-07",
       "lastReleaseDate": "2026-11-30T00:00:00.000Z",
       "releases": [
         {
@@ -97187,9 +97386,21 @@
           {
             "name": "LunaLib",
             "id": "lunalib"
+          },
+          {
+            "name": "DynaSector",
+            "id": "dynasector"
           }
         ]
       },
+      "conflicts": [
+        {
+          "name": "StarSECTOR Plus",
+          "id": "starfarer-plus",
+          "quote": "DOES NOT WORK WITH STARSECTOR+",
+          "type": "technical"
+        }
+      ],
       "types": [
         "mod"
       ],
@@ -97482,7 +97693,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Nexerelin",
@@ -97619,16 +97830,10 @@
         }
       ]
     },
-    "unknown-skies-2": {
-      "summary": "This mod significantly expands the variety of systems and planets you'll encounter while exploring.",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "rawCategories": [
-        "Miscellaneous Mods"
-      ],
-      "addedOn": "2017-04-26",
-      "editedOn": "2023-03-19",
+    "unknown-skies-3": {
+      "summary": "Explore new systems, with more varied planets and backgrounds.",
+      "addedOn": "2024-02-26",
+      "editedOn": "2024-03-08",
       "types": [
         "mod"
       ],
@@ -97654,29 +97859,22 @@
         },
         {
           "title": "Unknown Skies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29288.0",
-          "id": "unknown-skies-3",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=12041.0",
+          "id": "unknown-skies-2",
           "authors": [
-            "presidentmattdamon"
+            "Tartiflette"
           ],
-          "gameVersion": "0.97a",
-          "modVersion": "1.0.3",
-          "threadLastPostOn": "2024-03-08"
+          "gameVersion": "0.95.1a",
+          "modVersion": "1.00rc2",
+          "threadLastPostOn": "2025-12-10"
         }
       ],
       "gallery": [
         {
-          "url": "http://i.imgur.com/FZ8D8Gm.jpg",
-          "aiCaption": "A title banner with the text 'UNKNOWN SKIES' in large white letters against a space background.",
+          "url": "https://i.imgur.com/0OFyLKT.png",
+          "aiCaption": "A wide title banner with the text 'UNKNOWN SKIES' in large white letters over a space background.",
           "aiKind": "banner",
           "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/ijcYsuF.png",
-          "aiCaption": "A button graphic labeled 'Download' with the subtitle 'Pioneer the new Frontiers'.",
-          "aiKind": "button",
-          "aiFit": "poor",
           "source": "forum"
         },
         {
@@ -97698,20 +97896,6 @@
           "aiCaption": "A screenshot of the planetary survey interface for 'Epsilon Kardashev I, Methane World', showing hazard ratings and resource requirements.",
           "aiKind": "screenshot",
           "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bAIZOoi.png",
-          "aiCaption": "A blue button labeled 'Paypal'.",
-          "aiKind": "button",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/odD0uZQ.png",
-          "aiCaption": "An orange button labeled 'Patreon'.",
-          "aiKind": "button",
-          "aiFit": "poor",
           "source": "forum"
         }
       ]
@@ -97822,10 +98006,16 @@
         }
       ]
     },
-    "unknown-skies-3": {
-      "summary": "Explore new systems, with more varied planets and backgrounds.",
-      "addedOn": "2024-02-26",
-      "editedOn": "2024-03-08",
+    "unknown-skies-2": {
+      "summary": "This mod significantly expands the variety of systems and planets you'll encounter while exploring.",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "rawCategories": [
+        "Miscellaneous Mods"
+      ],
+      "addedOn": "2017-04-26",
+      "editedOn": "2023-03-19",
       "types": [
         "mod"
       ],
@@ -97851,22 +98041,29 @@
         },
         {
           "title": "Unknown Skies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=12041.0",
-          "id": "unknown-skies-2",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29288.0",
+          "id": "unknown-skies-3",
           "authors": [
-            "Tartiflette"
+            "presidentmattdamon"
           ],
-          "gameVersion": "0.95.1a",
-          "modVersion": "1.00rc2",
-          "threadLastPostOn": "2025-12-10"
+          "gameVersion": "0.97a",
+          "modVersion": "1.0.3",
+          "threadLastPostOn": "2024-03-08"
         }
       ],
       "gallery": [
         {
-          "url": "https://i.imgur.com/0OFyLKT.png",
-          "aiCaption": "A wide title banner with the text 'UNKNOWN SKIES' in large white letters over a space background.",
+          "url": "http://i.imgur.com/FZ8D8Gm.jpg",
+          "aiCaption": "A title banner with the text 'UNKNOWN SKIES' in large white letters against a space background.",
           "aiKind": "banner",
           "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/ijcYsuF.png",
+          "aiCaption": "A button graphic labeled 'Download' with the subtitle 'Pioneer the new Frontiers'.",
+          "aiKind": "button",
+          "aiFit": "poor",
           "source": "forum"
         },
         {
@@ -97888,6 +98085,20 @@
           "aiCaption": "A screenshot of the planetary survey interface for 'Epsilon Kardashev I, Methane World', showing hazard ratings and resource requirements.",
           "aiKind": "screenshot",
           "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bAIZOoi.png",
+          "aiCaption": "A blue button labeled 'Paypal'.",
+          "aiKind": "button",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/odD0uZQ.png",
+          "aiCaption": "An orange button labeled 'Patreon'.",
+          "aiKind": "button",
+          "aiFit": "poor",
           "source": "forum"
         }
       ]
@@ -98043,7 +98254,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -99353,7 +99564,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -99537,7 +99748,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -99673,7 +99884,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Arma Armatura"
           }
         ]
@@ -100780,7 +100991,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -100855,7 +101066,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -101588,7 +101799,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -103054,7 +103265,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2",
+            "id": "magiclib",
             "via": "Nexerelin"
           }
         ]
@@ -103270,7 +103481,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Nexerelin",
@@ -103360,7 +103571,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ],
         "optional": [
@@ -103793,7 +104004,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "GraphicsLib",
@@ -104235,7 +104446,7 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LunaLib",
@@ -104244,7 +104455,7 @@
           {
             "name": "LazyLib",
             "id": "lazylib",
-            "via": "LunaLib"
+            "via": "MagicLib"
           }
         ]
       },
@@ -104398,7 +104609,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "Particle Engine",
@@ -104803,7 +105014,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           },
           {
             "name": "LazyLib",
@@ -104907,6 +105118,18 @@
       ],
       "addedOn": "2025-02-11",
       "editedOn": "2025-02-15",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "ba-nanoforge",
+          "modName": "ba-Nanoforge",
+          "seenOn": "2026-12-01",
+          "oldVersion": "20260110",
+          "newVersion": "20261130",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "- reworked to use different hullmods and items for different purposes; use special items to install;\n- will unlock the relevant research tree when finding any of the item;\n- updated for 0.98.5a"
+        }
+      ],
       "requirements": {
         "required": [
           {
@@ -104962,6 +105185,18 @@
         "Miscellaneous Mods"
       ],
       "addedOn": "2025-02-07",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "bananafactory",
+          "modName": "bananaFactory",
+          "seenOn": "2026-12-01",
+          "oldVersion": "20260110",
+          "newVersion": "20261130",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "- update for 0.98.5"
+        }
+      ],
       "requirements": {
         "required": [
           {
@@ -105010,6 +105245,18 @@
       ],
       "addedOn": "2025-02-07",
       "editedOn": "2026-01-10",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "bananalib",
+          "modName": "bananaLib",
+          "seenOn": "2026-12-01",
+          "oldVersion": "20260110.1",
+          "newVersion": "20261130",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "- a lot of under-the-hood improvements to visual elements of other mods\n- fixes for tech tree not working properly\n- rework of component normalization math, some changes to the json structure required\n- UserConfig.txt support across all my mods"
+        }
+      ],
       "requirements": {
         "required": [
           {
@@ -105035,6 +105282,18 @@
     "biggerabilitybar": {
       "summary": "vanilla starsector has total of 50 ability slots, spread across 5 toolbars... this mod allows you to use ALL of them, at the same time!",
       "addedOn": "2026-06-10",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "biggerabilitybar",
+          "modName": "biggerAbilityBar",
+          "seenOn": "2026-12-01",
+          "oldVersion": "20260609",
+          "newVersion": "20261130",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "- fix for screen scale compatibility\n- adjusted render order so tooltips don't overlap\n- added toggle for \"limited mode\" - bigger icons but only 34 of them"
+        }
+      ],
       "requirements": {
         "required": [
           {
@@ -105186,7 +105445,12 @@
         "required": [
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "MagicLib"
           }
         ]
       },
@@ -105634,7 +105898,7 @@
           },
           {
             "name": "MagicLib",
-            "id": "magiclib-2"
+            "id": "magiclib"
           }
         ]
       },
@@ -105777,6 +106041,18 @@
         "Libraries"
       ],
       "addedOn": "2025-02-03",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "sidebarlib",
+          "modName": "sidebarLib",
+          "seenOn": "2026-12-01",
+          "oldVersion": "20260609",
+          "newVersion": "20261130",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "- panels can now be resized; internal changes require update to all dependent plugins;\n- font for small text is exposed in UserConfig, most plugins should respect that; if not, my bad, will handle that later, forgor."
+        }
+      ],
       "types": [
         "mod"
       ],
@@ -105878,6 +106154,18 @@
     "systemrescan": {
       "summary": "somewhat of a spiritual successor of the old \"object analysis\" https://fractalsoftworks.com/forum/index.php?topic=20331.0 given that the original doesn't _quite_ work all that well and takes up an ability slot, i decided to just remake it from scratch as a sidebar plugin that way it always stays on screen and doesn't require on-hover action runs passively when enabled, rescans system every 10 seconds or when you enter new starsystem",
       "addedOn": "2025-05-02",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "systemrescan",
+          "modName": "systemRescan",
+          "seenOn": "2026-12-01",
+          "oldVersion": "20260110",
+          "newVersion": "20261130",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "made the panel resizable"
+        }
+      ],
       "requirements": {
         "required": [
           {
