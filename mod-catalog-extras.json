@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T07:07:30.762071Z",
+  "generatedAt": "2026-12-01T19:08:34.265203Z",
   "mods": {
     "outdated-the-thule-legacy": {
       "summary": "MY BROTHERS. WE WERE FORGED IN VICTORY. A VICTORY THAT ENDED THE GREAT WAR AND BROUGHT",
@@ -3642,6 +3642,7 @@
         ]
       },
       "addedOn": "2026-10-28",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
         {
@@ -6300,32 +6301,6 @@
         }
       ]
     },
-    "apex-design-collective-2": {
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "otherAuthorNames": {
-        "theDragn": [
-          "iryx.gay"
-        ]
-      },
-      "sameNameMods": [
-        {
-          "title": "Apex Design Collective",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=30074.0",
-          "id": "apex-design-collective",
-          "authors": [
-            "theDragn"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "1.2.16",
-          "threadLastPostOn": "2026-11-28"
-        }
-      ]
-    },
     "apex-design-collective": {
       "summary": "A collectivist, high-tech faction with a focus on durability and fleet cohesiveness. Requires Magiclib, Lazylib, Graphicslib, and Lunalib. Save compatible, even with existing saves. The faction and exploration stuff will automatically be added.",
       "categories": [
@@ -6442,6 +6417,32 @@
         }
       ]
     },
+    "apex-design-collective-2": {
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "otherAuthorNames": {
+        "theDragn": [
+          "iryx.gay"
+        ]
+      },
+      "sameNameMods": [
+        {
+          "title": "Apex Design Collective",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=30074.0",
+          "id": "apex-design-collective",
+          "authors": [
+            "theDragn"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "1.2.16",
+          "threadLastPostOn": "2026-11-28"
+        }
+      ]
+    },
     "apex-design-collective-skin-basalt": {
       "displayName": "Apex Design Collective Skin - BASALT",
       "summary": "Custom paintjobs for the Apex Design Collective ships, weapons and fighters, access them in the refit screen!",
@@ -6465,7 +6466,27 @@
         "required": [
           {
             "name": "Apex Design Collective",
-            "id": "apex-design-collective-2"
+            "id": "apex-design-collective"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "GraphicsLib",
+            "id": "graphicslib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "LunaLib",
+            "id": "lunalib",
+            "via": "Apex Design Collective"
           }
         ]
       },
@@ -6537,7 +6558,27 @@
         "required": [
           {
             "name": "Apex Design Collective",
-            "id": "apex-design-collective-2"
+            "id": "apex-design-collective"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "GraphicsLib",
+            "id": "graphicslib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "LunaLib",
+            "id": "lunalib",
+            "via": "Apex Design Collective"
           }
         ]
       },
@@ -7347,7 +7388,7 @@
           },
           {
             "name": "Unknown Skies",
-            "id": "unknown-skies-3"
+            "id": "unknown-skies"
           },
           {
             "name": "Ruthless Sector",
@@ -8721,7 +8762,7 @@
         "Misc. Campaign Mods"
       ],
       "addedOn": "2023-03-17",
-      "editedOn": "2026-10-24",
+      "editedOn": "2026-11-30",
       "conflicts": [
         {
           "name": "LTV_Economy | An economy overhaul with population mechanics",
@@ -9282,7 +9323,7 @@
     "auto-colonies": {
       "summary": "Automatic Faction and Colony management for Starsector 0.98a+0.98.5a.",
       "addedOn": "2026-11-05",
-      "editedOn": "2026-11-25",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-11-10T00:00:00.000Z",
       "releases": [
         {
@@ -9635,6 +9676,42 @@
       ],
       "aiUse": {}
     },
+    "autonomous-ships": {
+      "summary": "This mod adds new hullmods that allow the player to set predefined battle commands for AI-piloted ships in their fleet. e.g. The Auto retreat command hullmod will force the ship to retreat when below a certain hull integrity level.",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "rawCategories": [
+        "Miscellaneous Mods"
+      ],
+      "addedOn": "2018-01-06",
+      "editedOn": "2018-01-17",
+      "requirements": {
+        "optional": [
+          {
+            "name": "Version Checker",
+            "id": "version-checker"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Autonomous Ships",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=10856.0",
+          "id": "autonomous-ships-2",
+          "authors": [
+            "hqz"
+          ],
+          "gameVersion": "0.7.2a",
+          "modVersion": "0.4.1",
+          "threadLastPostOn": "2018-01-06"
+        }
+      ]
+    },
     "autonomous-ships-2": {
       "summary": "This mod adds new hullmods that allow the player to set predefined battle commands for AI-piloted ships in their fleet. e.g. The Auto retreat command hullmod will force the ship to retreat when below a certain hull integrity level.",
       "categories": [
@@ -9669,42 +9746,6 @@
           "gameVersion": "0.8.1a",
           "modVersion": "0.6.1",
           "threadLastPostOn": "2018-11-24"
-        }
-      ]
-    },
-    "autonomous-ships": {
-      "summary": "This mod adds new hullmods that allow the player to set predefined battle commands for AI-piloted ships in their fleet. e.g. The Auto retreat command hullmod will force the ship to retreat when below a certain hull integrity level.",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "rawCategories": [
-        "Miscellaneous Mods"
-      ],
-      "addedOn": "2018-01-06",
-      "editedOn": "2018-01-17",
-      "requirements": {
-        "optional": [
-          {
-            "name": "Version Checker",
-            "id": "version-checker"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Autonomous Ships",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=10856.0",
-          "id": "autonomous-ships-2",
-          "authors": [
-            "hqz"
-          ],
-          "gameVersion": "0.7.2a",
-          "modVersion": "0.4.1",
-          "threadLastPostOn": "2018-01-06"
         }
       ]
     },
@@ -10288,7 +10329,11 @@
         "Quality of Life"
       ],
       "addedOn": "2025-01-04",
-      "editedOn": "2026-10-22",
+      "editedOn": "2026-11-30",
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
       "gallery": [
         {
           "url": "https://cdn.discordapp.com/attachments/1325735923140530176/1325735923349979146/hyperdimensional_processor.png?ex=6af61b0b&is=6af4c98b&hm=b33a8dec81f46d6459ca6e7a99f5300ae5ac140ee88f4b3fae394a1f37ded30f&",
@@ -18980,7 +19025,7 @@
       "sameNameMods": [
         {
           "title": "Combat Alarm Sounds",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=31870.0",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=31870.msg468795#msg468795",
           "id": "combat-alarm-sounds",
           "authors": [
             "AyyLuska"
@@ -22501,7 +22546,7 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-2"
+            "id": "diable-avionics-4"
           },
           {
             "name": "LazyLib",
@@ -22856,7 +22901,7 @@
           },
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-2"
+            "id": "diable-avionics-4"
           }
         ]
       },
@@ -23337,7 +23382,6 @@
         "Miscellaneous Mods"
       ],
       "addedOn": "2025-05-13",
-      "editedOn": "2026-03-25",
       "types": [
         "mod"
       ],
@@ -23347,7 +23391,26 @@
           "answer": "no"
         }
       },
-      "aiUse": {},
+      "aiUse": {
+        "quote": "This mod was partially created using generative AI (ChatGPT) —specifically, for the formula used to generate the colors of the multicolored aurora, and for improving the code that generates \"population glows\" (ensuring compatibility with other mods and preventing the overwriting of vanilla glow effects) . Additionally, some background elements were either enhanced or generated using AI (Stable Diffusion) . The remainder of the visual content was not AI-generated ; it was created through procedural generation or manual editing",
+        "usesAi": true,
+        "uses": [
+          {
+            "area": "code",
+            "how": "assisted",
+            "extent": "some"
+          },
+          {
+            "area": "illustrations",
+            "how": "generated",
+            "extent": "some"
+          }
+        ],
+        "tools": [
+          "ChatGPT",
+          "Stable Diffusion"
+        ]
+      },
       "gallery": [
         {
           "url": "https://i.imgur.com/spK0uba.png",
@@ -24461,7 +24524,7 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-2"
+            "id": "diable-avionics-4"
           },
           {
             "name": "Arma Armatura",
@@ -24498,181 +24561,6 @@
         {
           "url": "https://trilink.wispborne.com/badges/install-badge-red.svg",
           "small": true,
-          "source": "forum"
-        }
-      ]
-    },
-    "diable-avionics-2": {
-      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2015-11-30",
-      "editedOn": "2024-03-08",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29432.0",
-          "id": "diable-avionics",
-          "authors": [
-            "Caymon Joestar",
-            "Tartiflette"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "2.9.6",
-          "threadLastPostOn": "2026-11-25"
-        },
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29302.0",
-          "id": "diable-avionics-4",
-          "authors": [
-            "presidentmattdamon"
-          ],
-          "gameVersion": "0.97a",
-          "modVersion": "2.8.4",
-          "threadLastPostOn": "2024-03-08"
-        },
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
-          "id": "diable-avionics-3",
-          "authors": [
-            "FlashFrozen"
-          ],
-          "gameVersion": "0.65.1a",
-          "modVersion": "1.05",
-          "threadLastPostOn": "2015-12-19"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215721644182609950/dacrest.png?ex=6af5ff82&is=6af4ae02&hm=3a9927f950d0831d7c8b47f5c10c3bd81b459c93fe09490b6637f96ba5f39095&",
-          "aiCaption": "A logo featuring the letters 'DA' in a stylized font with speed lines, set against a background of red and blue stripes with white stars.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "discord"
-        },
-        {
-          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215742483615711252/image.png?ex=6af612eb&is=6af4c16b&hm=028a364591b48e9773b490b9647543ff8d2eba4dc64a35821f33ffc0bc9f6235&",
-          "source": "discord"
-        },
-        {
-          "url": "https://i.imgur.com/81PQJJdh.png",
-          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/puXqg0M.png",
-          "aiCaption": "A banner featuring a large 'DA' logo and the text 'Enlist TODAY!'.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/xuaQHch.gif",
-          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/XVMGrtC.gif",
-          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/GG7XXH7.gif",
-          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/hmLIsZ3.gif",
-          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/KUKuZId.gif",
-          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/YtNXmWb.jpg",
-          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Vhg1jae.jpg",
-          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qlvjzf6.png",
-          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/xLtStPZ.png",
-          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
-          "aiKind": "banner",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/GtFknuW.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bAIZOoi.png",
-          "aiCaption": "A blue button labeled 'Paypal'.",
-          "aiKind": "button",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/odD0uZQ.png",
-          "aiCaption": "An orange button labeled 'Patreon'.",
-          "aiKind": "button",
-          "aiFit": "poor",
           "source": "forum"
         }
       ]
@@ -25012,6 +24900,181 @@
         },
         {
           "url": "https://i.imgur.com/vmxDVNT.png",
+          "source": "forum"
+        }
+      ]
+    },
+    "diable-avionics-2": {
+      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2015-11-30",
+      "editedOn": "2024-03-08",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29432.0",
+          "id": "diable-avionics",
+          "authors": [
+            "Caymon Joestar",
+            "Tartiflette"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "2.9.6",
+          "threadLastPostOn": "2026-11-25"
+        },
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29302.0",
+          "id": "diable-avionics-4",
+          "authors": [
+            "presidentmattdamon"
+          ],
+          "gameVersion": "0.97a",
+          "modVersion": "2.8.4",
+          "threadLastPostOn": "2024-03-08"
+        },
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
+          "id": "diable-avionics-3",
+          "authors": [
+            "FlashFrozen"
+          ],
+          "gameVersion": "0.65.1a",
+          "modVersion": "1.05",
+          "threadLastPostOn": "2015-12-19"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215721644182609950/dacrest.png?ex=6af5ff82&is=6af4ae02&hm=3a9927f950d0831d7c8b47f5c10c3bd81b459c93fe09490b6637f96ba5f39095&",
+          "aiCaption": "A logo featuring the letters 'DA' in a stylized font with speed lines, set against a background of red and blue stripes with white stars.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "discord"
+        },
+        {
+          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215742483615711252/image.png?ex=6af612eb&is=6af4c16b&hm=028a364591b48e9773b490b9647543ff8d2eba4dc64a35821f33ffc0bc9f6235&",
+          "source": "discord"
+        },
+        {
+          "url": "https://i.imgur.com/81PQJJdh.png",
+          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/puXqg0M.png",
+          "aiCaption": "A banner featuring a large 'DA' logo and the text 'Enlist TODAY!'.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/xuaQHch.gif",
+          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/XVMGrtC.gif",
+          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/GG7XXH7.gif",
+          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/hmLIsZ3.gif",
+          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/KUKuZId.gif",
+          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/YtNXmWb.jpg",
+          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Vhg1jae.jpg",
+          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qlvjzf6.png",
+          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/xLtStPZ.png",
+          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
+          "aiKind": "banner",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/GtFknuW.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bAIZOoi.png",
+          "aiCaption": "A blue button labeled 'Paypal'.",
+          "aiKind": "button",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/odD0uZQ.png",
+          "aiCaption": "An orange button labeled 'Patreon'.",
+          "aiKind": "button",
+          "aiFit": "poor",
           "source": "forum"
         }
       ]
@@ -25404,7 +25467,7 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-2"
+            "id": "diable-avionics-4"
           },
           {
             "name": "LazyLib",
@@ -26354,6 +26417,7 @@
     "divisions-command-and-control-combat-ai-overhaul": {
       "summary": "This mod is an out-of-the-box upgrade for the combat AI for both the player and NPC factions. It makes the game easier and harder in many places, and tries to make battles more interesting and spectacular.",
       "addedOn": "2026-11-02",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-11-30T00:00:00.000Z",
       "releases": [
         {
@@ -30223,6 +30287,7 @@
       "displayName": "Exiled Sector",
       "summary": "Exiled Sector adds three things: a skill tree for every ship, hull upgrades (basically equipment for ships), and an Atlas of the Outer Reaches: a procedurally generated endgame area full of anomalies and loot to explore.",
       "addedOn": "2026-09-27",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-10-21T00:00:00.000Z",
       "releases": [
         {
@@ -34252,88 +34317,6 @@
         }
       ]
     },
-    "forge-production-2": {
-      "summary": "Acquire production hullmods from derelict mothership.",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "rawCategories": [
-        "Miscellaneous Mods"
-      ],
-      "addedOn": "2021-11-14",
-      "editedOn": "2024-04-17",
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "removing": {
-          "quote": "Cannot be removed from games in which it was already used.",
-          "answer": "no"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Forge Production",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29778.msg436803#msg436803",
-          "id": "forge-production",
-          "authors": [
-            "alaricdragon",
-            "Ontheheavens"
-          ],
-          "gameVersion": "0.98a",
-          "modVersion": "1.1.13",
-          "threadLastPostOn": "2026-11-21"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Title.png",
-          "aiCaption": "The mod title 'Forge Production' in blue neon text.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Art.png",
-          "aiCaption": "A banner showing a ship and industrial scenes with the text 'Version 1.1.0'.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://img.shields.io/github/downloads/Ontheheavens/Forge-Production/total?color=beige&label=Download%20Forge%20Production%20v.1.1.3&style=for-the-badge",
-          "small": true,
-          "source": "forum"
-        },
-        {
-          "url": "https://img.shields.io/github/stars/Ontheheavens/Forge-Production?color=orange&label=Star%20Repository&style=for-the-badge",
-          "small": true,
-          "source": "forum"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Content%20Preview.png",
-          "aiCaption": "A complex collage of game interface screenshots detailing hullmods, abilities, and production reports.",
-          "aiKind": "other",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Acquisition.png",
-          "aiCaption": "Two event screens titled 'Locate Domain-era mothership' and 'Investigate and recover autoforge tech' with text options.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Conversions%20Spreadsheet.png",
-          "aiCaption": "A detailed spreadsheet table showing processing capacities by modules and goods processed for one cycle.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        }
-      ]
-    },
     "forge-production": {
       "summary": "Acquire production hullmods from derelict mothership.",
       "categories": [
@@ -34405,6 +34388,88 @@
           "aiCaption": "A banner showing a ship and industrial scenes with the text 'Version 1.1.0'.",
           "aiKind": "banner",
           "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Content%20Preview.png",
+          "aiCaption": "A complex collage of game interface screenshots detailing hullmods, abilities, and production reports.",
+          "aiKind": "other",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Acquisition.png",
+          "aiCaption": "Two event screens titled 'Locate Domain-era mothership' and 'Investigate and recover autoforge tech' with text options.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Conversions%20Spreadsheet.png",
+          "aiCaption": "A detailed spreadsheet table showing processing capacities by modules and goods processed for one cycle.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        }
+      ]
+    },
+    "forge-production-2": {
+      "summary": "Acquire production hullmods from derelict mothership.",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "rawCategories": [
+        "Miscellaneous Mods"
+      ],
+      "addedOn": "2021-11-14",
+      "editedOn": "2024-04-17",
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "removing": {
+          "quote": "Cannot be removed from games in which it was already used.",
+          "answer": "no"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Forge Production",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29778.msg436803#msg436803",
+          "id": "forge-production",
+          "authors": [
+            "alaricdragon",
+            "Ontheheavens"
+          ],
+          "gameVersion": "0.98a",
+          "modVersion": "1.1.13",
+          "threadLastPostOn": "2026-11-21"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Title.png",
+          "aiCaption": "The mod title 'Forge Production' in blue neon text.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ontheheavens/Forge-Production/main/images/Art.png",
+          "aiCaption": "A banner showing a ship and industrial scenes with the text 'Version 1.1.0'.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://img.shields.io/github/downloads/Ontheheavens/Forge-Production/total?color=beige&label=Download%20Forge%20Production%20v.1.1.3&style=for-the-badge",
+          "small": true,
+          "source": "forum"
+        },
+        {
+          "url": "https://img.shields.io/github/stars/Ontheheavens/Forge-Production?color=orange&label=Star%20Repository&style=for-the-badge",
+          "small": true,
           "source": "forum"
         },
         {
@@ -37208,7 +37273,17 @@
           },
           {
             "name": "Unknown Skies",
-            "id": "unknown-skies-3"
+            "id": "unknown-skies"
+          },
+          {
+            "name": "LunaLib",
+            "id": "lunalib",
+            "via": "Unknown Skies"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "LunaLib"
           }
         ]
       },
@@ -40518,6 +40593,42 @@
         }
       ]
     },
+    "hegemony-expeditionary-auxiliary-fleet-2": {
+      "summary": "Hegemony Expeditionary Auxiliary variants of both civillian ships and armed freighters. \"Expeditionary\" upgrades go a bit further than the typical Auxiliary upgrade package. Expeditionary Auxiliary ships include: Shepherd, Cerberus, Mule, and Venture.",
+      "categories": [
+        "Content expansions"
+      ],
+      "rawCategories": [
+        "Content Expansions"
+      ],
+      "addedOn": "2020-11-25",
+      "editedOn": "2021-04-12",
+      "requirements": {
+        "optional": [
+          {
+            "name": "Nexerelin",
+            "id": "nexerelin"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Hegemony Expeditionary Auxiliary Fleet",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=11948.0",
+          "id": "hegemony-expeditionary-auxiliary-fleet",
+          "authors": [
+            "PCCL"
+          ],
+          "gameVersion": "0.8a",
+          "modVersion": "1.1",
+          "threadLastPostOn": "2022-07-19"
+        }
+      ]
+    },
     "hegemony-expeditionary-auxiliary-fleet": {
       "summary": "Reskinned Venture, Mule, and Sheppherd class ships with hegemony upgrades upgraded variants and campaign integration",
       "categories": [
@@ -40552,42 +40663,6 @@
           "aiKind": "screenshot",
           "aiFit": "good",
           "source": "forum"
-        }
-      ]
-    },
-    "hegemony-expeditionary-auxiliary-fleet-2": {
-      "summary": "Hegemony Expeditionary Auxiliary variants of both civillian ships and armed freighters. \"Expeditionary\" upgrades go a bit further than the typical Auxiliary upgrade package. Expeditionary Auxiliary ships include: Shepherd, Cerberus, Mule, and Venture.",
-      "categories": [
-        "Content expansions"
-      ],
-      "rawCategories": [
-        "Content Expansions"
-      ],
-      "addedOn": "2020-11-25",
-      "editedOn": "2021-04-12",
-      "requirements": {
-        "optional": [
-          {
-            "name": "Nexerelin",
-            "id": "nexerelin"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Hegemony Expeditionary Auxiliary Fleet",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=11948.0",
-          "id": "hegemony-expeditionary-auxiliary-fleet",
-          "authors": [
-            "PCCL"
-          ],
-          "gameVersion": "0.8a",
-          "modVersion": "1.1",
-          "threadLastPostOn": "2022-07-19"
         }
       ]
     },
@@ -43274,7 +43349,22 @@
         "Misc. Campaign Mods"
       ],
       "addedOn": "2020-02-17",
-      "editedOn": "2025-10-23",
+      "editedOn": "2026-11-30",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "industrial-evolution",
+          "modName": "Industrial.Evolution",
+          "seenOn": "2026-12-01",
+          "oldVersion": "4.1.b",
+          "newVersion": "5.1.a",
+          "gameVersion": "0.98.5a",
+          "updateNote": {
+            "quote": "Not save compatible with 4.1",
+            "answer": "no"
+          }
+        }
+      ],
       "requirements": {
         "required": [
           {
@@ -46631,7 +46721,8 @@
             "Timid"
           ],
           "gameVersion": "0.98.5a-RC8",
-          "modVersion": "3.2.4support4"
+          "modVersion": "3.2.4support4",
+          "threadLastPostOn": "2026-11-30"
         }
       ],
       "gallery": [
@@ -46856,7 +46947,7 @@
         ]
       },
       "addedOn": "2026-04-02",
-      "editedOn": "2026-10-07",
+      "editedOn": "2026-11-30",
       "requirements": {
         "optional": [
           {
@@ -51022,70 +51113,6 @@
         }
       ]
     },
-    "logistics-notifications": {
-      "summary": "This utility mod shows how many days you have until you run out of supplies.",
-      "categories": [
-        "Utilities"
-      ],
-      "rawCategories": [
-        "Utility mods"
-      ],
-      "addedOn": "2019-12-02",
-      "editedOn": "2026-11-16",
-      "lastReleaseDate": "2026-11-17T00:00:00.000Z",
-      "releases": [
-        {
-          "modId": "logistics-notifications",
-          "modName": "Logistics Notifications",
-          "seenOn": "2026-11-17",
-          "oldVersion": "1.7.2",
-          "newVersion": "1.7.3",
-          "gameVersion": "0.98.5a",
-          "changelogNotes": "Update to 0.98.5"
-        },
-        {
-          "modId": "logistics-notifications",
-          "modName": "Logistics Notifications",
-          "seenOn": "2026-10-30",
-          "oldVersion": "1.7.1",
-          "newVersion": "1.7.2",
-          "gameVersion": "0.98a",
-          "changelogNotes": "Fixed crashes when supply or fuel usage is 0."
-        }
-      ],
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Logistics Notifications",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=35658.0",
-          "id": "loadout-sharing",
-          "authors": [
-            "SafariJohn"
-          ],
-          "gameVersion": "0.98.5a",
-          "threadLastPostOn": "2026-06-28"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/OmonWE1.png",
-          "aiCaption": "A logo with the text 'LOG NOT' surrounded by red hash symbols and green triangles.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/XBQzq9p.png",
-          "aiCaption": "A game interface showing supply statistics, including credits, crew numbers, and '~607 days of supply'.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        }
-      ]
-    },
     "loadout-sharing": {
       "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
       "categories": [
@@ -51150,6 +51177,70 @@
         {
           "url": "https://img.shields.io/github/v/release/WolframSegler/LoadoutSharing?label=Other%20Versions&style=for-the-badge",
           "small": true,
+          "source": "forum"
+        }
+      ]
+    },
+    "logistics-notifications": {
+      "summary": "This utility mod shows how many days you have until you run out of supplies.",
+      "categories": [
+        "Utilities"
+      ],
+      "rawCategories": [
+        "Utility mods"
+      ],
+      "addedOn": "2019-12-02",
+      "editedOn": "2026-11-16",
+      "lastReleaseDate": "2026-11-17T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "logistics-notifications",
+          "modName": "Logistics Notifications",
+          "seenOn": "2026-11-17",
+          "oldVersion": "1.7.2",
+          "newVersion": "1.7.3",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "Update to 0.98.5"
+        },
+        {
+          "modId": "logistics-notifications",
+          "modName": "Logistics Notifications",
+          "seenOn": "2026-10-30",
+          "oldVersion": "1.7.1",
+          "newVersion": "1.7.2",
+          "gameVersion": "0.98a",
+          "changelogNotes": "Fixed crashes when supply or fuel usage is 0."
+        }
+      ],
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Logistics Notifications",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=35658.0",
+          "id": "loadout-sharing",
+          "authors": [
+            "SafariJohn"
+          ],
+          "gameVersion": "0.98.5a",
+          "threadLastPostOn": "2026-06-28"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/OmonWE1.png",
+          "aiCaption": "A logo with the text 'LOG NOT' surrounded by red hash symbols and green triangles.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/XBQzq9p.png",
+          "aiCaption": "A game interface showing supply statistics, including credits, crew numbers, and '~607 days of supply'.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
           "source": "forum"
         }
       ]
@@ -52024,7 +52115,7 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-2"
+            "id": "diable-avionics-4"
           },
           {
             "name": "LazyLib",
@@ -52934,6 +53025,30 @@
         }
       ]
     },
+    "metelson-industries": {
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2014-06-30",
+      "editedOn": "2024-03-12",
+      "sameNameMods": [
+        {
+          "title": "Metelson Industries",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29549.0",
+          "id": "metelson-industries-2",
+          "authors": [
+            "Knight Chase",
+            "Petra aka Az the Squishy"
+          ],
+          "gameVersion": "0.97a",
+          "modVersion": "2.0.3",
+          "threadLastPostOn": "2026-09-26"
+        }
+      ]
+    },
     "metelson-industries-2": {
       "summary": "Metelson Industries boasts a lengthy history, yet it was only in the last 300 cycles that it evolved to compete with Tri-Tachyon.",
       "categories": [
@@ -52988,30 +53103,6 @@
           "aiKind": "logo",
           "aiFit": "good",
           "source": "forum"
-        }
-      ]
-    },
-    "metelson-industries": {
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2014-06-30",
-      "editedOn": "2024-03-12",
-      "sameNameMods": [
-        {
-          "title": "Metelson Industries",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29549.0",
-          "id": "metelson-industries-2",
-          "authors": [
-            "Knight Chase",
-            "Petra aka Az the Squishy"
-          ],
-          "gameVersion": "0.97a",
-          "modVersion": "2.0.3",
-          "threadLastPostOn": "2026-09-26"
         }
       ]
     },
@@ -54461,7 +54552,8 @@
             "scarface"
           ],
           "gameVersion": "0.98.5a",
-          "modVersion": "0.98.5a-RC9"
+          "modVersion": "0.98.5a-RC9",
+          "threadLastPostOn": "2026-11-30"
         }
       ],
       "gallery": [
@@ -55970,7 +56062,7 @@
         }
       ]
     },
-    "my-little-pony-78": {
+    "my-little-pony-80": {
       "summary": "So it's finally happening. Be it your worst fear or your dream of a pony mod is coming to Starfarer come true.",
       "addedOn": "2012-05-17",
       "editedOn": "2012-07-07",
@@ -57737,7 +57829,7 @@
           "dividebyone"
         ]
       },
-      "addedOn": "2025-03-29",
+      "addedOn": "2025-03-30",
       "editedOn": "2026-11-12",
       "lastReleaseDate": "2026-08-25T00:00:00.000Z",
       "releases": [
@@ -58677,7 +58769,7 @@
         "optional": [
           {
             "name": "Forge Production",
-            "id": "forge-production-2"
+            "id": "forge-production"
           },
           {
             "name": "Nijigen Extend || Standalone Pack || Update 08/31 [YREX]",
@@ -63877,7 +63969,7 @@
         "Ship Pack"
       ],
       "addedOn": "2022-03-05",
-      "editedOn": "2025-04-09",
+      "editedOn": "2026-11-30",
       "conflicts": [
         {
           "name": "Mods that affect the Sindrian Diktat .faction file",
@@ -68359,7 +68451,7 @@
           },
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-2"
+            "id": "diable-avionics-4"
           },
           {
             "name": "MagicLib",
@@ -69603,7 +69695,7 @@
         },
         {
           "name": "Diable Avionics",
-          "id": "diable-avionics-2",
+          "id": "diable-avionics-4",
           "quote": "Diable Avionics: All ship systems that switch player control to fighters, under certain conditions, will CTD.",
           "type": "withNotes"
         },
@@ -71829,8 +71921,7 @@
             "starficz"
           ],
           "gameVersion": "0.98.5a",
-          "modVersion": "4.0.0",
-          "threadLastPostOn": "2026-11-28"
+          "modVersion": "4.0.0"
         }
       ],
       "gallery": [
@@ -73362,7 +73453,7 @@
       "conflicts": [
         {
           "name": "Unknown Skies",
-          "id": "unknown-skies-3",
+          "id": "unknown-skies",
           "quote": "Unknown Skies - Rogue Planets runs after normal sector generation. Its new planet types are made by converting existing worlds, so they appear alongside Unknown Skies' types rather than competing with them, and its conditions can roll on Unknown Skies planets too. Mods that replace the whole sector layout haven't been tested.",
           "type": "withNotes"
         }
@@ -74763,6 +74854,7 @@
         "Utilities"
       ],
       "addedOn": "2026-07-31",
+      "editedOn": "2026-11-30",
       "types": [
         "tool"
       ],
@@ -74873,6 +74965,7 @@
         "Utilities"
       ],
       "addedOn": "2026-07-31",
+      "editedOn": "2026-11-30",
       "types": [
         "tool"
       ],
@@ -77714,9 +77807,17 @@
         "Quests and Bars"
       ],
       "addedOn": "2019-08-04",
-      "editedOn": "2025-10-19",
-      "lastReleaseDate": "2026-11-25T00:00:00.000Z",
+      "editedOn": "2026-11-30",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
+        {
+          "modId": "secrets-of-the-frontier",
+          "modName": "Secrets of the Frontier",
+          "seenOn": "2026-12-01",
+          "oldVersion": "0.15.3",
+          "newVersion": "0.15.3a",
+          "gameVersion": "0.98.5a"
+        },
         {
           "modId": "secrets-of-the-frontier",
           "modName": "Secrets of the Frontier",
@@ -80678,7 +80779,7 @@
           },
           {
             "name": "Unknown Skies",
-            "id": "unknown-skies-3"
+            "id": "unknown-skies"
           },
           {
             "name": "Hyperdrive",
@@ -87240,13 +87341,15 @@
             "banano of doom"
           ],
           "gameVersion": "0.98.5a",
-          "modVersion": "20261108"
+          "modVersion": "20261108",
+          "threadLastPostOn": "2026-11-30"
         }
       ]
     },
     "threat-detected-2": {
       "summary": "silly little sidbar plugin that helps locating threat fleets only enabled enabled after finding the onslaught mk1, or obtaining threat detection mem flag through other means only active when panel is added to sidebar, remove panel to turn it off when active will check current system for any threat fleets in it will beep at you if there are any in system will beep faster the closer you are to any of them only tracks one closest fleet at a time",
       "addedOn": "2025-04-16",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
         {
@@ -93587,7 +93690,7 @@
           },
           {
             "name": "Unknown Skies",
-            "id": "unknown-skies-3"
+            "id": "unknown-skies"
           },
           {
             "name": "Upgraded Rotary Weapons",
@@ -97354,9 +97457,18 @@
         ]
       },
       "addedOn": "2016-04-20",
-      "editedOn": "2025-06-07",
-      "lastReleaseDate": "2026-11-30T00:00:00.000Z",
+      "editedOn": "2026-11-30",
+      "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
+        {
+          "modId": "underworld",
+          "modName": "Underworld",
+          "seenOn": "2026-12-01",
+          "oldVersion": "1.9.0",
+          "newVersion": "1.9.0b",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "Fixed Cabal submarket-related NPE in Normal Mode"
+        },
         {
           "modId": "underworld",
           "modName": "Underworld",
@@ -97830,76 +97942,6 @@
         }
       ]
     },
-    "unknown-skies-3": {
-      "summary": "Explore new systems, with more varied planets and backgrounds.",
-      "addedOn": "2024-02-26",
-      "editedOn": "2024-03-08",
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Interestingly, this means US can be added mid-playthrough and it will add the new backgrounds.",
-          "answer": "yes"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Unknown Skies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29876.0",
-          "id": "unknown-skies",
-          "authors": [
-            "JamesTripleQ",
-            "Tartiflette"
-          ],
-          "gameVersion": "0.98a",
-          "modVersion": "3.0.3",
-          "threadLastPostOn": "2026-11-20"
-        },
-        {
-          "title": "Unknown Skies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=12041.0",
-          "id": "unknown-skies-2",
-          "authors": [
-            "Tartiflette"
-          ],
-          "gameVersion": "0.95.1a",
-          "modVersion": "1.00rc2",
-          "threadLastPostOn": "2025-12-10"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/0OFyLKT.png",
-          "aiCaption": "A wide title banner with the text 'UNKNOWN SKIES' in large white letters over a space background.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/NrqyfZN.jpg",
-          "aiCaption": "A screenshot of a space scene featuring a large planet, an asteroid belt, and a black hole or dark object on the left.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/hD7VqEl.jpg",
-          "aiCaption": "A screenshot showing a red star and a planet with a text box titled 'Zeta Bentzon Disk I, Dust World' describing the planet's conditions.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/g4jKULI.jpg",
-          "aiCaption": "A screenshot of the planetary survey interface for 'Epsilon Kardashev I, Methane World', showing hazard ratings and resource requirements.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        }
-      ]
-    },
     "unknown-skies": {
       "summary": "An update to Tartiflette's amazing mod, significantly expanding the variety of systems and planets encountered while exploring.",
       "categories": [
@@ -97981,6 +98023,76 @@
           "aiCaption": "A button graphic labeled 'Download' with the subtitle 'Pioneer the new Frontiers'.",
           "aiKind": "button",
           "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/NrqyfZN.jpg",
+          "aiCaption": "A screenshot of a space scene featuring a large planet, an asteroid belt, and a black hole or dark object on the left.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/hD7VqEl.jpg",
+          "aiCaption": "A screenshot showing a red star and a planet with a text box titled 'Zeta Bentzon Disk I, Dust World' describing the planet's conditions.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/g4jKULI.jpg",
+          "aiCaption": "A screenshot of the planetary survey interface for 'Epsilon Kardashev I, Methane World', showing hazard ratings and resource requirements.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        }
+      ]
+    },
+    "unknown-skies-3": {
+      "summary": "Explore new systems, with more varied planets and backgrounds.",
+      "addedOn": "2024-02-26",
+      "editedOn": "2024-03-08",
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Interestingly, this means US can be added mid-playthrough and it will add the new backgrounds.",
+          "answer": "yes"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Unknown Skies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29876.0",
+          "id": "unknown-skies",
+          "authors": [
+            "JamesTripleQ",
+            "Tartiflette"
+          ],
+          "gameVersion": "0.98a",
+          "modVersion": "3.0.3",
+          "threadLastPostOn": "2026-11-20"
+        },
+        {
+          "title": "Unknown Skies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=12041.0",
+          "id": "unknown-skies-2",
+          "authors": [
+            "Tartiflette"
+          ],
+          "gameVersion": "0.95.1a",
+          "modVersion": "1.00rc2",
+          "threadLastPostOn": "2025-12-10"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/0OFyLKT.png",
+          "aiCaption": "A wide title banner with the text 'UNKNOWN SKIES' in large white letters over a space background.",
+          "aiKind": "banner",
+          "aiFit": "good",
           "source": "forum"
         },
         {
@@ -101323,14 +101435,14 @@
       ]
     },
     "wasdmove": {
-      "summary": "I've always wanted to be able to move my fleet around the campaign map using WASD instead of constantly clicking. I wanted to keep the original movement mechanics and still be able to use the mouse whenever I felt like it. So I decided to make a small mod that does exactly that.",
+      "summary": "WASD Move lets you steer your fleet on the campaign map with WASD or the arrow keys. It uses Starsector's normal movement physics, and you can switch back to mouse navigation by clicking a destination.",
       "addedOn": "2026-11-27",
-      "editedOn": "2026-11-28",
+      "editedOn": "2026-11-30",
       "types": [
         "mod"
       ],
       "aiUse": {
-        "quote": "All code in this mod was generated using AI:\nCode: ChatGPT Codex (GPT-6.2 Sol, High reasoning effort)\nAdditional training data: None\nNo other mod assets were generated using AI.",
+        "quote": "All code in this mod was generated using AI:\nCode: ChatGPT Codex (GPT-6.2 Sol, High reasoning effort)\nAdditional training data: None\nI tested the mod in Starsector. No AI-generated art or audio is included.",
         "usesAi": true,
         "uses": [
           {
@@ -105117,7 +105229,7 @@
         "Miscellaneous Mods"
       ],
       "addedOn": "2025-02-11",
-      "editedOn": "2025-02-15",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
         {
@@ -105185,6 +105297,7 @@
         "Miscellaneous Mods"
       ],
       "addedOn": "2025-02-07",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
         {
@@ -105244,7 +105357,7 @@
         "Libraries"
       ],
       "addedOn": "2025-02-07",
-      "editedOn": "2026-01-10",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
         {
@@ -105282,6 +105395,7 @@
     "biggerabilitybar": {
       "summary": "vanilla starsector has total of 50 ability slots, spread across 5 toolbars... this mod allows you to use ALL of them, at the same time!",
       "addedOn": "2026-06-10",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
         {
@@ -106154,6 +106268,7 @@
     "systemrescan": {
       "summary": "somewhat of a spiritual successor of the old \"object analysis\" https://fractalsoftworks.com/forum/index.php?topic=20331.0 given that the original doesn't _quite_ work all that well and takes up an ability slot, i decided to just remake it from scratch as a sidebar plugin that way it always stays on screen and doesn't require on-hover action runs passively when enabled, rescans system every 10 seconds or when you enter new starsystem",
       "addedOn": "2025-05-02",
+      "editedOn": "2026-11-30",
       "lastReleaseDate": "2026-12-01T00:00:00.000Z",
       "releases": [
         {
