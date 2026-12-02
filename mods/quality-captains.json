@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:07:17.363193Z",
+  "generatedAt": "2026-12-02T19:09:15.813024Z",
   "listing": {
     "id": "quality-captains",
     "name": "Quality Captains",
@@ -51,7 +51,12 @@
       "required": [
         {
           "name": "MagicLib",
-          "id": "magiclib-2"
+          "id": "magiclib"
+        },
+        {
+          "name": "LazyLib",
+          "id": "lazylib",
+          "via": "MagicLib"
         }
       ]
     }
@@ -149,7 +154,12 @@
     "required": [
       {
         "name": "MagicLib",
-        "id": "magiclib-2"
+        "id": "magiclib"
+      },
+      {
+        "name": "LazyLib",
+        "id": "lazylib",
+        "via": "MagicLib"
       }
     ],
     "optional": [
