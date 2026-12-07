@@ -100,7 +100,7 @@ const COST = {
 /// none of these is the one a close spelling is tried for.
 const IDENTITY = new Set(['name', 'namePiece', 'initials', 'person']);
 
-/// Everything worked out for a mod, kept so it is done once per mod. Keyed on
+/// Everything prepared for a mod, kept so it is done once per mod. Keyed on
 /// the mod itself, because two mods can share a name.
 const factsByMod = new WeakMap();
 

@@ -60,7 +60,7 @@ const SORTS = [
   { key: 'random', label: 'Random' },
 ];
 
-/// A new number to shuffle by. The shuffle is worked out from it rather than
+/// A new number to shuffle by. The shuffle is calculated from it rather than
 /// drawn fresh each time, so turning a page or changing a filter keeps the same
 /// order, and it rides in the address so a link brings back the same shuffle.
 function newSeed() {
@@ -1054,7 +1054,7 @@ function storeSavedFilters(list) {
 /// `current()` gives the filters on the page as a query, and `apply(query)`
 /// puts a saved one in their place. The saved filter that matches what is on
 /// the page is marked, and its name shown on the button. Which one is in use
-/// is worked out each time by comparing filters, never stored, so changing a
+/// is found each time by comparing filters, never stored, so changing a
 /// filter after picking one simply stops it matching.
 ///
 /// `asPanel` gives the plain list for the side column's folding panel rather
@@ -1411,7 +1411,7 @@ export function sortMods(mods, sort, currentVersion, search = '', seed = 1) {
 
   const sorted = [...mods];
   if (sort === 'relevance') {
-    // The same scores the filter worked out, so nothing is scored twice.
+    // The same scores the filter calculated, so nothing is scored twice.
     sorted.sort((a, b) => searchScore(b, search) - searchScore(a, search)
       || byName(a, b));
   } else if (sort === 'newest') sorted.sort(newestFirst((m) => m.addedOn));

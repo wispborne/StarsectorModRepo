@@ -1348,7 +1348,7 @@ export function showPicture(images, at = 0) {
     const all = [...pointers.values()];
     if (all.length >= 2) {
       // A pinch: the spread between the fingers sets the zoom, and the
-      // midpoint's travel drags at the same time. Worked out from where the
+      // midpoint's travel drags at the same time. Measured from where the
       // gesture began, not from the last move, so nothing drifts.
       gestureMoved = true;
       const spread = Math.hypot(all[1].x - all[0].x, all[1].y - all[0].y);

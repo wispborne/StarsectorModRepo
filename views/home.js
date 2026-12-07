@@ -1,7 +1,7 @@
 // Home: the mods added recently, the categories, then what came out recently.
 //
 // The release feed is the heart of the page. It is not "threads somebody
-// replied to" — it is mods whose version actually moved forward, worked out by
+// replied to" — it is mods whose version actually moved forward, found by
 // comparing saved copies of the data over time.
 
 import {

@@ -142,7 +142,7 @@
 
    Every theme but Light is a dark one. This first block puts back the dark version of
    everything that is not the theme's own colours, for a reader whose computer
-   asks for light pages, and works out the see-through strengths of the
+   asks for light pages, and calculates the see-through strengths of the
    theme's colours from the colours themselves. It also covers Browser Default,
    which uses Independents on dark pages. */
 [data-theme]:where(:not([data-theme="dark"])), :root:where(:not([data-theme])) {
@@ -1992,7 +1992,7 @@ a.chip.needed.conflict.calm:hover { background: var(--primary-soft); }
 .prose .size-biggest { font-size: var(--type-title); line-height: 1.15; }
 
 /* The author's own colour, kept to a lightness that reads on this theme. The
-   first line is for browsers that cannot work out a colour from another; it
+   first line is for browsers that cannot mix a colour from another; it
    pulls the colour toward the ordinary text colour, which always reads. */
 .prose .author-colour {
   color: color-mix(in srgb, var(--c) 60%, var(--text));
@@ -2018,7 +2018,7 @@ a.chip.needed.conflict.calm:hover { background: var(--primary-soft); }
    (the --box-* names at the top): on dark pages a faint wash of the colour,
    with its hue made stronger so a pale green still reads as green; on light
    pages close to the author's own. The first background line is for browsers
-   that cannot work out a colour from another. A setting that is not there
+   that cannot mix a colour from another. A setting that is not there
    leaves the colour, line or width that uses it out. */
 .prose table {
   --bg: initial; --line: initial; --pad: initial; --round: initial; --w: initial;
@@ -2319,7 +2319,7 @@ body.picture-open { overflow: hidden; }
 /* --- See raw info --- */
 
 /* The debugging fold at the foot of a mod's page. Quiet on purpose: it is for
-   working out why a page looks wrong, not part of the page. */
+   finding out why a page looks wrong, not part of the page. */
 .raw-info > summary {
   cursor: pointer; width: max-content;
   color: var(--text-dim); font-size: var(--type-small);
