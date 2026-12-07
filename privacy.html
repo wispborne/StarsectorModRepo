@@ -3,7 +3,7 @@
      root. Keep it true of the code: a change to how Discord is read, which LLM
      reads posts, or what is published means changing this file and its date. -->
 <p class="ai-warning" role="note"><span class="warning-icon"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/><path d="M14.5 16.05a3.5 3.5 0 0 0 -5 0"/><path d="M8.5 11.5l1.5 -1.5l-1.5 -1.5"/><path d="M15.5 11.5l-1.5 -1.5l1.5 -1.5"/></svg></span><span>Warning: the privacy policy is all AI slop (but it is accurate).</span></p>
-<p class="policy-date">Last updated November 16, 2026.</p>
+<p class="policy-date">Last updated December 6, 2026.</p>
 <p>Starmodder is a list of Starsector mods, made by one person, Wisp. This page covers the
      Starmodder website and its Discord app, <strong>Starmodder Catalog</strong>. It says what they
      collect, what is published, how long things are kept, and how to opt out or have your data
@@ -29,6 +29,14 @@
      member lists or anyone's online status.</p>
 <h3>From Nexus Mods</h3>
 <p>The public pages of Starsector mods: name, author, summary, description and pictures.</p>
+<h3>From mod downloads</h3>
+<p>The files that mods offer for download are read for two small files inside them:
+     <code>mod_info.json</code> (the mod's id, name, version, game version and required mods) and
+     the Version Checker file. Only those details are kept, a few KB per mod. Where the host
+     allows it, only the parts of the download that hold them are fetched. Otherwise the whole
+     file is downloaded, read and deleted straight away. When a download link leads to a web page
+     instead of a file, the AI language model described below may be shown that page's title and
+     links to pick the download.</p>
 
 <h2>How it is used</h2>
 <ul>
@@ -51,6 +59,9 @@
           of the post, short quotes about its versions, save compatibility, conflicts and AI use,
           links to its pictures and downloads, its dates, and a link back to the thread. The rest of
           the post's text is not published.</li>
+     <li>From a mod's download: its mod id (the <code>id</code> in <code>mod_info.json</code>),
+          and, for TriOS, its version, game version, required mods and the address of its Version
+          Checker file.</li>
 </ul>
 <p>GitHub keeps a history of the repository, so older versions of these files stay there. Versions
      from before mid-November 2026 also include the full text of Discord posts.</p>

@@ -1691,6 +1691,12 @@ button.check-row { align-items: center; }
 .badge.dim { color: var(--text-dim); }
 .side-value { min-width: 0; overflow-wrap: anywhere; }
 .side-value .dim { color: var(--text-dim); }
+/* The mod id in Details, in a fixed-width font so it reads as the exact
+   letters to type, not as words. */
+.game-mod-id {
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace;
+  font-size: 0.92em; color: var(--text); overflow-wrap: anywhere;
+}
 /* "More by" and "Similar mods" in the side column: one row per mod, a small
    picture, the name with its game version at the right, and a dim line under
    the name. The name is white like every mod name, and turns cyan under the

@@ -1,4 +1,4 @@
-// One mod's own page, at an address built from its permanent id. The id never
+// One mod's own page, at an address built from its catalog id. The id never
 // changes, so this address holds even when the mod's thread is renamed by its
 // next release.
 //
@@ -1638,6 +1638,7 @@ function facts(detail) {
       ? sideFact('Mod version', el('span', { text: listing.modVersion, title: MOD_VERSION_NOTE }),
         { beside: true })
       : null,
+    listing.gameModId ? modIdFact(listing.gameModId) : null,
     (listing.categories || []).length
       ? categories(listing.categories, rawDiffers ? raw : null)
       : null,
@@ -1648,6 +1649,15 @@ function facts(detail) {
     day('Thread last posted', listing.threadLastPostOn || detail.threadLastPostOn, null),
     aiUseFact(detail.aiUse),
   ]);
+}
+
+/// The id the game and mod managers know the mod by, from its mod_info.json.
+/// Plain text, so it can be selected and copied like any other words.
+function modIdFact(gameModId) {
+  return sideFact('Mod id', el('code', { class: 'game-mod-id', text: gameModId }), {
+    beside: true,
+    labelTitle: "The id in the mod's mod_info.json, which the game and mod managers use.",
+  });
 }
 
 /// What the author says about using AI tools to make the mod, in plain words

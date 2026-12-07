@@ -1655,7 +1655,7 @@ const FAVORITES_KEY = 'starmodderMyList';
 /// whatever page is open both watch them.
 const favoriteWatchers = new Set();
 
-/// The favorited mod ids, in the order they were added.
+/// The favorited catalog ids, in the order they were added.
 export function favorites() {
   try {
     const saved = JSON.parse(localStorage.getItem(FAVORITES_KEY) || '[]');

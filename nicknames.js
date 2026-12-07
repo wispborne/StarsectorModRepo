@@ -1,4 +1,4 @@
-// Manual search aliases keyed by permanent mod id. Add only names that
+// Manual search aliases keyed by catalog id. Add only names that
 // cannot be derived from the title or found in the author’s post.
 
 export const NICKNAMES = {

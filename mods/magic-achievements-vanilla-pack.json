@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-06T19:08:43.624392Z",
+  "generatedAt": "2026-12-07T07:07:46.115085Z",
   "listing": {
     "id": "magic-achievements-vanilla-pack",
+    "gameModId": "wisp_magicAchievementsVanillaPack",
     "name": "Magic Achievements: Vanilla Pack",
     "authors": [
       "Wispborne"
@@ -47,7 +48,12 @@
       "required": [
         {
           "name": "MagicLib",
-          "id": "magiclib-2"
+          "id": "magiclib"
+        },
+        {
+          "name": "LazyLib",
+          "id": "lazylib",
+          "via": "MagicLib"
         }
       ]
     }
@@ -127,7 +133,12 @@
     "required": [
       {
         "name": "MagicLib",
-        "id": "magiclib-2"
+        "id": "magiclib"
+      },
+      {
+        "name": "LazyLib",
+        "id": "lazylib",
+        "via": "MagicLib"
       }
     ]
   }

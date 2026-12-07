@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:08:43.624392Z",
+  "generatedAt": "2026-12-07T07:07:46.115085Z",
   "listing": {
     "id": "magic-bounties-vanilla-pack-1-0-2-formerly-locked-and-loaded",
     "name": "Magic Bounties: Vanilla Pack 1.0.2 (formerly Locked and Loaded)",
@@ -49,7 +49,12 @@
       "required": [
         {
           "name": "MagicLib",
-          "id": "magiclib-2"
+          "id": "magiclib"
+        },
+        {
+          "name": "LazyLib",
+          "id": "lazylib",
+          "via": "MagicLib"
         }
       ]
     }
@@ -137,7 +142,12 @@
     "required": [
       {
         "name": "MagicLib",
-        "id": "magiclib-2"
+        "id": "magiclib"
+      },
+      {
+        "name": "LazyLib",
+        "id": "lazylib",
+        "via": "MagicLib"
       }
     ]
   }

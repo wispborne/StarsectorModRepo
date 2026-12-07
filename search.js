@@ -91,6 +91,9 @@ const COST = {
   category: 20,
   version: 20,
   summary: 40,
+  // The id in mod_info.json. Typed whole, it names the mod as surely as its
+  // name does (see scoreTerm); only part of it is a weaker hint.
+  modId: 30,
 };
 
 /// The kinds of fact that say who or what the mod is. A typed word that hits
@@ -148,13 +151,18 @@ function factsOf(mod) {
   add(mod.gameVersion, COST.version, 'version');
   add(mod.modVersion, COST.version, 'version');
   add(mod.summary, COST.summary, 'summary');
+  const modId = normalize(mod.gameModId);
+  if (modId) {
+    add(modId, COST.modId, 'modId');
+    add(squash(modId), COST.modId, 'modId');
+  }
 
   const closeWords = new Set();
   for (const text of [...names, ...people]) {
     for (const word of text.split(' ')) if (word) closeWords.add(word);
   }
 
-  const facts = { terms: [...terms.values()], names, nameWords, closeWords: [...closeWords] };
+  const facts = { terms: [...terms.values()], names, nameWords, closeWords: [...closeWords], modId };
   factsByMod.set(mod, facts);
   return facts;
 }
@@ -180,6 +188,8 @@ function scoreTerm(tag, wanted) {
   // Typing a mod's initials exactly is naming it, near enough: as good as a
   // name that starts with what was typed.
   if (score === 100 && tag.kind === 'initials') score += 40;
+  // Typing a mod's id whole is naming it.
+  if (score === 100 && tag.kind === 'modId') score += tag.cost;
   return score - tag.cost;
 }
 
@@ -291,6 +301,8 @@ const FIELDS = {
   version: (mod) => [mod.gameVersion],
   gameversion: (mod) => [mod.gameVersion],
   modversion: (mod) => [mod.modVersion],
+  // The id in the mod's mod_info.json.
+  id: (mod) => [mod.gameModId],
   // Where the mod was posted: forum or discord. `source:` was its first
   // name and `from:` its second. Both still work, so old links keep working.
   'posted-on': (mod) => mod.sources || [],
@@ -440,6 +452,7 @@ function nameBonus(facts, group) {
     if (name.startsWith(joined)) bonus = Math.max(bonus, 40);
     else if (name.includes(joined)) bonus = Math.max(bonus, 30);
   }
+  if (facts.modId && (facts.modId === joined || squash(facts.modId) === squashed)) return 60;
   return bonus;
 }
 
@@ -561,6 +574,7 @@ const COMPLETION_FIELDS = [
   { key: 'category', note: 'Category', group: 'Categories', values: categoryValues },
   { key: 'version', note: 'Game version, e.g. 0.98', group: 'Game versions', values: versionValues },
   { key: 'modversion', note: 'Mod version' },
+  { key: 'id', note: 'Mod id from mod_info.json' },
   {
     key: 'posted-on', note: 'Forum or Discord', group: 'Posted on',
     values: () => [
