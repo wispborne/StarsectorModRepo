@@ -1,0 +1,114 @@
+{
+  "generatedAt": "2026-12-11T19:10:16.170068Z",
+  "listing": {
+    "id": "campaign-smoothing-0-3-x",
+    "gameModId": "campaignSmoothing",
+    "name": "Campaign Smoothing 0.3.x",
+    "displayName": "Campaign Smoothing",
+    "authors": [
+      "Portals"
+    ],
+    "otherAuthorNames": {},
+    "categories": [],
+    "sources": [
+      "forum"
+    ],
+    "gameVersion": "0.98.5a",
+    "modVersion": "0.3.7",
+    "summary": "Campaign Smoothing makes the campaign map less choppy by spreading the game's own campaign work more evenly across frames. It doesn't add or remove anything the game does: anything it updates less often still gets all the time it skipped.",
+    "summaryIsGenerated": false,
+    "aiSummary": "Spreads campaign map updates more evenly across frames to reduce choppiness without changing game logic.",
+    "saveCompat": {
+      "adding": {
+        "answer": "yes"
+      }
+    },
+    "hasDirectDownload": false,
+    "bestDownload": {
+      "url": "https://trilink.wispborne.com/open.html?mod=%7B%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FExiledPortals%2FStarsectorCampaignSmoothing%2Fmain%2FCampaignSmoothing.version%22%2C%22id%22%3A%22campaignSmoothing%22%2C%22version%22%3A%220.3.7%22%7D",
+      "type": "trios",
+      "needsAnotherStep": false
+    },
+    "plainDownload": {
+      "url": "https://github.com/ExiledPortals/StarsectorCampaignSmoothing/releases/latest",
+      "type": "direct",
+      "needsAnotherStep": true
+    },
+    "downloadCount": 2,
+    "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=36870.0",
+    "sourceIsPublic": true,
+    "isWorkInProgress": true,
+    "nicknames": [
+      "Market Stagger"
+    ],
+    "usesAi": true,
+    "aiUses": [
+      {
+        "area": "other",
+        "how": "assisted"
+      }
+    ],
+    "addedOn": "2026-12-11"
+  },
+  "description": "Download | Source (GitHub)\n\nCampaign Smoothing makes the campaign map less choppy by spreading the game's own campaign work more evenly across frames. It doesn't add or remove anything the game does: anything it updates less often still gets all the time it skipped. It's safe to add to or remove from a save, and needs nothing else installed.\n\nStarsector updates every market in the sector on every campaign tick, and several times per frame at higher campaign speeds. Campaign Smoothing updates markets outside your star system in turns, each once every 8 ticks, so that work is spread evenly across frames. Uncolonised planets, whose markets the game updates separately, get the same treatment. Markets in the system you're in still update every tick.\n\nWhen you fast-forward, including with SpeedUp, the game repeats the whole campaign update several times per frame. Campaign Smoothing runs fewer, longer updates instead, so each frame does less work for the same game speed.\n\nIn hyperspace, jump points, gravity wells, asteroids and NPC fleets that are far from your fleet and off screen update every 8 frames instead of every frame. Fleets still move every frame.\n\nMoving the mouse over the map checks only the objects near the cursor, instead of every object in the location (over 20,000 in a busy hyperspace). The check for whether you're in comm relay range runs four times a second instead of every frame.\n\nLarge sector settings and higher game speeds benefit most from these changes, but in my testing performance was improved across the board.\n\nNOTE: this mod is still in early stages. Please report any percieved or confirmed bugs and I will investigate.\n\nKnown differences from vanilla\n\nSpoiler\nThe market differences apply only to markets outside the star system you're in.\n\nEvery market still receives exactly the time that passed, but in fewer, larger steps. Construction, upgrades, temporary price and supply effects, and income changes after a stability change can finish up to about 12 in-game minutes later than usual, or up to about 40 at low frame rates.\nTimers inside market code that fire on an interval run about 6 in-game minutes late on average. Code that counts updates instead of adding up time runs less often.\nOn a tick where the game pauses or unpauses partway through, markets lose or gain that one tick's time.\nUncolonised planets outside your system update about once a second in vanilla and about once every 8 seconds with this mod, so their conditions can react up to about 0.7 in-game days late.\nWhile fast-forwarding, the whole campaign updates in steps of about 1/30 of a second, as it would at 30 FPS, and up to about 1/20 of a second in a single slow frame. At 4x and 60 FPS that is two steps per frame instead of four. The mod times each step and the rest of the frame, and runs the fewest steps that keep the game within 5% of the fastest speed it can reach, so a busy campaign can run slightly below the speed you picked in exchange for steadier frames. The number of steps only changes when that holds for about a second. The market delays above can double.\nIn hyperspace, jump points, gravity wells and asteroids more than 5000 units from your fleet and off screen update once every 8 frames. NPC fleets that far away and off screen run their AI, their CR and repair upkeep, their officers, their ships' buffs and hull mod effects, and their ship counts once every 8 frames, so they react to what they see up to about a tenth of a second later. Their movement, storms, slipstreams and abilities still update every frame.\nThe check for whether you're in comm relay range runs four times a second instead of every frame, so intel that needs a relay can arrive up to a quarter of a second later.\nCombat, the monthly economy update and anything that happens while paused are unchanged.\n\nCompatibility\n\nSafe to add to or remove from an existing save, since the game's own market update is switched back on before every save. Works on Starsector 0.98.5a and 0.98a, with the vanilla launcher and with Fast Rendering. Also works with Mikohime on Java 27 and 28. Works alongside Starsector Prepatcher. While Prepatcher's market scheduler is on, Campaign Smoothing leaves market updates to it and keeps its other changes. Campaign Smoothing was called Market Stagger until 0.1.1, and it also turns itself off while the old Market Stagger is enabled.\n\nDisclaimer\n\nThis mod was created with assistance from Claude Opus 5.5.\n\nLicense\n\nCampaign Smoothing is licensed under the GNU General Public License v3.0.\n\nChangelog\n\nThe changelog is in CHANGELOG.md on GitHub.",
+  "descriptionHtml": "<div class=\"align-center\"><a href=\"https://trilink.wispborne.com/open.html?mod=%7B%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FExiledPortals%2FStarsectorCampaignSmoothing%2Fmain%2FCampaignSmoothing.version%22%2C%22id%22%3A%22campaignSmoothing%22%2C%22version%22%3A%220.3.7%22%7D\" rel=\"nofollow noopener\" target=\"_blank\"><img src=\"https://trilink.wispborne.com/badges/install-badge.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></a><br><br><span class=\"size-big\"><b><a href=\"https://github.com/ExiledPortals/StarsectorCampaignSmoothing/releases/latest\" rel=\"nofollow noopener\" target=\"_blank\">Download</a></b></span> | <a href=\"https://github.com/ExiledPortals/StarsectorCampaignSmoothing\" rel=\"nofollow noopener\" target=\"_blank\">Source (GitHub)</a></div><br>Campaign Smoothing makes the campaign map less choppy by spreading the game's own campaign work more evenly across frames. It doesn't add or remove anything the game does: anything it updates less often still gets all the time it skipped. It's safe to add to or remove from a save, and needs nothing else installed.<br><br>Starsector updates every market in the sector on every campaign tick, and several times per frame at higher campaign speeds. Campaign Smoothing updates markets outside your star system in turns, each once every 8 ticks, so that work is spread evenly across frames. Uncolonised planets, whose markets the game updates separately, get the same treatment. Markets in the system you're in still update every tick.<br><br>When you fast-forward, including with SpeedUp, the game repeats the whole campaign update several times per frame. Campaign Smoothing runs fewer, longer updates instead, so each frame does less work for the same game speed.<br><br>In hyperspace, jump points, gravity wells, asteroids and NPC fleets that are far from your fleet and off screen update every 8 frames instead of every frame. Fleets still move every frame.<br><br>Moving the mouse over the map checks only the objects near the cursor, instead of every object in the location (over 20,000 in a busy hyperspace). The check for whether you're in comm relay range runs four times a second instead of every frame.<br><br>Large sector settings and higher game speeds benefit most from these changes, but in my testing performance was improved across the board.<br><br>NOTE: this mod is still in early stages. Please report any percieved or confirmed bugs and I will investigate.<br><br><span class=\"size-bigger\"><b>Known differences from vanilla</b></span><br><br><details class=\"spoiler\"><summary>Spoiler</summary>The market differences apply only to markets outside the star system you're in.<br><br><ul><li>Every market still receives exactly the time that passed, but in fewer, larger steps. Construction, upgrades, temporary price and supply effects, and income changes after a stability change can finish up to about 12 in-game minutes later than usual, or up to about 40 at low frame rates.</li><li>Timers inside market code that fire on an interval run about 6 in-game minutes late on average. Code that counts updates instead of adding up time runs less often.</li><li>On a tick where the game pauses or unpauses partway through, markets lose or gain that one tick's time.</li><li>Uncolonised planets outside your system update about once a second in vanilla and about once every 8 seconds with this mod, so their conditions can react up to about 0.7 in-game days late.</li><li>While fast-forwarding, the whole campaign updates in steps of about 1/30 of a second, as it would at 30 FPS, and up to about 1/20 of a second in a single slow frame. At 4x and 60 FPS that is two steps per frame instead of four. The mod times each step and the rest of the frame, and runs the fewest steps that keep the game within 5% of the fastest speed it can reach, so a busy campaign can run slightly below the speed you picked in exchange for steadier frames. The number of steps only changes when that holds for about a second. The market delays above can double.</li><li>In hyperspace, jump points, gravity wells and asteroids more than 5000 units from your fleet and off screen update once every 8 frames. NPC fleets that far away and off screen run their AI, their CR and repair upkeep, their officers, their ships' buffs and hull mod effects, and their ship counts once every 8 frames, so they react to what they see up to about a tenth of a second later. Their movement, storms, slipstreams and abilities still update every frame.</li><li>The check for whether you're in comm relay range runs four times a second instead of every frame, so intel that needs a relay can arrive up to a quarter of a second later.</li><li>Combat, the monthly economy update and anything that happens while paused are unchanged.</li></ul></details><br><span class=\"size-bigger\"><b>Compatibility</b></span><br><br>Safe to add to or remove from an existing save, since the game's own market update is switched back on before every save. Works on Starsector 0.98.5a and 0.98a, with the vanilla launcher and with Fast Rendering. Also works with Mikohime on Java 27 and 28. Works alongside Starsector Prepatcher. While Prepatcher's market scheduler is on, Campaign Smoothing leaves market updates to it and keeps its other changes. Campaign Smoothing was called Market Stagger until 0.1.1, and it also turns itself off while the old Market Stagger is enabled.<br><br><span class=\"size-bigger\"><b>Disclaimer</b></span><br><br>This mod was created with assistance from Claude Opus 5.5.<br><br><span class=\"size-bigger\"><b>License</b></span><br><br>Campaign Smoothing is licensed under the <a href=\"https://github.com/ExiledPortals/StarsectorCampaignSmoothing/blob/main/LICENSE\" rel=\"nofollow noopener\" target=\"_blank\">GNU General Public License v3.0</a>.<br><br><span class=\"size-bigger\"><b>Changelog</b></span><br><br>The changelog is in <a href=\"https://github.com/ExiledPortals/StarsectorCampaignSmoothing/blob/main/CHANGELOG.md\" rel=\"nofollow noopener\" target=\"_blank\">CHANGELOG.md</a> on GitHub.",
+  "descriptionIsGenerated": false,
+  "descriptionIsForumPost": true,
+  "aiDescription": "Spreads campaign map updates more evenly across frames to reduce choppiness without changing game logic. Updates markets outside the current system in turns, reduces update frequency for distant hyperspace objects, and optimizes mouse hover checks. Safe to add or remove from existing saves.",
+  "saveCompat": {
+    "adding": {
+      "quote": "Safe to add to or remove from an existing save",
+      "answer": "yes"
+    },
+    "removing": {
+      "quote": "Safe to add to or remove from an existing save",
+      "answer": "yes"
+    }
+  },
+  "aiUse": {
+    "quote": "This mod was created with assistance from Claude Opus 5.5.",
+    "usesAi": true,
+    "uses": [
+      {
+        "area": "other",
+        "how": "assisted"
+      }
+    ],
+    "tools": [
+      "Claude Opus 5.5"
+    ]
+  },
+  "rawCategories": [],
+  "gallery": [
+    {
+      "url": "https://trilink.wispborne.com/badges/install-badge.svg",
+      "small": true,
+      "source": "forum"
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://trilink.wispborne.com/open.html?mod=%7B%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FExiledPortals%2FStarsectorCampaignSmoothing%2Fmain%2FCampaignSmoothing.version%22%2C%22id%22%3A%22campaignSmoothing%22%2C%22version%22%3A%220.3.7%22%7D",
+      "type": "trios",
+      "label": "",
+      "host": "trilink.wispborne.com",
+      "needsAnotherStep": true
+    },
+    {
+      "url": "https://github.com/ExiledPortals/StarsectorCampaignSmoothing/releases/latest",
+      "type": "direct",
+      "label": "Download",
+      "host": "github.com",
+      "needsAnotherStep": true
+    }
+  ],
+  "changelog": {},
+  "changelogUrl": "https://github.com/ExiledPortals/StarsectorCampaignSmoothing/blob/main/CHANGELOG.md",
+  "license": "GNU General Public License v3.0",
+  "sourceCodeUrl": "https://github.com/ExiledPortals/StarsectorCampaignSmoothing",
+  "supportLinks": [],
+  "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=36870.0",
+  "releases": [],
+  "sameNameMods": [],
+  "addons": []
+}
