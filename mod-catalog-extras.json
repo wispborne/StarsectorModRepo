@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T19:12:54.460687Z",
+  "generatedAt": "2026-12-11T07:08:53.236929Z",
   "mods": {
     "outdated-the-thule-legacy": {
       "summary": "MY BROTHERS. WE WERE FORGED IN VICTORY. A VICTORY THAT ENDED THE GREAT WAR AND BROUGHT",
@@ -10159,7 +10159,7 @@
     "auto-outfitting": {
       "summary": "This mod will automatically outfit your ships with the best available weapons and hull mods that you have to offer from either the station that you're docked at, what's in your inventory, or what's in the shops (including modded shops, modded weapons, and modded hull mods).",
       "addedOn": "2026-11-14",
-      "editedOn": "2026-11-25",
+      "editedOn": "2026-12-09",
       "requirements": {
         "optional": [
           {
@@ -10187,15 +10187,18 @@
         "uses": [
           {
             "area": "code",
-            "how": "generated"
+            "how": "generated",
+            "extent": "some"
           },
           {
             "area": "icons",
-            "how": "generated"
+            "how": "generated",
+            "extent": "some"
           }
         ],
         "tools": [
           "Claude Opus 5.5",
+          "Claude Code",
           "Midjourney"
         ]
       },
@@ -10217,9 +10220,9 @@
         }
       ],
       "modFile": {
-        "gameModId": "jonahs_auto_outfitting",
-        "version": "0.5.103",
-        "gameVersion": "0.98.5a-RC9",
+        "gameModId": "auto_outfitting",
+        "version": "0.5.124",
+        "gameVersion": "0.98.5a-RC10",
         "versionFileUrl": "https://raw.githubusercontent.com/Mjolniar/auto-outfitting/main/AutoOutfitting.version"
       }
     },
@@ -15409,7 +15412,7 @@
           "source": "forum"
         },
         {
-          "url": "https://i.imgur.com/d7yRRL8.png",
+          "url": "https://i.imgur.com/XyV5fm8.png",
           "source": "forum"
         },
         {
@@ -15589,6 +15592,10 @@
           "source": "forum"
         },
         {
+          "url": "https://i.imgur.com/KyoRlsj.png",
+          "source": "forum"
+        },
+        {
           "url": "https://i.imgur.com/2Y9cT9L.png",
           "source": "forum"
         },
@@ -15597,7 +15604,11 @@
           "source": "forum"
         },
         {
-          "url": "https://i.imgur.com/dynv6Te.png",
+          "url": "https://i.imgur.com/6p19fs6.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/j6KSGSm.png",
           "source": "forum"
         },
         {
@@ -15607,8 +15618,8 @@
       ],
       "modFile": {
         "gameModId": "BSC",
-        "version": "0.1.98.85",
-        "gameVersion": "0.98a-RC8",
+        "version": "0.1.98.9",
+        "gameVersion": "0.98.5a-RC10",
         "dependencies": [
           {
             "id": "lw_lazylib",
@@ -24468,7 +24479,17 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-3"
+            "id": "diable-avionics-2"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Diable Avionics"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib",
+            "via": "Diable Avionics"
           }
         ]
       },
@@ -24821,7 +24842,7 @@
           },
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-3"
+            "id": "diable-avionics-2"
           }
         ]
       },
@@ -25845,7 +25866,7 @@
         "Misc. Campaign Mods"
       ],
       "addedOn": "2024-06-15",
-      "editedOn": "2024-06-17",
+      "editedOn": "2024-06-16",
       "types": [
         "mod"
       ],
@@ -25862,43 +25883,29 @@
       "aiUse": {},
       "gallery": [
         {
-          "url": "https://cdn.discordapp.com/attachments/1251742399512838205/1251742399701454940/ai_cores_delta.png?ex=6af5dd34&is=6af48bb4&hm=926661840838c81b74bbfd547e525c75f3cc3cbece589cbdd01c52baabb9bb99&",
-          "aiCaption": "A cluster of colorful, glowing spheres connected by wires, representing a Delta Core.",
+          "url": "https://cdn.discordapp.com/attachments/1251741935903838229/1251742010440941589/1.png?ex=6af5dcd7&is=6af48b57&hm=7cebe8d7097446afbf51e0f3c2f8b4ece5e3d892957ea7e4e058735bd2fdb174&",
+          "aiCaption": "A game interface showing the 'Delta Core' AI core details, including its personality and description.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "discord"
+        },
+        {
+          "url": "https://cdn.discordapp.com/attachments/1251741935903838229/1251742010680021022/2.png?ex=6af5dcd7&is=6af48b57&hm=d7e4738f35be29112cc0be4e7c6aa66de0029af4ec927d327198e977bd041c2b&",
+          "aiCaption": "A row of four different AI core sprites with quantity numbers above them.",
           "aiKind": "art",
           "aiFit": "good",
           "source": "discord"
         },
         {
-          "url": "https://cdn.discordapp.com/attachments/1251742399512838205/1251742505225945158/portrait_ai0.png?ex=6af5dd4d&is=6af48bcd&hm=7d3ce5343c47df9b9d34fa9ccaee39fef46a759ae83c89cf001783de64dbad16&",
-          "aiCaption": "A glitchy, abstract digital graphic featuring red and white shapes against a noisy background.",
-          "aiKind": "logo",
-          "aiFit": "okay",
-          "source": "discord"
-        },
-        {
-          "url": "https://cdn.discordapp.com/attachments/1251742399512838205/1251742505678934079/1.png?ex=6af5dd4d&is=6af48bcd&hm=4e6219b771ca53a1f8dc245ec4ed24c7c4077caca53ddec0885c802ec2a56c72&",
-          "aiCaption": "The in-game tooltip for the 'Delta Core', showing its stats such as 'Personality: steady' and 'Automated Points Multiplier: 0x'.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "discord"
-        },
-        {
-          "url": "https://cdn.discordapp.com/attachments/1251742399512838205/1251742506010542150/2.png?ex=6af5dd4d&is=6af48bcd&hm=651d6981049ac502eefa7b13a588ed84dacf9d69b801fc4f8fc136c3fdf9457c&",
-          "aiCaption": "A row of four different AI core items from the game inventory, including the Delta Core on the far left.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "discord"
-        },
-        {
-          "url": "https://cdn.discordapp.com/attachments/1251742399512838205/1251742506291298354/3.png?ex=6af5dd4d&is=6af48bcd&hm=5dcb94ffbebba91632f4d8d5a4c18aeab6167bf99b0e2b3497c209b2db50aab7&",
-          "aiCaption": "A text-heavy screen displaying details for 'Automated Ships' and '[REDACTED]', listing effects like '+100% combat readiness'.",
+          "url": "https://cdn.discordapp.com/attachments/1251741935903838229/1251742010943996025/3.png?ex=6af5dcd7&is=6af48b57&hm=5871ca75cc6e4894952309bb142ca3966b06b3e62149bfc8b59d4ad0b31ee23a&",
+          "aiCaption": "A text-heavy game screen displaying details for the 'Automated Ships' skill, marked as '[REDACTED]'.",
           "aiKind": "screenshot",
           "aiFit": "okay",
           "source": "discord"
         },
         {
-          "url": "https://cdn.discordapp.com/attachments/1251742399512838205/1251742506626846852/4.png?ex=6af5dd4d&is=6af48bcd&hm=3dd82c73fe2255a80ce7069cd21040482fae944c691b2bfd95ff209cc982cbf7&",
-          "aiCaption": "A description panel for the 'Delta Core', explaining its lore and stating a base value of '2,500¢ per unit'.",
+          "url": "https://cdn.discordapp.com/attachments/1251741935903838229/1251742011220824104/4.png?ex=6af5dcd7&is=6af48b57&hm=a4fa0fd60666f6fc65f5610f18126c26b67b1bc5a3d1a7648ae2cfea24f3699b&",
+          "aiCaption": "A game interface showing the description and base value for the 'Delta Core' item.",
           "aiKind": "screenshot",
           "aiFit": "okay",
           "source": "discord"
@@ -26652,7 +26659,7 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-3"
+            "id": "diable-avionics-2"
           },
           {
             "name": "Arma Armatura",
@@ -26709,6 +26716,302 @@
         ],
         "versionFileUrl": "https://raw.githubusercontent.com/Ayreos/DiableArmaaonics/refs/heads/main/diablearmaaonics.version"
       }
+    },
+    "diable-avionics-2": {
+      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2015-11-30",
+      "editedOn": "2024-03-08",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29302.0",
+          "id": "diable-avionics-4",
+          "authors": [
+            "presidentmattdamon"
+          ],
+          "gameVersion": "0.97a",
+          "modVersion": "2.8.4",
+          "threadLastPostOn": "2024-03-08"
+        },
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
+          "id": "diable-avionics-3",
+          "authors": [
+            "FlashFrozen"
+          ],
+          "gameVersion": "0.65.1a",
+          "modVersion": "1.05",
+          "threadLastPostOn": "2015-12-19"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215721644182609950/dacrest.png?ex=6af5ff82&is=6af4ae02&hm=3a9927f950d0831d7c8b47f5c10c3bd81b459c93fe09490b6637f96ba5f39095&",
+          "aiCaption": "A logo featuring the letters 'DA' in a stylized font with speed lines, set against a background of red and blue stripes with white stars.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "discord"
+        },
+        {
+          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215742483615711252/image.png?ex=6af612eb&is=6af4c16b&hm=028a364591b48e9773b490b9647543ff8d2eba4dc64a35821f33ffc0bc9f6235&",
+          "source": "discord"
+        },
+        {
+          "url": "https://i.imgur.com/81PQJJdh.png",
+          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/puXqg0M.png",
+          "aiCaption": "A banner featuring a large 'DA' logo and the text 'Enlist TODAY!'.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/xuaQHch.gif",
+          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/XVMGrtC.gif",
+          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/GG7XXH7.gif",
+          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/hmLIsZ3.gif",
+          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/KUKuZId.gif",
+          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/YtNXmWb.jpg",
+          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Vhg1jae.jpg",
+          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qlvjzf6.png",
+          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/xLtStPZ.png",
+          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
+          "aiKind": "banner",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/GtFknuW.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bAIZOoi.png",
+          "aiCaption": "A blue button labeled 'Paypal'.",
+          "aiKind": "button",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/odD0uZQ.png",
+          "aiCaption": "An orange button labeled 'Patreon'.",
+          "aiKind": "button",
+          "aiFit": "poor",
+          "source": "forum"
+        }
+      ]
+    },
+    "diable-avionics-4": {
+      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
+      "addedOn": "2024-02-26",
+      "editedOn": "2024-03-08",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Earliest save-compatible version: 2.70",
+          "answer": "depends"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=10046.0",
+          "id": "diable-avionics-2",
+          "authors": [
+            "FlashFrozen",
+            "ruddygreat",
+            "Tartiflette"
+          ],
+          "gameVersion": "0.95.1a",
+          "modVersion": "2.70rc3",
+          "threadLastPostOn": "2024-08-23"
+        },
+        {
+          "title": "Diable Avionics",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
+          "id": "diable-avionics-3",
+          "authors": [
+            "FlashFrozen"
+          ],
+          "gameVersion": "0.65.1a",
+          "modVersion": "1.05",
+          "threadLastPostOn": "2015-12-19"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/81PQJJdh.png",
+          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/xuaQHch.gif",
+          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/XVMGrtC.gif",
+          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/GG7XXH7.gif",
+          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/hmLIsZ3.gif",
+          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/KUKuZId.gif",
+          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
+          "aiKind": "screenshot",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/YtNXmWb.jpg",
+          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Vhg1jae.jpg",
+          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qlvjzf6.png",
+          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/xLtStPZ.png",
+          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
+          "aiKind": "banner",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/GtFknuW.gif",
+          "source": "forum"
+        }
+      ]
     },
     "diable-avionics-3": {
       "categories": [
@@ -26886,302 +27189,6 @@
         "version": "1.05",
         "gameVersion": "0.65.1a"
       }
-    },
-    "diable-avionics-4": {
-      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
-      "addedOn": "2024-02-26",
-      "editedOn": "2024-03-08",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Earliest save-compatible version: 2.70",
-          "answer": "depends"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=10046.0",
-          "id": "diable-avionics-2",
-          "authors": [
-            "FlashFrozen",
-            "ruddygreat",
-            "Tartiflette"
-          ],
-          "gameVersion": "0.95.1a",
-          "modVersion": "2.70rc3",
-          "threadLastPostOn": "2024-08-23"
-        },
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
-          "id": "diable-avionics-3",
-          "authors": [
-            "FlashFrozen"
-          ],
-          "gameVersion": "0.65.1a",
-          "modVersion": "1.05",
-          "threadLastPostOn": "2015-12-19"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/81PQJJdh.png",
-          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/xuaQHch.gif",
-          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/XVMGrtC.gif",
-          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/GG7XXH7.gif",
-          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/hmLIsZ3.gif",
-          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/KUKuZId.gif",
-          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/YtNXmWb.jpg",
-          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Vhg1jae.jpg",
-          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qlvjzf6.png",
-          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/xLtStPZ.png",
-          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
-          "aiKind": "banner",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/GtFknuW.gif",
-          "source": "forum"
-        }
-      ]
-    },
-    "diable-avionics-2": {
-      "summary": "The Diable Avionics Corporation plays similarly to Mid-tech: they use their superior mobility to choose their engagements and overwhelm isolated targets.",
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2015-11-30",
-      "editedOn": "2024-03-08",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29302.0",
-          "id": "diable-avionics-4",
-          "authors": [
-            "presidentmattdamon"
-          ],
-          "gameVersion": "0.97a",
-          "modVersion": "2.8.4",
-          "threadLastPostOn": "2024-03-08"
-        },
-        {
-          "title": "Diable Avionics",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=8147.0",
-          "id": "diable-avionics-3",
-          "authors": [
-            "FlashFrozen"
-          ],
-          "gameVersion": "0.65.1a",
-          "modVersion": "1.05",
-          "threadLastPostOn": "2015-12-19"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215721644182609950/dacrest.png?ex=6af5ff82&is=6af4ae02&hm=3a9927f950d0831d7c8b47f5c10c3bd81b459c93fe09490b6637f96ba5f39095&",
-          "aiCaption": "A logo featuring the letters 'DA' in a stylized font with speed lines, set against a background of red and blue stripes with white stars.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "discord"
-        },
-        {
-          "url": "https://cdn.discordapp.com/attachments/1215721642450489524/1215742483615711252/image.png?ex=6af612eb&is=6af4c16b&hm=028a364591b48e9773b490b9647543ff8d2eba4dc64a35821f33ffc0bc9f6235&",
-          "source": "discord"
-        },
-        {
-          "url": "https://i.imgur.com/81PQJJdh.png",
-          "aiCaption": "A banner featuring the 'Diable Avionics' logo and signature.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/puXqg0M.png",
-          "aiCaption": "A banner featuring a large 'DA' logo and the text 'Enlist TODAY!'.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/xuaQHch.gif",
-          "aiCaption": "A screenshot of a large red spaceship against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/XVMGrtC.gif",
-          "aiCaption": "A screenshot showing multiple red ships in formation against a dark space background.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/GG7XXH7.gif",
-          "aiCaption": "A screenshot of a large red ship with blue engine lights against a starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/hmLIsZ3.gif",
-          "aiCaption": "A screenshot of a red ship firing weapons in a dark space environment.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/KUKuZId.gif",
-          "aiCaption": "A screenshot showing a small red ship against a vast, dark starry background.",
-          "aiKind": "screenshot",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/YtNXmWb.jpg",
-          "aiCaption": "A gameplay screenshot showing a ship firing weapons with detailed status overlays.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Vhg1jae.jpg",
-          "aiCaption": "A vertical gameplay screenshot of ships engaging in combat.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qlvjzf6.png",
-          "aiCaption": "A gameplay screenshot showing a large ship firing at an enemy station.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/xLtStPZ.png",
-          "aiCaption": "A banner for 'Addonskinmods' featuring a hexagonal pattern background.",
-          "aiKind": "banner",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/hX9ZSQHh.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/GtFknuW.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bAIZOoi.png",
-          "aiCaption": "A blue button labeled 'Paypal'.",
-          "aiKind": "button",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/odD0uZQ.png",
-          "aiCaption": "An orange button labeled 'Patreon'.",
-          "aiKind": "button",
-          "aiFit": "poor",
-          "source": "forum"
-        }
-      ]
     },
     "diable-avionics-original-flavor": {
       "summary": "A different, more hardcore take on Diable Avionics, with tighter combat balance, roster-wide viability, additional polish, and a few tentative story additions.",
@@ -27406,7 +27413,17 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-3"
+            "id": "diable-avionics-2"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Diable Avionics"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib",
+            "via": "Diable Avionics"
           }
         ]
       },
@@ -33017,74 +33034,6 @@
         "versionFileUrl": "https://raw.githubusercontent.com/ExiledPortals/ExiledSector/main/ExiledSector.version"
       }
     },
-    "exotica-technologies": {
-      "summary": "Inspired by Extra Systems Reloaded, Exotica Technologies offers an RPG element to Starsector that makes your ships AND enemies harder, better, faster, stronger through upgrades and exotics! These upgrades do not take OP or hullmod slots!",
-      "categories": [
-        "Campaign and exploration",
-        "Content expansions",
-        "Miscellaneous"
-      ],
-      "rawCategories": [
-        "Content Expansions",
-        "Misc. Campaign Mods",
-        "Other/Misc."
-      ],
-      "addedOn": "2025-04-05",
-      "editedOn": "2025-04-25",
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Save Compatible",
-          "answer": "yes"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Exotica Technologies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29538.msg432789#new",
-          "id": "exotica-technologies-2",
-          "authors": [
-            "Kaysaar",
-            "presidentmattdamon"
-          ],
-          "gameVersion": "0.97a",
-          "modVersion": "1.8.6",
-          "threadLastPostOn": "2025-03-27"
-        },
-        {
-          "title": "Exotica Technologies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=24660.0",
-          "id": "exotica-technologies-4",
-          "authors": [
-            "presidentmattdamon"
-          ],
-          "gameVersion": "0.96a",
-          "modVersion": "1.8.5",
-          "threadLastPostOn": "2024-03-08"
-        }
-      ],
-      "modFile": {
-        "gameModId": "exoticatechnologies",
-        "version": "1.8.7",
-        "gameVersion": "0.98a-RC7",
-        "dependencies": [
-          {
-            "id": "lw_lazylib",
-            "name": "LazyLib",
-            "catalogId": "lazylib"
-          },
-          {
-            "id": "MagicLib",
-            "name": "MagicLib",
-            "catalogId": "magiclib"
-          }
-        ],
-        "versionFileUrl": "https://raw.githubusercontent.com/Lukas22041/ExoticaTechnologies/refs/heads/main/exoticatechnologies.version"
-      }
-    },
     "exotica-technologies-4": {
       "categories": [
         "Content expansions"
@@ -33345,6 +33294,74 @@
           "source": "forum"
         }
       ]
+    },
+    "exotica-technologies": {
+      "summary": "Inspired by Extra Systems Reloaded, Exotica Technologies offers an RPG element to Starsector that makes your ships AND enemies harder, better, faster, stronger through upgrades and exotics! These upgrades do not take OP or hullmod slots!",
+      "categories": [
+        "Campaign and exploration",
+        "Content expansions",
+        "Miscellaneous"
+      ],
+      "rawCategories": [
+        "Content Expansions",
+        "Misc. Campaign Mods",
+        "Other/Misc."
+      ],
+      "addedOn": "2025-04-05",
+      "editedOn": "2025-04-25",
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Save Compatible",
+          "answer": "yes"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Exotica Technologies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29538.msg432789#new",
+          "id": "exotica-technologies-2",
+          "authors": [
+            "Kaysaar",
+            "presidentmattdamon"
+          ],
+          "gameVersion": "0.97a",
+          "modVersion": "1.8.6",
+          "threadLastPostOn": "2025-03-27"
+        },
+        {
+          "title": "Exotica Technologies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=24660.0",
+          "id": "exotica-technologies-4",
+          "authors": [
+            "presidentmattdamon"
+          ],
+          "gameVersion": "0.96a",
+          "modVersion": "1.8.5",
+          "threadLastPostOn": "2024-03-08"
+        }
+      ],
+      "modFile": {
+        "gameModId": "exoticatechnologies",
+        "version": "1.8.7",
+        "gameVersion": "0.98a-RC7",
+        "dependencies": [
+          {
+            "id": "lw_lazylib",
+            "name": "LazyLib",
+            "catalogId": "lazylib"
+          },
+          {
+            "id": "MagicLib",
+            "name": "MagicLib",
+            "catalogId": "magiclib"
+          }
+        ],
+        "versionFileUrl": "https://raw.githubusercontent.com/Lukas22041/ExoticaTechnologies/refs/heads/main/exoticatechnologies.version"
+      }
     },
     "expanded-administrators": {
       "displayName": "Expanded Administrators",
@@ -41139,6 +41156,112 @@
       ],
       "aiUse": {}
     },
+    "gladiator-society-2": {
+      "summary": "The Gladiator Society gives you the option to put your life on the line to become popular. Each Gladiator match is being broadcasted on every inhabited planet and station in the Sector.",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "rawCategories": [
+        "Miscellaneous Mods"
+      ],
+      "otherAuthorNames": {
+        "Snrasha": [
+          "snrasha, the tinkerer"
+        ]
+      },
+      "addedOn": "2018-06-05",
+      "editedOn": "2021-05-22",
+      "requirements": {
+        "optional": [
+          {
+            "name": "SAD"
+          },
+          {
+            "name": "Sylphon RnD",
+            "id": "sylphon-rnd"
+          },
+          {
+            "name": "FDS"
+          },
+          {
+            "name": "Ship/Weapon Pack",
+            "id": "ship-weapon-pack"
+          },
+          {
+            "name": "Underworld",
+            "id": "underworld"
+          },
+          {
+            "name": "DynaSector",
+            "id": "dynasector"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Can be added on a current save",
+          "answer": "yes"
+        },
+        "removing": {
+          "quote": "but not removed",
+          "answer": "no"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Gladiator Society",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=33586.msg488987#msg488987",
+          "id": "gladiator-society",
+          "authors": [
+            "NicoBBQ",
+            "Snrasha"
+          ],
+          "gameVersion": "0.98a",
+          "modVersion": "1.6.8",
+          "threadLastPostOn": "2026-10-10"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/HHBLgFF.png",
+          "aiCaption": "A red emblem featuring a white sword and crossed blades.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/klfohFk.png",
+          "aiCaption": "A tactical map view showing ship icons in a circular interface.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/JO5mmSJ.png",
+          "aiCaption": "A game menu screen titled 'Your fleet approaches the Jangala Relay' with options including 'Gladiator Society [G]'.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/gOWjk2f.png",
+          "aiCaption": "A text menu displaying options: '1. Bounty directory [G]', '2. Endless Battle [F]', and '3. Back [Esc]'.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        }
+      ],
+      "modFile": {
+        "gameModId": "gladiatorsociety",
+        "version": "1.3(beta)",
+        "gameVersion": "0.95a",
+        "versionFileUrl": "https://raw.githubusercontent.com/Snrasha/GladiatorSociety/master/gladiatorsociety.version"
+      }
+    },
     "gladiator-society": {
       "summary": "ARE YOU READY TO FIGHT?! DO YOU CRAVE BLOOD? DO YOU HUNGER FOR FORTUNE? DO YOU DREAM OF SPILLING BLOOD TO EARN MORE? TOO BAD IF IT'S YOURS THAT STAINS THE ARENA FLOOR. BUT IF YOU'VE COME FOR GLORY,",
       "categories": [
@@ -41273,112 +41396,6 @@
           }
         ],
         "versionFileUrl": "https://raw.githubusercontent.com/OpenChatGit/GladiatorSociety/main/gladiatorsociety.version"
-      }
-    },
-    "gladiator-society-2": {
-      "summary": "The Gladiator Society gives you the option to put your life on the line to become popular. Each Gladiator match is being broadcasted on every inhabited planet and station in the Sector.",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "rawCategories": [
-        "Miscellaneous Mods"
-      ],
-      "otherAuthorNames": {
-        "Snrasha": [
-          "snrasha, the tinkerer"
-        ]
-      },
-      "addedOn": "2018-06-05",
-      "editedOn": "2021-05-22",
-      "requirements": {
-        "optional": [
-          {
-            "name": "SAD"
-          },
-          {
-            "name": "Sylphon RnD",
-            "id": "sylphon-rnd"
-          },
-          {
-            "name": "FDS"
-          },
-          {
-            "name": "Ship/Weapon Pack",
-            "id": "ship-weapon-pack"
-          },
-          {
-            "name": "Underworld",
-            "id": "underworld"
-          },
-          {
-            "name": "DynaSector",
-            "id": "dynasector"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Can be added on a current save",
-          "answer": "yes"
-        },
-        "removing": {
-          "quote": "but not removed",
-          "answer": "no"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Gladiator Society",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=33586.msg488987#msg488987",
-          "id": "gladiator-society",
-          "authors": [
-            "NicoBBQ",
-            "Snrasha"
-          ],
-          "gameVersion": "0.98a",
-          "modVersion": "1.6.8",
-          "threadLastPostOn": "2026-10-10"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/HHBLgFF.png",
-          "aiCaption": "A red emblem featuring a white sword and crossed blades.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/klfohFk.png",
-          "aiCaption": "A tactical map view showing ship icons in a circular interface.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/JO5mmSJ.png",
-          "aiCaption": "A game menu screen titled 'Your fleet approaches the Jangala Relay' with options including 'Gladiator Society [G]'.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/gOWjk2f.png",
-          "aiCaption": "A text menu displaying options: '1. Bounty directory [G]', '2. Endless Battle [F]', and '3. Back [Esc]'.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        }
-      ],
-      "modFile": {
-        "gameModId": "gladiatorsociety",
-        "version": "1.3(beta)",
-        "gameVersion": "0.95a",
-        "versionFileUrl": "https://raw.githubusercontent.com/Snrasha/GladiatorSociety/master/gladiatorsociety.version"
       }
     },
     "glasswing": {
@@ -50901,263 +50918,6 @@
         "versionFileUrl": "https://github.com/Klark-Morrigan/Starsector-Mod-KMU/releases/latest/download/kmu-en.version"
       }
     },
-    "kadur-remnant-2": {
-      "summary": "Two colonies, both alike in zealotry, in fair Mirage-Truth, we lay our scene... -Original and more detailed information on the faction here-",
-      "categories": [
-        "Factions",
-        "Content expansions"
-      ],
-      "rawCategories": [
-        "Content Expansions",
-        "Faction Mods"
-      ],
-      "otherAuthorNames": {
-        "Timid": [
-          "techpriest"
-        ]
-      },
-      "addedOn": "2026-04-02",
-      "editedOn": "2026-11-30",
-      "requirements": {
-        "optional": [
-          {
-            "name": "Vayra's Sector",
-            "id": "vayra-s-sector"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Kadur Remnant",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=6649.0",
-          "id": "kadur-remnant",
-          "authors": [
-            "Vayra"
-          ],
-          "gameVersion": "0.95a",
-          "modVersion": "3.2.3",
-          "threadLastPostOn": "2024-11-27"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://cdn.discordapp.com/attachments/1489194723024310382/1489194723229962432/image.png?ex=6afb7569&is=6afa23e9&hm=47ef13678b1b2d17f7717d426971754f57d06fed65ce5e67afc00f5708fb8e8d&",
-          "aiCaption": "A wide title picture showing large ships firing weapons in space with the text \"Kadur Remnant\" at the bottom.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "discord"
-        },
-        {
-          "url": "https://i.imgur.com/AFZAQiL.png",
-          "aiCaption": "A title image showing ships in combat with the text 'Kadur Remnant'.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://img.shields.io/github/downloads/TechpriestEnginseer/solid-vayra/total?color=%232299EE&label=Download%203.2.4support%21&style=for-the-badge",
-          "small": true,
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/l2lnlyW.png",
-          "aiCaption": "A row of five ship sprites on a dark background.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bL9g5ja.png",
-          "aiCaption": "A row of five ship sprites on a dark background.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/gTxho7P.png",
-          "aiCaption": "A grid of seven ship sprites on a dark background.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/brolqY0.png",
-          "aiCaption": "Three large ship sprites arranged side-by-side.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/jUBgjP7.png",
-          "aiCaption": "A detailed illustration of a large, complex ship hull with attached modules.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/IwnXYdi.png",
-          "aiCaption": "A small, blurry icon resembling a shield or emblem.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qwV3IEK.png",
-          "aiCaption": "A small, blurry icon resembling a computer terminal or console.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/J2Qx10q.png",
-          "aiCaption": "A small, blurry icon resembling a bottle or canister.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/P5WsR9l.png",
-          "aiCaption": "A small, pixelated image of a humanoid figure or ship component on a dark background.",
-          "aiKind": "art",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/63ipDfV.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/0AugCR2.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/GJAar8o.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/jtMh6wr.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/rJul0yJ.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/m5FageG.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/DqFH6Rh.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/pt1Pzl7.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/XEehBKC.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/zZ3f1nc.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/soCOIfO.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/V1Tdyjp.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/yfuZRbp.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/4YvAJmE.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/2WtwzRJ.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/UTHrqWl.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/L5xRSeY.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/pEWcgDg.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/CFVGVGN.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/nbm2NcW.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Mg5J32c.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/y5UKfJh.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/wfdbx4b.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/0qZfpcT.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/OKpAMxC.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/gkpmszU.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/1pOHTwv.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/sFusSVJ.png",
-          "source": "forum"
-        }
-      ],
-      "modFile": {
-        "gameModId": "kadur_remnant",
-        "version": "3.2.4support4",
-        "gameVersion": "0.98.5a-RC5",
-        "dependencies": [
-          {
-            "id": "lw_lazylib",
-            "name": "LazyLib",
-            "catalogId": "lazylib"
-          },
-          {
-            "id": "MagicLib",
-            "name": "MagicLib",
-            "catalogId": "magiclib"
-          }
-        ],
-        "versionFileUrl": "https://raw.githubusercontent.com/TechpriestEnginseer/solid-vayra/master/kadur_remnant.version"
-      }
-    },
     "kadur-remnant": {
       "summary": "New starting options when used with Vayra's Sector, including a starting option aligned with the Kadur Remnant",
       "categories": [
@@ -51413,6 +51173,263 @@
         "version": "3.2.3",
         "gameVersion": "0.95a-RC9",
         "versionFileUrl": "https://raw.githubusercontent.com/Vayraa/vayrasector/master/kadur_remnant.version"
+      }
+    },
+    "kadur-remnant-2": {
+      "summary": "Two colonies, both alike in zealotry, in fair Mirage-Truth, we lay our scene... -Original and more detailed information on the faction here-",
+      "categories": [
+        "Factions",
+        "Content expansions"
+      ],
+      "rawCategories": [
+        "Content Expansions",
+        "Faction Mods"
+      ],
+      "otherAuthorNames": {
+        "Timid": [
+          "techpriest"
+        ]
+      },
+      "addedOn": "2026-04-02",
+      "editedOn": "2026-11-30",
+      "requirements": {
+        "optional": [
+          {
+            "name": "Vayra's Sector",
+            "id": "vayra-s-sector"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Kadur Remnant",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=6649.0",
+          "id": "kadur-remnant",
+          "authors": [
+            "Vayra"
+          ],
+          "gameVersion": "0.95a",
+          "modVersion": "3.2.3",
+          "threadLastPostOn": "2024-11-27"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1489194723024310382/1489194723229962432/image.png?ex=6afb7569&is=6afa23e9&hm=47ef13678b1b2d17f7717d426971754f57d06fed65ce5e67afc00f5708fb8e8d&",
+          "aiCaption": "A wide title picture showing large ships firing weapons in space with the text \"Kadur Remnant\" at the bottom.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "discord"
+        },
+        {
+          "url": "https://i.imgur.com/AFZAQiL.png",
+          "aiCaption": "A title image showing ships in combat with the text 'Kadur Remnant'.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://img.shields.io/github/downloads/TechpriestEnginseer/solid-vayra/total?color=%232299EE&label=Download%203.2.4support%21&style=for-the-badge",
+          "small": true,
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/l2lnlyW.png",
+          "aiCaption": "A row of five ship sprites on a dark background.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bL9g5ja.png",
+          "aiCaption": "A row of five ship sprites on a dark background.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/gTxho7P.png",
+          "aiCaption": "A grid of seven ship sprites on a dark background.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/brolqY0.png",
+          "aiCaption": "Three large ship sprites arranged side-by-side.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/jUBgjP7.png",
+          "aiCaption": "A detailed illustration of a large, complex ship hull with attached modules.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/IwnXYdi.png",
+          "aiCaption": "A small, blurry icon resembling a shield or emblem.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qwV3IEK.png",
+          "aiCaption": "A small, blurry icon resembling a computer terminal or console.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/J2Qx10q.png",
+          "aiCaption": "A small, blurry icon resembling a bottle or canister.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/P5WsR9l.png",
+          "aiCaption": "A small, pixelated image of a humanoid figure or ship component on a dark background.",
+          "aiKind": "art",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/63ipDfV.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/0AugCR2.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/GJAar8o.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/jtMh6wr.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/rJul0yJ.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/m5FageG.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/DqFH6Rh.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/pt1Pzl7.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/XEehBKC.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/zZ3f1nc.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/soCOIfO.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/V1Tdyjp.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/yfuZRbp.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/4YvAJmE.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/2WtwzRJ.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/UTHrqWl.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/L5xRSeY.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/pEWcgDg.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/CFVGVGN.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/nbm2NcW.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Mg5J32c.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/y5UKfJh.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/wfdbx4b.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/0qZfpcT.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/OKpAMxC.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/gkpmszU.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/1pOHTwv.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/sFusSVJ.png",
+          "source": "forum"
+        }
+      ],
+      "modFile": {
+        "gameModId": "kadur_remnant",
+        "version": "3.2.4support4",
+        "gameVersion": "0.98.5a-RC5",
+        "dependencies": [
+          {
+            "id": "lw_lazylib",
+            "name": "LazyLib",
+            "catalogId": "lazylib"
+          },
+          {
+            "id": "MagicLib",
+            "name": "MagicLib",
+            "catalogId": "magiclib"
+          }
+        ],
+        "versionFileUrl": "https://raw.githubusercontent.com/TechpriestEnginseer/solid-vayra/master/kadur_remnant.version"
       }
     },
     "kaleidoscope": {
@@ -51901,82 +51918,6 @@
         ]
       }
     },
-    "kazeron-navarchy": {
-      "summary": "\"Adds several skins to the Persean League, each with the Kazeron Navarchy hullmod built in. They appear occasionally in Persean League markets and fleets.",
-      "categories": [
-        "Content expansions",
-        "Sound and graphics"
-      ],
-      "rawCategories": [
-        "Audio/Visual",
-        "Content Expansions"
-      ],
-      "otherAuthorNames": {
-        "Bangle": [
-          "bangle_bangle"
-        ]
-      },
-      "addedOn": "2024-02-05",
-      "editedOn": "2026-11-18",
-      "lastReleaseDate": "2026-11-18T00:00:00.000Z",
-      "releases": [
-        {
-          "modId": "kazeron-navarchy",
-          "modName": "Kazeron Navarchy",
-          "seenOn": "2026-11-18",
-          "oldVersion": "1.8.0",
-          "newVersion": "1.8.1",
-          "gameVersion": "0.98.5a",
-          "changelogNotes": "- Basic version change to 0.98.5a\n- Fixed PL fighters being duplicated as ship BP"
-        }
-      ],
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Kazeron Navarchy",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=21554.0",
-          "id": "kazeron-navarchy-2",
-          "authors": [
-            "PeachPatrol"
-          ],
-          "gameVersion": "0.95a",
-          "modVersion": "1.2",
-          "threadLastPostOn": "2024-05-25"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/6XYzxio.png",
-          "aiCaption": "A stylized emblem featuring a blue triangle with yellow geometric patterns and five yellow squares on the right.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://imgur.com/67g2Fxe.png",
-          "aiCaption": "A game interface showing ship statistics and description text for 'Kazeron Navarchy'.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/MZbfz8U.png",
-          "aiCaption": "A collection of various spaceship sprites in blue, white, and yellow colors arranged on a black background.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        }
-      ],
-      "modFile": {
-        "gameModId": "kazeron",
-        "version": "1.8.1",
-        "gameVersion": "0.98a",
-        "versionFileUrl": "https://raw.githubusercontent.com/RaMK5Bangle/Kazeron-Navarchy/refs/heads/main/Kazeron%20Navarchy/kazeron.version"
-      }
-    },
     "kazeron-navarchy-2": {
       "summary": "Adds several skins to the Persean League, each with the Kazeron Navarchy hullmod built in. They appear occasionally in Persean League markets and fleets.",
       "categories": [
@@ -52093,6 +52034,82 @@
         "version": "1.2",
         "gameVersion": "0.95a-RC15",
         "versionFileUrl": "https://raw.githubusercontent.com/PeachPatrol/Kazeron-Navarchy/main/kazeron.version"
+      }
+    },
+    "kazeron-navarchy": {
+      "summary": "\"Adds several skins to the Persean League, each with the Kazeron Navarchy hullmod built in. They appear occasionally in Persean League markets and fleets.",
+      "categories": [
+        "Content expansions",
+        "Sound and graphics"
+      ],
+      "rawCategories": [
+        "Audio/Visual",
+        "Content Expansions"
+      ],
+      "otherAuthorNames": {
+        "Bangle": [
+          "bangle_bangle"
+        ]
+      },
+      "addedOn": "2024-02-05",
+      "editedOn": "2026-11-18",
+      "lastReleaseDate": "2026-11-18T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "kazeron-navarchy",
+          "modName": "Kazeron Navarchy",
+          "seenOn": "2026-11-18",
+          "oldVersion": "1.8.0",
+          "newVersion": "1.8.1",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "- Basic version change to 0.98.5a\n- Fixed PL fighters being duplicated as ship BP"
+        }
+      ],
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Kazeron Navarchy",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=21554.0",
+          "id": "kazeron-navarchy-2",
+          "authors": [
+            "PeachPatrol"
+          ],
+          "gameVersion": "0.95a",
+          "modVersion": "1.2",
+          "threadLastPostOn": "2024-05-25"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/6XYzxio.png",
+          "aiCaption": "A stylized emblem featuring a blue triangle with yellow geometric patterns and five yellow squares on the right.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://imgur.com/67g2Fxe.png",
+          "aiCaption": "A game interface showing ship statistics and description text for 'Kazeron Navarchy'.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/MZbfz8U.png",
+          "aiCaption": "A collection of various spaceship sprites in blue, white, and yellow colors arranged on a black background.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        }
+      ],
+      "modFile": {
+        "gameModId": "kazeron",
+        "version": "1.8.1",
+        "gameVersion": "0.98a",
+        "versionFileUrl": "https://raw.githubusercontent.com/RaMK5Bangle/Kazeron-Navarchy/refs/heads/main/Kazeron%20Navarchy/kazeron.version"
       }
     },
     "keruvim-shipyards": {
@@ -53466,7 +53483,7 @@
           },
           {
             "name": "Exotica Technologies",
-            "id": "exotica-technologies"
+            "id": "exotica-technologies-4"
           }
         ]
       },
@@ -54205,276 +54222,6 @@
         "versionFileUrl": "https://raw.githubusercontent.com/thecno126/Legacy-Waving-Banners/main/LegacyWavingBanners.version"
       }
     },
-    "legacy-of-arkgneisis": {
-      "summary": "Legacy of Arkgneisis currently adds a single faction to the campaign, that of the Anarakis Reparations Society, a duplicitous quasi nation of privateers and terrorists that make the reaches of deep space their home.",
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2018-10-03",
-      "editedOn": "2026-12-09",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "GraphicsLib",
-            "id": "graphicslib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Legacy of Arkgneisis",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=36847.0",
-          "id": "legacy-of-arkgneisis-3",
-          "authors": [
-            "Vexlia Artemiss"
-          ],
-          "gameVersion": "0.98.5a-RC8",
-          "modVersion": "2.0"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/1P5R3Tf.png",
-          "aiCaption": "A wide banner showing a damaged ship hull with a white emblem and debris floating in space.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/zGbey1k.png",
-          "aiCaption": "A white geometric emblem on a blue background.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/syW3pCZ.gif",
-          "aiCaption": "A dark space scene with faint blue lights and a small ship sprite in the corner.",
-          "aiKind": "screenshot",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/ik1xoEn.gif",
-          "aiCaption": "A top-down view of two ships firing weapons in an orange nebula.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bViz4sN.gif",
-          "aiCaption": "A ship firing blue beams near a large reddish planet.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bt6L5jG.png",
-          "aiCaption": "Ship art showing the top view of a blue and grey vessel with wing-like structures.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/6LJUHTz.png",
-          "aiCaption": "Ship art showing the top view of a blue and grey vessel with circular engine pods.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/iI9DZsC.png",
-          "aiCaption": "Ship art showing the top view of a blue and grey vessel with two large circular components.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/83w83ox.png",
-          "aiCaption": "Ship art showing the top view of a blue and grey vessel with four engine pods.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/o6g7bmA.png",
-          "aiCaption": "Ship art showing the top view of a blue and grey vessel with circular engine clusters.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/gVvArZh.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/0pofZcE.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/TX7ni8u.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/185UIaq.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/yGLMPHe.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/rSkFHpo.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/rvW4qBc.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/sQfoJee.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/SecR6Zw.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/UalzrLS.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/OxGP2vK.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Pvc6FLL.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Ozts0wE.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/andkmZK.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/XbEYnMN.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/hCajhMq.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/8yP9noh.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/MtebjSS.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/fQEjZ6h.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/EY6cUJZ.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Sqd4ddq.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/gPgpbAI.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/15duVxY.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/7FKfci7.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/18PNRG9.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/OChfRl9.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/PrU2j6M.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/NjWbITI.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/hj6Ci5x.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/3bma1UT.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/8j3gveJ.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/W69v8eo.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/ltXWVNv.gif",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/m6hhmc7.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/K2umuS5.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/SiaaFju.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/NRb4L0Y.png",
-          "aiCaption": "A yellow PayPal button.",
-          "aiKind": "button",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/ZzEUykP.png",
-          "source": "forum"
-        }
-      ]
-    },
     "legacy-of-arkgneisis-3": {
       "summary": "Legacy of Arkgneisis currently adds a single faction to the campaign, that of the Anarakis Reparations Society, a duplicitous quasi nation of privateers and terrorists that make the reaches of deep space their home.",
       "otherAuthorNames": {
@@ -54786,6 +54533,276 @@
         ],
         "versionFileUrl": "https://raw.githubusercontent.com/Vexlia-Artemiss/Legacy-of-Arkgneisis/refs/heads/main/legacyofarkgneisis.version"
       }
+    },
+    "legacy-of-arkgneisis": {
+      "summary": "Legacy of Arkgneisis currently adds a single faction to the campaign, that of the Anarakis Reparations Society, a duplicitous quasi nation of privateers and terrorists that make the reaches of deep space their home.",
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2018-10-03",
+      "editedOn": "2026-12-09",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "GraphicsLib",
+            "id": "graphicslib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Legacy of Arkgneisis",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=36847.0",
+          "id": "legacy-of-arkgneisis-3",
+          "authors": [
+            "Vexlia Artemiss"
+          ],
+          "gameVersion": "0.98.5a-RC8",
+          "modVersion": "2.0"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/1P5R3Tf.png",
+          "aiCaption": "A wide banner showing a damaged ship hull with a white emblem and debris floating in space.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/zGbey1k.png",
+          "aiCaption": "A white geometric emblem on a blue background.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/syW3pCZ.gif",
+          "aiCaption": "A dark space scene with faint blue lights and a small ship sprite in the corner.",
+          "aiKind": "screenshot",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/ik1xoEn.gif",
+          "aiCaption": "A top-down view of two ships firing weapons in an orange nebula.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bViz4sN.gif",
+          "aiCaption": "A ship firing blue beams near a large reddish planet.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bt6L5jG.png",
+          "aiCaption": "Ship art showing the top view of a blue and grey vessel with wing-like structures.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/6LJUHTz.png",
+          "aiCaption": "Ship art showing the top view of a blue and grey vessel with circular engine pods.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/iI9DZsC.png",
+          "aiCaption": "Ship art showing the top view of a blue and grey vessel with two large circular components.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/83w83ox.png",
+          "aiCaption": "Ship art showing the top view of a blue and grey vessel with four engine pods.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/o6g7bmA.png",
+          "aiCaption": "Ship art showing the top view of a blue and grey vessel with circular engine clusters.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/gVvArZh.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/0pofZcE.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/TX7ni8u.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/185UIaq.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/yGLMPHe.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/rSkFHpo.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/rvW4qBc.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/sQfoJee.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/SecR6Zw.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/UalzrLS.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/OxGP2vK.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Pvc6FLL.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Ozts0wE.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/andkmZK.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/XbEYnMN.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/hCajhMq.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/8yP9noh.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/MtebjSS.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/fQEjZ6h.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/EY6cUJZ.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Sqd4ddq.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/gPgpbAI.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/15duVxY.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/7FKfci7.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/18PNRG9.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/OChfRl9.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/PrU2j6M.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/NjWbITI.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/hj6Ci5x.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/3bma1UT.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/8j3gveJ.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/W69v8eo.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/ltXWVNv.gif",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/m6hhmc7.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/K2umuS5.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/SiaaFju.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/NRb4L0Y.png",
+          "aiCaption": "A yellow PayPal button.",
+          "aiKind": "button",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/ZzEUykP.png",
+          "source": "forum"
+        }
+      ]
     },
     "legacy-of-leonis": {
       "displayName": "Legacy of Leonis",
@@ -55693,85 +55710,6 @@
         "versionFileUrl": "https://raw.githubusercontent.com/smangham/starsector-lg-extra/main/toaster_lg_extra.version"
       }
     },
-    "loadout-sharing-2": {
-      "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
-      "addedOn": "2026-06-28",
-      "editedOn": "2026-11-12",
-      "requirements": {
-        "required": [
-          {
-            "name": "NativeUI",
-            "id": "nativeui"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Can be added mid-save",
-          "answer": "yes"
-        },
-        "removing": {
-          "quote": "Can be removed mid-save",
-          "answer": "yes"
-        },
-        "latestUpdateNote": {
-          "quote": "Releases are always compatible with previous ones",
-          "answer": "yes"
-        }
-      },
-      "aiUse": {
-        "quote": "None",
-        "usesAi": false
-      },
-      "sameNameMods": [
-        {
-          "title": "Loadout Sharing",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=35658.0",
-          "id": "loadout-sharing",
-          "authors": [
-            "WolframSegler"
-          ],
-          "gameVersion": "0.98.5a",
-          "threadLastPostOn": "2026-06-28"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/loadout_sharing.png",
-          "aiCaption": "A teal logo featuring a stylized ship schematic with a white square icon in the top left corner.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://img.shields.io/github/downloads/WolframSegler/LoadoutSharing/total?label=Download%20Latest&style=for-the-badge",
-          "small": true,
-          "source": "forum"
-        },
-        {
-          "url": "https://img.shields.io/github/v/release/WolframSegler/LoadoutSharing?label=Other%20Versions&style=for-the-badge",
-          "small": true,
-          "source": "forum"
-        }
-      ],
-      "modFile": {
-        "gameModId": "wfg_loadout_sharing",
-        "version": "0.5.0",
-        "gameVersion": "0.98.5a-RC4",
-        "dependencies": [
-          {
-            "id": "wfg_native_ui",
-            "name": "NativeUI",
-            "version": "0.5.0",
-            "catalogId": "nativeui"
-          }
-        ],
-        "versionFileUrl": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/wfg_loadout_sharing.version"
-      }
-    },
     "loadout-sharing": {
       "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
       "categories": [
@@ -55816,6 +55754,85 @@
             "WolframSegler"
           ],
           "gameVersion": "0.98.5a"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/loadout_sharing.png",
+          "aiCaption": "A teal logo featuring a stylized ship schematic with a white square icon in the top left corner.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://img.shields.io/github/downloads/WolframSegler/LoadoutSharing/total?label=Download%20Latest&style=for-the-badge",
+          "small": true,
+          "source": "forum"
+        },
+        {
+          "url": "https://img.shields.io/github/v/release/WolframSegler/LoadoutSharing?label=Other%20Versions&style=for-the-badge",
+          "small": true,
+          "source": "forum"
+        }
+      ],
+      "modFile": {
+        "gameModId": "wfg_loadout_sharing",
+        "version": "0.5.0",
+        "gameVersion": "0.98.5a-RC4",
+        "dependencies": [
+          {
+            "id": "wfg_native_ui",
+            "name": "NativeUI",
+            "version": "0.5.0",
+            "catalogId": "nativeui"
+          }
+        ],
+        "versionFileUrl": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/wfg_loadout_sharing.version"
+      }
+    },
+    "loadout-sharing-2": {
+      "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
+      "addedOn": "2026-06-28",
+      "editedOn": "2026-11-12",
+      "requirements": {
+        "required": [
+          {
+            "name": "NativeUI",
+            "id": "nativeui"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Can be added mid-save",
+          "answer": "yes"
+        },
+        "removing": {
+          "quote": "Can be removed mid-save",
+          "answer": "yes"
+        },
+        "latestUpdateNote": {
+          "quote": "Releases are always compatible with previous ones",
+          "answer": "yes"
+        }
+      },
+      "aiUse": {
+        "quote": "None",
+        "usesAi": false
+      },
+      "sameNameMods": [
+        {
+          "title": "Loadout Sharing",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=35658.0",
+          "id": "loadout-sharing",
+          "authors": [
+            "WolframSegler"
+          ],
+          "gameVersion": "0.98.5a",
+          "threadLastPostOn": "2026-06-28"
         }
       ],
       "gallery": [
@@ -56752,9 +56769,17 @@
     "luddic-path-retrofitting": {
       "summary": "Bring an ordinary ship to Path or Church shipwrights and have it rebuilt into a more sacred design.",
       "addedOn": "2026-10-23",
-      "editedOn": "2026-11-01",
-      "lastReleaseDate": "2026-10-27T00:00:00.000Z",
+      "lastReleaseDate": "2026-12-11T00:00:00.000Z",
       "releases": [
+        {
+          "modId": "luddic-path-retrofitting",
+          "modName": "Luddic Retrofitting",
+          "seenOn": "2026-12-11",
+          "oldVersion": "0.5.3",
+          "newVersion": "0.5.4",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "Updated for 0.98.5a-RC10"
+        },
         {
           "modId": "luddic-path-retrofitting",
           "modName": "Luddic Retrofitting",
@@ -56782,6 +56807,45 @@
         ],
         "optional": [
           {
+            "name": "Luddic Enhancement"
+          },
+          {
+            "name": "Luddic Enhancement IED Edition",
+            "id": "luddic-enhancement-ied-edition"
+          },
+          {
+            "name": "Ship/Weapon Pack",
+            "id": "ship-weapon-pack"
+          },
+          {
+            "name": "Hazard Mining Incorporated",
+            "id": "hazard-mining-incorporated"
+          },
+          {
+            "name": "Xxarra's Variety Pack",
+            "id": "xxarra-s-variety-pack"
+          },
+          {
+            "name": "The Knights of Ludd",
+            "id": "the-knights-of-ludd"
+          },
+          {
+            "name": "JaydeePiracy",
+            "id": "jaydeepiracy"
+          },
+          {
+            "name": "BigBeans Ship Compilation",
+            "id": "bigbeans-ship-compilation"
+          },
+          {
+            "name": "Everybody Loves the Ko Combine",
+            "id": "everybody-loves-the-ko-combine"
+          },
+          {
+            "name": "Nexerelin",
+            "id": "nexerelin"
+          },
+          {
             "name": "Roider Union",
             "id": "roider-union"
           }
@@ -56796,7 +56860,7 @@
         "uses": [
           {
             "area": "code",
-            "how": "assisted"
+            "how": "generated"
           }
         ],
         "tools": [
@@ -57069,7 +57133,17 @@
         "required": [
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-3"
+            "id": "diable-avionics-2"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Diable Avionics"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib",
+            "via": "Diable Avionics"
           }
         ]
       },
@@ -58165,30 +58239,6 @@
         }
       ]
     },
-    "metelson-industries": {
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2014-06-30",
-      "editedOn": "2024-03-12",
-      "sameNameMods": [
-        {
-          "title": "Metelson Industries",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29549.0",
-          "id": "metelson-industries-2",
-          "authors": [
-            "Knight Chase",
-            "Petra aka Az the Squishy"
-          ],
-          "gameVersion": "0.97a",
-          "modVersion": "2.0.3",
-          "threadLastPostOn": "2026-09-26"
-        }
-      ]
-    },
     "metelson-industries-2": {
       "summary": "Metelson Industries boasts a lengthy history, yet it was only in the last 300 cycles that it evolved to compete with Tri-Tachyon.",
       "categories": [
@@ -58251,6 +58301,30 @@
         "gameVersion": "0.97a-RC11",
         "versionFileUrl": "https://github.com/KnightShii/Starsector/raw/master/metelson.version"
       }
+    },
+    "metelson-industries": {
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2014-06-30",
+      "editedOn": "2024-03-12",
+      "sameNameMods": [
+        {
+          "title": "Metelson Industries",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29549.0",
+          "id": "metelson-industries-2",
+          "authors": [
+            "Knight Chase",
+            "Petra aka Az the Squishy"
+          ],
+          "gameVersion": "0.97a",
+          "modVersion": "2.0.3",
+          "threadLastPostOn": "2026-09-26"
+        }
+      ]
     },
     "microforge": {
       "summary": "Note: This is infrastructure for other mods and does not add gameplay content by itself.",
@@ -59382,291 +59456,6 @@
       ],
       "aiUse": {}
     },
-    "missing-ships-mod-2": {
-      "displayName": "Missing ships mod",
-      "summary": "i felt like some ships were missing from the rooster. Felt like adding them. So i did. I split the mod into 6 submods, as i know some people will prefer approach of other modders to certain factions.",
-      "categories": [
-        "Content expansions"
-      ],
-      "rawCategories": [
-        "Content Expansions"
-      ],
-      "addedOn": "2019-08-19",
-      "editedOn": "2025-03-29",
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Missing Ships Mod",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=31181.0",
-          "id": "missing-ships-mod",
-          "authors": [
-            "IceFire",
-            "scarface"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "0.98.5a-RC9"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/WcsEEdM.png",
-          "aiCaption": "A title banner reading 'CECFIRE PRESENTS SCARFACE'S MISSING SHIPS MOD'.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/vMQPeCD.png",
-          "aiCaption": "A section header button labeled 'Supercapital ships'.",
-          "aiKind": "divider",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/fDc9Kkz.png",
-          "aiCaption": "Ship art showing a large, detailed supercapital ship sprite on a white background.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/o7CnRPR.png",
-          "aiCaption": "Ship art showing another tall supercapital ship design with green accents.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/AUxlCnG.png",
-          "aiCaption": "Ship art of a complex supercapital vessel with gold and white coloring.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/vpxuX0t.png",
-          "aiCaption": "Ship art of a wide, horizontal supercapital ship with copper tones.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/2s0ELMN.png",
-          "aiCaption": "Ship art of a massive supercapital ship featuring prominent red spherical structures.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/n2sMuaS.png",
-          "aiCaption": "A section header button labeled 'Midline ships'.",
-          "aiKind": "divider",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qE3oFG2.png",
-          "aiCaption": "Ship art of a midline ship with a beige hull and multiple circular weapon ports.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/2uOnKSz.png",
-          "aiCaption": "Ship art of another midline vessel design with intricate mechanical details.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/eni3RvE.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/AtXgK9q.png",
-          "aiCaption": "A smaller ship sprite on a black background.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bBwoFR3.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Pam8DUr.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/7HqLfet.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Om00REI.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/L4uapoY.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/wx2FxN1.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/BPtsSqA.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/IOVrrWH.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/oc89AzK.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/C54Yevg.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/rvA7wRF.png",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/wAItPqB.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/jHo0fq0.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/2DOZ8P9.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/NrSAl3T.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/FaZ2PMg.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/VYZoy3z.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/v5TRzPT.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/mqHqYmC.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/fQYTIiq.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/oqtEPH2.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/a4zPWAM.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/OYSgOkl.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/DWkBelB.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/lxbPxBJ.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/N3eqMyN.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/wCb0bnW.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/SRw77c1.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/zKr7kQI.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/UYzWM6R.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/uCbsZLs.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Vsq1eSK.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Ddxciyc.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/z52JmBX.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/iK3S9gb.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/R04oPcV.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/6buTCPK.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/hF9sFkr.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/u0WdAPE.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/E8ZtVuy.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/4fDbt06.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/lCTDvrh.png",
-          "source": "forum"
-        }
-      ],
-      "modFile": {
-        "gameModId": "missing_ships",
-        "version": "1.0.3",
-        "gameVersion": "0.96a-RC10"
-      }
-    },
     "missing-ships-mod": {
       "summary": "This mod is divided into 12 submods. These submods add a combined total of 44 ships 5 Fighters 6 weapons and 3 missions to your game. Changelog inside of the modfolder.",
       "categories": [
@@ -60057,6 +59846,291 @@
         "version": "1.1.0",
         "gameVersion": "0.98.5a-RC9",
         "versionFileUrl": "https://drive.google.com/uc?id=1mpGs8KQJMem-93tzOOnV5BO-YskLmjdp&export=download"
+      }
+    },
+    "missing-ships-mod-2": {
+      "displayName": "Missing ships mod",
+      "summary": "i felt like some ships were missing from the rooster. Felt like adding them. So i did. I split the mod into 6 submods, as i know some people will prefer approach of other modders to certain factions.",
+      "categories": [
+        "Content expansions"
+      ],
+      "rawCategories": [
+        "Content Expansions"
+      ],
+      "addedOn": "2019-08-19",
+      "editedOn": "2025-03-29",
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Missing Ships Mod",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=31181.0",
+          "id": "missing-ships-mod",
+          "authors": [
+            "IceFire",
+            "scarface"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "0.98.5a-RC9"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/WcsEEdM.png",
+          "aiCaption": "A title banner reading 'CECFIRE PRESENTS SCARFACE'S MISSING SHIPS MOD'.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/vMQPeCD.png",
+          "aiCaption": "A section header button labeled 'Supercapital ships'.",
+          "aiKind": "divider",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/fDc9Kkz.png",
+          "aiCaption": "Ship art showing a large, detailed supercapital ship sprite on a white background.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/o7CnRPR.png",
+          "aiCaption": "Ship art showing another tall supercapital ship design with green accents.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/AUxlCnG.png",
+          "aiCaption": "Ship art of a complex supercapital vessel with gold and white coloring.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/vpxuX0t.png",
+          "aiCaption": "Ship art of a wide, horizontal supercapital ship with copper tones.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/2s0ELMN.png",
+          "aiCaption": "Ship art of a massive supercapital ship featuring prominent red spherical structures.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/n2sMuaS.png",
+          "aiCaption": "A section header button labeled 'Midline ships'.",
+          "aiKind": "divider",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qE3oFG2.png",
+          "aiCaption": "Ship art of a midline ship with a beige hull and multiple circular weapon ports.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/2uOnKSz.png",
+          "aiCaption": "Ship art of another midline vessel design with intricate mechanical details.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/eni3RvE.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/AtXgK9q.png",
+          "aiCaption": "A smaller ship sprite on a black background.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bBwoFR3.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Pam8DUr.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/7HqLfet.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Om00REI.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/L4uapoY.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/wx2FxN1.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/BPtsSqA.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/IOVrrWH.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/oc89AzK.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/C54Yevg.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/rvA7wRF.png",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/wAItPqB.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/jHo0fq0.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/2DOZ8P9.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/NrSAl3T.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/FaZ2PMg.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/VYZoy3z.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/v5TRzPT.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/mqHqYmC.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/fQYTIiq.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/oqtEPH2.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/a4zPWAM.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/OYSgOkl.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/DWkBelB.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/lxbPxBJ.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/N3eqMyN.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/wCb0bnW.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/SRw77c1.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/zKr7kQI.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/UYzWM6R.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/uCbsZLs.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Vsq1eSK.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Ddxciyc.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/z52JmBX.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/iK3S9gb.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/R04oPcV.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/6buTCPK.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/hF9sFkr.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/u0WdAPE.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/E8ZtVuy.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/4fDbt06.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/lCTDvrh.png",
+          "source": "forum"
+        }
+      ],
+      "modFile": {
+        "gameModId": "missing_ships",
+        "version": "1.0.3",
+        "gameVersion": "0.96a-RC10"
       }
     },
     "mission-pack": {
@@ -61551,7 +61625,7 @@
         "gameModId": "MannVsMachine"
       }
     },
-    "my-little-pony-139": {
+    "my-little-pony-142": {
       "summary": "So it's finally happening. Be it your worst fear or your dream of a pony mod is coming to Starfarer come true.",
       "addedOn": "2012-05-17",
       "editedOn": "2012-07-07",
@@ -63509,7 +63583,7 @@
           "dividebyone"
         ]
       },
-      "addedOn": "2025-03-29",
+      "addedOn": "2025-03-30",
       "editedOn": "2026-11-12",
       "lastReleaseDate": "2026-08-25T00:00:00.000Z",
       "releases": [
@@ -68450,6 +68524,140 @@
         "gameVersion": "0.96a-RC10"
       }
     },
+    "outer-rim-alliance": {
+      "summary": "Welcome to the Outer Rim Alliance, a growing force of good in these dire times. One of the few groups, if not the only one, able to reverse the spiral of destruction that plagued our Sector since the Great Collapse.",
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2025-07-08",
+      "editedOn": "2025-09-02",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "latestUpdateNote": {
+          "quote": "x.y.z if a save uses a version of ORA that is different from the x and y numbers that means it is not save compatible.",
+          "answer": "depends"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Outer Rim Alliance",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=11646.0",
+          "id": "outer-rim-alliance-2",
+          "authors": [
+            "Tartiflette"
+          ],
+          "gameVersion": "0.95.1a",
+          "modVersion": "0.95rc1",
+          "threadLastPostOn": "2025-07-23"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "http://i.imgur.com/3F2EkQB.jpg",
+          "aiCaption": "A title banner with the text 'Outer Rim Alliance' in blue glowing letters against a purple nebula background.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/c2wbx3N.png",
+          "aiCaption": "A promotional graphic reading 'Embrace your future, Join the Alliance NOW'.",
+          "aiKind": "banner",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/8gFduzj.png",
+          "aiCaption": "A lineup of various ship sprites in dark blue and grey colors with orange accents.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/8UVxC6A.png",
+          "aiCaption": "A wide ship sprite labeled 'Addon skin mods'.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/XzdZxvx.jpg",
+          "aiCaption": "A collection of ship sprites labeled 'Aquamarine skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/zJcgioIl.jpg",
+          "aiCaption": "A collection of ship sprites with a green camouflage pattern labeled 'Fractal Green skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/p7NpqkVl.jpg",
+          "aiCaption": "A collection of dark blue and grey ship sprites labeled 'Gunmetal skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/popgqtDl.jpg",
+          "aiCaption": "A collection of gold and white ship sprites labeled 'Imperial skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/UkjYJqVl.jpg",
+          "aiCaption": "A collection of red and yellow striped ship sprites labeled 'Invader skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/JFxnRbTl.jpg",
+          "aiCaption": "A collection of rust-colored ship sprites labeled 'Irradiated skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/LjFaAt2.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/OIHjUAg.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/nLOLPEm.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://imgur.com/eyHs7gX.gif",
+          "source": "forum"
+        }
+      ]
+    },
     "outer-rim-alliance-2": {
       "summary": "Welcome to the Outer Rim Alliance, a growing force of good in these dire times. One of the few groups, if not the only one, able to reverse the spiral of destruction that plagued our Sector since the Great Collapse.",
       "categories": [
@@ -68593,140 +68801,6 @@
           "aiCaption": "An orange button labeled 'Patreon'.",
           "aiKind": "button",
           "aiFit": "poor",
-          "source": "forum"
-        }
-      ]
-    },
-    "outer-rim-alliance": {
-      "summary": "Welcome to the Outer Rim Alliance, a growing force of good in these dire times. One of the few groups, if not the only one, able to reverse the spiral of destruction that plagued our Sector since the Great Collapse.",
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2025-07-08",
-      "editedOn": "2025-09-02",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "latestUpdateNote": {
-          "quote": "x.y.z if a save uses a version of ORA that is different from the x and y numbers that means it is not save compatible.",
-          "answer": "depends"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Outer Rim Alliance",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=11646.0",
-          "id": "outer-rim-alliance-2",
-          "authors": [
-            "Tartiflette"
-          ],
-          "gameVersion": "0.95.1a",
-          "modVersion": "0.95rc1",
-          "threadLastPostOn": "2025-07-23"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "http://i.imgur.com/3F2EkQB.jpg",
-          "aiCaption": "A title banner with the text 'Outer Rim Alliance' in blue glowing letters against a purple nebula background.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/c2wbx3N.png",
-          "aiCaption": "A promotional graphic reading 'Embrace your future, Join the Alliance NOW'.",
-          "aiKind": "banner",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/8gFduzj.png",
-          "aiCaption": "A lineup of various ship sprites in dark blue and grey colors with orange accents.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/8UVxC6A.png",
-          "aiCaption": "A wide ship sprite labeled 'Addon skin mods'.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/XzdZxvx.jpg",
-          "aiCaption": "A collection of ship sprites labeled 'Aquamarine skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/zJcgioIl.jpg",
-          "aiCaption": "A collection of ship sprites with a green camouflage pattern labeled 'Fractal Green skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/p7NpqkVl.jpg",
-          "aiCaption": "A collection of dark blue and grey ship sprites labeled 'Gunmetal skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/popgqtDl.jpg",
-          "aiCaption": "A collection of gold and white ship sprites labeled 'Imperial skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/UkjYJqVl.jpg",
-          "aiCaption": "A collection of red and yellow striped ship sprites labeled 'Invader skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/JFxnRbTl.jpg",
-          "aiCaption": "A collection of rust-colored ship sprites labeled 'Irradiated skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/LjFaAt2.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/OIHjUAg.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/nLOLPEm.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://imgur.com/eyHs7gX.gif",
           "source": "forum"
         }
       ]
@@ -73547,7 +73621,18 @@
     "pre-battle-deployment-orders": {
       "summary": "Pre-battle Deployment Orders is a vanilla-balance friendly QoL mod that lets you apply in-battle orders as a saved preset before battles.",
       "addedOn": "2026-10-30",
-      "editedOn": "2026-11-02",
+      "lastReleaseDate": "2026-12-11T00:00:00.000Z",
+      "releases": [
+        {
+          "modId": "pre-battle-deployment-orders",
+          "modName": "Pre-battle Deployment Orders",
+          "seenOn": "2026-12-11",
+          "oldVersion": "1.4.0",
+          "newVersion": "1.4.1",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "updated for 0.98.5a-RC10"
+        }
+      ],
       "conflicts": [
         {
           "name": "Divisions: Command and Control | Combat AI Overhaul",
@@ -73561,11 +73646,11 @@
       ],
       "saveCompat": {
         "adding": {
-          "quote": "Safe to install and remove* mid-save",
+          "quote": "Safe to install and remove* mid-save.",
           "answer": "yes"
         },
         "removing": {
-          "quote": "Safe to install and remove* mid-save",
+          "quote": "Safe to install and remove* mid-save.",
           "answer": "yes"
         }
       },
@@ -73575,7 +73660,7 @@
         "uses": [
           {
             "area": "code",
-            "how": "assisted"
+            "how": "generated"
           }
         ],
         "tools": [
@@ -75109,7 +75194,7 @@
           },
           {
             "name": "Diable Avionics",
-            "id": "diable-avionics-3"
+            "id": "diable-avionics-2"
           },
           {
             "name": "MagicLib",
@@ -76528,7 +76613,7 @@
         },
         {
           "name": "Diable Avionics",
-          "id": "diable-avionics-3",
+          "id": "diable-avionics-2",
           "quote": "Diable Avionics: All ship systems that switch player control to fighters, under certain conditions, will CTD.",
           "type": "withNotes"
         },
@@ -82930,31 +83015,6 @@
         "gameVersion": "0.98a-RC5"
       }
     },
-    "starsector-ship-weapon-editor": {
-      "summary": "This is an update of Trylobot's ship editor, forked from Trylobot's original works.",
-      "categories": [
-        "Utilities"
-      ],
-      "addedOn": "2016-12-13",
-      "editedOn": "2022-05-06",
-      "types": [
-        "tool"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "STARSECTOR Ship&Weapon Editor",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=375.0",
-          "id": "starsector-ship-weapon-editor-v",
-          "authors": [
-            "Trylobot"
-          ],
-          "gameVersion": "0.8.1a",
-          "modVersion": "2.7.4",
-          "threadLastPostOn": "2022-02-04"
-        }
-      ]
-    },
     "starsector-ship-weapon-editor-v": {
       "categories": [
         "Utilities"
@@ -82999,6 +83059,31 @@
           "aiKind": "screenshot",
           "aiFit": "good",
           "source": "forum"
+        }
+      ]
+    },
+    "starsector-ship-weapon-editor": {
+      "summary": "This is an update of Trylobot's ship editor, forked from Trylobot's original works.",
+      "categories": [
+        "Utilities"
+      ],
+      "addedOn": "2016-12-13",
+      "editedOn": "2022-05-06",
+      "types": [
+        "tool"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "STARSECTOR Ship&Weapon Editor",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=375.0",
+          "id": "starsector-ship-weapon-editor-v",
+          "authors": [
+            "Trylobot"
+          ],
+          "gameVersion": "0.8.1a",
+          "modVersion": "2.7.4",
+          "threadLastPostOn": "2022-02-04"
         }
       ]
     },
@@ -104584,7 +104669,7 @@
         "Faction Mods"
       ],
       "addedOn": "2025-12-21",
-      "editedOn": "2026-11-29",
+      "editedOn": "2026-12-09",
       "lastReleaseDate": "2026-11-30T00:00:00.000Z",
       "releases": [
         {
@@ -107721,76 +107806,6 @@
         "versionFileUrl": "https://raw.githubusercontent.com/JamesTripleQ/Unknown-Skies/master/US.version"
       }
     },
-    "unknown-skies-3": {
-      "summary": "Explore new systems, with more varied planets and backgrounds.",
-      "addedOn": "2024-02-26",
-      "editedOn": "2024-03-08",
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Interestingly, this means US can be added mid-playthrough and it will add the new backgrounds.",
-          "answer": "yes"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Unknown Skies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29876.0",
-          "id": "unknown-skies",
-          "authors": [
-            "JamesTripleQ",
-            "Tartiflette"
-          ],
-          "gameVersion": "0.98a",
-          "modVersion": "3.0.3",
-          "threadLastPostOn": "2026-11-20"
-        },
-        {
-          "title": "Unknown Skies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=12041.0",
-          "id": "unknown-skies-2",
-          "authors": [
-            "Tartiflette"
-          ],
-          "gameVersion": "0.95.1a",
-          "modVersion": "1.00rc2",
-          "threadLastPostOn": "2025-12-10"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/0OFyLKT.png",
-          "aiCaption": "A wide title banner with the text 'UNKNOWN SKIES' in large white letters over a space background.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/NrqyfZN.jpg",
-          "aiCaption": "A screenshot of a space scene featuring a large planet, an asteroid belt, and a black hole or dark object on the left.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/hD7VqEl.jpg",
-          "aiCaption": "A screenshot showing a red star and a planet with a text box titled 'Zeta Bentzon Disk I, Dust World' describing the planet's conditions.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/g4jKULI.jpg",
-          "aiCaption": "A screenshot of the planetary survey interface for 'Epsilon Kardashev I, Methane World', showing hazard ratings and resource requirements.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        }
-      ]
-    },
     "unknown-skies-2": {
       "summary": "This mod significantly expands the variety of systems and planets you'll encounter while exploring.",
       "categories": [
@@ -107884,6 +107899,76 @@
           "aiCaption": "An orange button labeled 'Patreon'.",
           "aiKind": "button",
           "aiFit": "poor",
+          "source": "forum"
+        }
+      ]
+    },
+    "unknown-skies-3": {
+      "summary": "Explore new systems, with more varied planets and backgrounds.",
+      "addedOn": "2024-02-26",
+      "editedOn": "2024-03-08",
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Interestingly, this means US can be added mid-playthrough and it will add the new backgrounds.",
+          "answer": "yes"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Unknown Skies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29876.0",
+          "id": "unknown-skies",
+          "authors": [
+            "JamesTripleQ",
+            "Tartiflette"
+          ],
+          "gameVersion": "0.98a",
+          "modVersion": "3.0.3",
+          "threadLastPostOn": "2026-11-20"
+        },
+        {
+          "title": "Unknown Skies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=12041.0",
+          "id": "unknown-skies-2",
+          "authors": [
+            "Tartiflette"
+          ],
+          "gameVersion": "0.95.1a",
+          "modVersion": "1.00rc2",
+          "threadLastPostOn": "2025-12-10"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/0OFyLKT.png",
+          "aiCaption": "A wide title banner with the text 'UNKNOWN SKIES' in large white letters over a space background.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/NrqyfZN.jpg",
+          "aiCaption": "A screenshot of a space scene featuring a large planet, an asteroid belt, and a black hole or dark object on the left.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/hD7VqEl.jpg",
+          "aiCaption": "A screenshot showing a red star and a planet with a text box titled 'Zeta Bentzon Disk I, Dust World' describing the planet's conditions.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/g4jKULI.jpg",
+          "aiCaption": "A screenshot of the planetary survey interface for 'Epsilon Kardashev I, Methane World', showing hazard ratings and resource requirements.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
           "source": "forum"
         }
       ]
@@ -109434,6 +109519,7 @@
         "Faction Mods"
       ],
       "addedOn": "2024-08-27",
+      "editedOn": "2026-12-09",
       "requirements": {
         "required": [
           {
@@ -113773,6 +113859,206 @@
         ]
       }
     },
+    "xhan-empire-2": {
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2020-02-13",
+      "editedOn": "2025-04-21",
+      "sameNameMods": [
+        {
+          "title": "Xhan Empire",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=32663.0",
+          "id": "xhan-empire",
+          "authors": [
+            "Peplat",
+            "Xaiier"
+          ],
+          "gameVersion": "0.98a",
+          "modVersion": "3.0.1",
+          "threadLastPostOn": "2026-08-25"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/IfwL7xU.png",
+          "aiCaption": "An abstract orange spiral emblem on a white background.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/BLeuHfE.png",
+          "aiCaption": "A flag design featuring vertical stripes in purple, white, red, and gold with six-pointed stars.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/z5YFhrx.gif",
+          "aiCaption": "A large, detailed spaceship firing green lasers near a planet.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/602WfWF.gif",
+          "aiCaption": "A spaceship firing a long orange beam in space.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/8nckEjQ.png",
+          "aiCaption": "Sprite art of a circular grey spaceship with red antennae.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/myuHn01.png",
+          "aiCaption": "Sprite art of a winged grey spaceship with orange accents.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/gaNMZDt.png",
+          "aiCaption": "Sprite art of a tall, mechanical grey structure or ship component.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/MjRLGaB.png",
+          "aiCaption": "A mostly empty picture.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.postimg.cc/rsRRcdcC/Xhan-Kassarek.png",
+          "aiCaption": "A mostly empty picture.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/PYSWbBZ.png",
+          "aiCaption": "Sprite art of a tall spaceship with large spherical tanks.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/tHnEcWC.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/VsJnHn4.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/pCpipvp.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/MEypY3k.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/tStj64f.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/8LJekEx.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/awBKvPN.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/LvDjJ5V.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/62Kmtx0.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/jYctoCO.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/JW0bwnK.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/iTw6HjQ.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/cZkI3iF.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/kropHvj.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/p1B4gVs.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Jroc0Y5.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qmkRror.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/NmFNA1W.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Z3a6KEL.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Cs3Gaz9.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/eqjU42P.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.postimg.cc/d1xZzRMV/Xhan-Cronosos.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/YMRps3p.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/JhZ0jjH.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/sXy5wnI.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/ViCYUzl.png",
+          "source": "forum"
+        }
+      ]
+    },
     "xhan-empire": {
       "summary": "Two factions, one a fully fledged militaristic and zealous faction focused on heavy armor and formation warfare. Ships and weapons that range from utilitarian to exotic with their own internally consistent design philosophy and tech levels.",
       "categories": [
@@ -114021,206 +114307,6 @@
         ],
         "versionFileUrl": "https://raw.githubusercontent.com/Xaiier/XhanEmpire/refs/heads/master/Peplat_XhanEmpire.version"
       }
-    },
-    "xhan-empire-2": {
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2020-02-13",
-      "editedOn": "2025-04-21",
-      "sameNameMods": [
-        {
-          "title": "Xhan Empire",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=32663.0",
-          "id": "xhan-empire",
-          "authors": [
-            "Peplat",
-            "Xaiier"
-          ],
-          "gameVersion": "0.98a",
-          "modVersion": "3.0.1",
-          "threadLastPostOn": "2026-08-25"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/IfwL7xU.png",
-          "aiCaption": "An abstract orange spiral emblem on a white background.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/BLeuHfE.png",
-          "aiCaption": "A flag design featuring vertical stripes in purple, white, red, and gold with six-pointed stars.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/z5YFhrx.gif",
-          "aiCaption": "A large, detailed spaceship firing green lasers near a planet.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/602WfWF.gif",
-          "aiCaption": "A spaceship firing a long orange beam in space.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/8nckEjQ.png",
-          "aiCaption": "Sprite art of a circular grey spaceship with red antennae.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/myuHn01.png",
-          "aiCaption": "Sprite art of a winged grey spaceship with orange accents.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/gaNMZDt.png",
-          "aiCaption": "Sprite art of a tall, mechanical grey structure or ship component.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/MjRLGaB.png",
-          "aiCaption": "A mostly empty picture.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.postimg.cc/rsRRcdcC/Xhan-Kassarek.png",
-          "aiCaption": "A mostly empty picture.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/PYSWbBZ.png",
-          "aiCaption": "Sprite art of a tall spaceship with large spherical tanks.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/tHnEcWC.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/VsJnHn4.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/pCpipvp.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/MEypY3k.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/tStj64f.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/8LJekEx.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/awBKvPN.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/LvDjJ5V.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/62Kmtx0.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/jYctoCO.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/JW0bwnK.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/iTw6HjQ.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/cZkI3iF.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/kropHvj.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/p1B4gVs.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Jroc0Y5.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qmkRror.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/NmFNA1W.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Z3a6KEL.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Cs3Gaz9.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/eqjU42P.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.postimg.cc/d1xZzRMV/Xhan-Cronosos.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/YMRps3p.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/JhZ0jjH.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/sXy5wnI.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/ViCYUzl.png",
-          "source": "forum"
-        }
-      ]
     },
     "xxarra-s-variety-pack": {
       "summary": "Mod adds 60+ new ships, exploration and quest content, custom starts, multiple unique bounties, and additions to existing Vanilla content.",
