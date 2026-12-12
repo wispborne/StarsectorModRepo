@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T07:09:08.617525Z",
+  "generatedAt": "2026-12-12T19:09:39.627691Z",
   "mods": {
     "outdated-the-thule-legacy": {
       "summary": "MY BROTHERS. WE WERE FORGED IN VICTORY. A VICTORY THAT ENDED THE GREAT WAR AND BROUGHT",
@@ -6755,32 +6755,6 @@
         "versionFileUrl": "https://raw.githubusercontent.com/connortron7/anvil_industries/master/exalted.version"
       }
     },
-    "apex-design-collective-2": {
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "otherAuthorNames": {
-        "theDragn": [
-          "iryx.gay"
-        ]
-      },
-      "sameNameMods": [
-        {
-          "title": "Apex Design Collective",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=30074.0",
-          "id": "apex-design-collective",
-          "authors": [
-            "theDragn"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "1.2.16",
-          "threadLastPostOn": "2026-11-28"
-        }
-      ]
-    },
     "apex-design-collective": {
       "summary": "A collectivist, high-tech faction with a focus on durability and fleet cohesiveness. Requires Magiclib, Lazylib, Graphicslib, and Lunalib. Save compatible, even with existing saves. The faction and exploration stuff will automatically be added.",
       "categories": [
@@ -6924,6 +6898,32 @@
         "versionFileUrl": "https://raw.githubusercontent.com/theDragn/ApexDesignCollective/main/apex_design.version"
       }
     },
+    "apex-design-collective-2": {
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "otherAuthorNames": {
+        "theDragn": [
+          "iryx.gay"
+        ]
+      },
+      "sameNameMods": [
+        {
+          "title": "Apex Design Collective",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=30074.0",
+          "id": "apex-design-collective",
+          "authors": [
+            "theDragn"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "1.2.16",
+          "threadLastPostOn": "2026-11-28"
+        }
+      ]
+    },
     "apex-design-collective-skin-basalt": {
       "displayName": "Apex Design Collective Skin - BASALT",
       "summary": "Custom paintjobs for the Apex Design Collective ships, weapons and fighters, access them in the refit screen!",
@@ -6947,7 +6947,27 @@
         "required": [
           {
             "name": "Apex Design Collective",
-            "id": "apex-design-collective-2"
+            "id": "apex-design-collective"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib-2",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "GraphicsLib",
+            "id": "graphicslib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "LunaLib",
+            "id": "lunalib",
+            "via": "Apex Design Collective"
           }
         ]
       },
@@ -7019,7 +7039,27 @@
         "required": [
           {
             "name": "Apex Design Collective",
-            "id": "apex-design-collective-2"
+            "id": "apex-design-collective"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib-2",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "LazyLib",
+            "id": "lazylib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "GraphicsLib",
+            "id": "graphicslib",
+            "via": "Apex Design Collective"
+          },
+          {
+            "name": "LunaLib",
+            "id": "lunalib",
+            "via": "Apex Design Collective"
           }
         ]
       },
@@ -10408,48 +10448,6 @@
         "versionFileUrl": "https://raw.githubusercontent.com/isturdy/automatic-orders/master/mod/automatic_orders.version"
       }
     },
-    "autonomous-ships": {
-      "summary": "This mod adds new hullmods that allow the player to set predefined battle commands for AI-piloted ships in their fleet. e.g. The Auto retreat command hullmod will force the ship to retreat when below a certain hull integrity level.",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "rawCategories": [
-        "Miscellaneous Mods"
-      ],
-      "addedOn": "2018-01-06",
-      "editedOn": "2018-01-17",
-      "requirements": {
-        "optional": [
-          {
-            "name": "Version Checker",
-            "id": "version-checker"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Autonomous Ships",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=10856.0",
-          "id": "autonomous-ships-2",
-          "authors": [
-            "hqz"
-          ],
-          "gameVersion": "0.7.2a",
-          "modVersion": "0.4.1",
-          "threadLastPostOn": "2018-01-06"
-        }
-      ],
-      "modFile": {
-        "gameModId": "autonomous_ships",
-        "version": "0.6.1",
-        "gameVersion": "0.8.1a",
-        "versionFileUrl": "https://raw.githubusercontent.com/NightKev/autonomous-ships/master/autonomous_ships.version"
-      }
-    },
     "autonomous-ships-2": {
       "summary": "This mod adds new hullmods that allow the player to set predefined battle commands for AI-piloted ships in their fleet. e.g. The Auto retreat command hullmod will force the ship to retreat when below a certain hull integrity level.",
       "categories": [
@@ -10491,6 +10489,48 @@
         "version": "0.4.0",
         "gameVersion": "0.7.2a",
         "versionFileUrl": "http://download.trancecode.org.s3.amazonaws.com/starsector/autonomous-ships/autonomous_ships.version"
+      }
+    },
+    "autonomous-ships": {
+      "summary": "This mod adds new hullmods that allow the player to set predefined battle commands for AI-piloted ships in their fleet. e.g. The Auto retreat command hullmod will force the ship to retreat when below a certain hull integrity level.",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "rawCategories": [
+        "Miscellaneous Mods"
+      ],
+      "addedOn": "2018-01-06",
+      "editedOn": "2018-01-17",
+      "requirements": {
+        "optional": [
+          {
+            "name": "Version Checker",
+            "id": "version-checker"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Autonomous Ships",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=10856.0",
+          "id": "autonomous-ships-2",
+          "authors": [
+            "hqz"
+          ],
+          "gameVersion": "0.7.2a",
+          "modVersion": "0.4.1",
+          "threadLastPostOn": "2018-01-06"
+        }
+      ],
+      "modFile": {
+        "gameModId": "autonomous_ships",
+        "version": "0.6.1",
+        "gameVersion": "0.8.1a",
+        "versionFileUrl": "https://raw.githubusercontent.com/NightKev/autonomous-ships/master/autonomous_ships.version"
       }
     },
     "autopilot-with-gates": {
@@ -18353,9 +18393,17 @@
     "captains-crews-consciousness": {
       "summary": "Hire notable captains who bring their own ships and stories. Staff every ship with specialist officers who learn from serving together. Give your AI cores personalities and subroutines. Then hand ships to autonomous fleets that explore, trade and hunt bounties while you get on with your campaign.",
       "addedOn": "2026-11-29",
-      "editedOn": "2026-12-08",
-      "lastReleaseDate": "2026-12-08T00:00:00.000Z",
+      "lastReleaseDate": "2026-12-12T00:00:00.000Z",
       "releases": [
+        {
+          "modId": "captains-crews-consciousness",
+          "modName": "Captains, Crews & Consciousness",
+          "seenOn": "2026-12-12",
+          "oldVersion": "0.82.1",
+          "newVersion": "0.83.0",
+          "gameVersion": "0.98.5a",
+          "changelogNotes": "Recruitment Intel entries, mission marker artwork, tab rename\n\n    New: every captain recruitment mission now has its own \"Recruitment - \" Intel entry, listed on the Intel map and under Fleet management. It shows progress, what to do next, the opposition fleet and its ships, and a Show on map button that points at the next stage or meeting point. The entry ends itself when the captain is recruited.\n    New mission marker artwork: six site sprites (rendezvous beacon, survey probe, listening post, supply depot, cargo cache, rescue wreck), drawn in the sector at twice the previous size, with brighter icons on the map. Each objective uses the sprite that fits its mission.\n    The Command Crew Intel tabs are now Fleet & crew, Officer roster, Missions and AI personalities. In-game text that mentioned the old names now uses the new ones.\n    Job-done text (Intel list, mission details and the update popup) now names the bar where the captain waits, and no longer suggests recruiting through the Intel entry. The Intel Contact button now appears only while a job is on offer.\n    Captains who are physically with you when their mission ends are recruited straight away through their conversation.\n    Eight captains are now steady instead of cautious or timid: Hana Imani, Amara Sayegh, Dr. Elian Vey, Dr. Nadiya Sol, Petra Korr, Mei Arakawa, Dr. Ivo Reznik and Cmdr. Gideon Shaw. Saves are updated once. Wiki openings now read Careful or Nervous where they said Cautious or Timid.\n    Fixed a double Leave conversation press on Intel contacts."
+        },
         {
           "modId": "captains-crews-consciousness",
           "modName": "Captains, Crews & Consciousness",
@@ -18453,7 +18501,7 @@
           "source": "forum"
         },
         {
-          "url": "https://img.shields.io/badge/Download-v0.82.1-blue?style=for-the-badge",
+          "url": "https://img.shields.io/badge/Download-v0.83.0-blue?style=for-the-badge",
           "small": true,
           "source": "forum"
         },
@@ -18610,7 +18658,7 @@
       ],
       "modFile": {
         "gameModId": "legendary_hero_hulls",
-        "version": "0.82.1",
+        "version": "0.83.0",
         "gameVersion": "0.98.5a-RC8",
         "dependencies": [
           {
@@ -20662,7 +20710,7 @@
       "sameNameMods": [
         {
           "title": "Combat Alarm Sounds",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=31870.msg468795#msg468795",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=31870.0",
           "id": "combat-alarm-sounds",
           "authors": [
             "AyyLuska"
@@ -24282,7 +24330,7 @@
         ]
       },
       "addedOn": "2023-08-07",
-      "editedOn": "2026-11-12",
+      "editedOn": "2026-12-11",
       "lastReleaseDate": "2026-11-12T00:00:00.000Z",
       "releases": [
         {
@@ -24379,7 +24427,7 @@
         ]
       },
       "addedOn": "2023-03-19",
-      "editedOn": "2026-11-19",
+      "editedOn": "2026-12-11",
       "lastReleaseDate": "2026-11-20T00:00:00.000Z",
       "releases": [
         {
@@ -29965,81 +30013,6 @@
         "gameVersion": "0.97a-RC11"
       }
     },
-    "ed-shipyard-2": {
-      "summary": "This mod adds some high tech ships and weapons to Independents (and pirates), there is no real theme behind them other than the naming convention and color scheme, those are just ships i would find useful in my fleets or fun to play with.",
-      "categories": [
-        "Content expansions"
-      ],
-      "rawCategories": [
-        "Content Expansions"
-      ],
-      "addedOn": "2019-09-07",
-      "editedOn": "2022-08-21",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "GraphicsLib",
-            "id": "graphicslib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib-2"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "ED Shipyard",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=24976.0",
-          "id": "ed-shipyard",
-          "authors": [
-            "Ed",
-            "Nick XR"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "2.8.1",
-          "threadLastPostOn": "2026-11-22"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/By3Wye0.png",
-          "aiCaption": "A yellow logo featuring the text 'ED' above '2.1'.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/JyTaGi9.png",
-          "aiCaption": "A long vertical infographic listing various ship sprites with descriptions of their systems and abilities.",
-          "aiKind": "other",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/7mZLJUw.png",
-          "aiCaption": "A portrait of a smiling man wearing a white uniform and a cybernetic eye implant.",
-          "aiKind": "art",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/iyJmw3j.jpg",
-          "aiCaption": "A changelog graphic titled 'ED 2.0' showing before-and-after comparisons of ship sprites with text descriptions of changes.",
-          "aiKind": "other",
-          "aiFit": "okay",
-          "source": "forum"
-        }
-      ]
-    },
     "ed-shipyard": {
       "summary": "This mod adds high tech ships and weapons to Independents (and pirates) as well as a few unique bounties. There is no real theme behind them other than the naming convention, color scheme and a goal of fun ships that play a bit differently than what is already offered.",
       "categories": [
@@ -30198,6 +30171,81 @@
         ],
         "versionFileUrl": "https://raw.githubusercontent.com/Nickwwest/StarSectorMods/main/edshipyard.version"
       }
+    },
+    "ed-shipyard-2": {
+      "summary": "This mod adds some high tech ships and weapons to Independents (and pirates), there is no real theme behind them other than the naming convention and color scheme, those are just ships i would find useful in my fleets or fun to play with.",
+      "categories": [
+        "Content expansions"
+      ],
+      "rawCategories": [
+        "Content Expansions"
+      ],
+      "addedOn": "2019-09-07",
+      "editedOn": "2022-08-21",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "GraphicsLib",
+            "id": "graphicslib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib-2"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "ED Shipyard",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=24976.0",
+          "id": "ed-shipyard",
+          "authors": [
+            "Ed",
+            "Nick XR"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "2.8.1",
+          "threadLastPostOn": "2026-11-22"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/By3Wye0.png",
+          "aiCaption": "A yellow logo featuring the text 'ED' above '2.1'.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/JyTaGi9.png",
+          "aiCaption": "A long vertical infographic listing various ship sprites with descriptions of their systems and abilities.",
+          "aiKind": "other",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/7mZLJUw.png",
+          "aiCaption": "A portrait of a smiling man wearing a white uniform and a cybernetic eye implant.",
+          "aiKind": "art",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/iyJmw3j.jpg",
+          "aiCaption": "A changelog graphic titled 'ED 2.0' showing before-and-after comparisons of ship sprites with text descriptions of changes.",
+          "aiKind": "other",
+          "aiFit": "okay",
+          "source": "forum"
+        }
+      ]
     },
     "experimental-hull-modifications-0-8-7hf2-0-98a-hotfix": {
       "displayName": "Experimental Hull Modifications",
@@ -33022,20 +33070,15 @@
         "versionFileUrl": "https://raw.githubusercontent.com/ExiledPortals/ExiledSector/main/ExiledSector.version"
       }
     },
-    "exotica-technologies-2": {
-      "summary": "Inspired by Extra Systems Reloaded, Exotica Technologies offers an RPG element to Starsector that makes your ships AND enemies harder, better, faster, stronger through upgrades and exotics! These upgrades do not take OP or hullmod slots!",
+    "exotica-technologies-4": {
       "categories": [
-        "Campaign and exploration",
-        "Content expansions",
-        "Miscellaneous"
+        "Content expansions"
       ],
       "rawCategories": [
-        "Content Expansions",
-        "Exploration",
-        "Other/Misc."
+        "Content Expansions"
       ],
-      "addedOn": "2024-03-15",
-      "editedOn": "2024-03-16",
+      "addedOn": "2022-05-28",
+      "editedOn": "2024-03-08",
       "requirements": {
         "required": [
           {
@@ -33049,9 +33092,19 @@
           {
             "name": "LazyLib",
             "id": "lazylib"
+          },
+          {
+            "name": "Combat Activators"
           }
         ]
       },
+      "conflicts": [
+        {
+          "name": "ESR",
+          "quote": "This mod is NOT compatible with ESR and no further development will be continued for ESR (who I formerly modded).",
+          "type": "technical"
+        }
+      ],
       "types": [
         "mod"
       ],
@@ -33077,24 +33130,18 @@
         },
         {
           "title": "Exotica Technologies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=24660.0",
-          "id": "exotica-technologies-4",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29538.msg432789#new",
+          "id": "exotica-technologies-2",
           "authors": [
+            "Kaysaar",
             "presidentmattdamon"
           ],
-          "gameVersion": "0.96a",
-          "modVersion": "1.8.5",
-          "threadLastPostOn": "2024-03-08"
+          "gameVersion": "0.97a",
+          "modVersion": "1.8.6",
+          "threadLastPostOn": "2025-03-27"
         }
       ],
       "gallery": [
-        {
-          "url": "https://cdn.discordapp.com/attachments/1218337390570246274/1218337390813380748/T5VS6oG.png?ex=6af5a05d&is=6af44edd&hm=7e554c4bffaa690ed3884c96f1fff55c7a2dc4130c89af8fa26d2d3a1a8c0a6d&",
-          "aiCaption": "A circular emblem with the letters 'ET' in the center, surrounded by a blue gear-like border.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "discord"
-        },
         {
           "url": "https://i.imgur.com/T5VS6oG.png",
           "aiCaption": "A circular logo featuring the letters 'ET' in white against a blue and teal background with jagged edges.",
@@ -33221,15 +33268,20 @@
         "versionFileUrl": "https://raw.githubusercontent.com/Lukas22041/ExoticaTechnologies/refs/heads/main/exoticatechnologies.version"
       }
     },
-    "exotica-technologies-4": {
+    "exotica-technologies-2": {
+      "summary": "Inspired by Extra Systems Reloaded, Exotica Technologies offers an RPG element to Starsector that makes your ships AND enemies harder, better, faster, stronger through upgrades and exotics! These upgrades do not take OP or hullmod slots!",
       "categories": [
-        "Content expansions"
+        "Campaign and exploration",
+        "Content expansions",
+        "Miscellaneous"
       ],
       "rawCategories": [
-        "Content Expansions"
+        "Content Expansions",
+        "Exploration",
+        "Other/Misc."
       ],
-      "addedOn": "2022-05-28",
-      "editedOn": "2024-03-08",
+      "addedOn": "2024-03-15",
+      "editedOn": "2024-03-16",
       "requirements": {
         "required": [
           {
@@ -33243,19 +33295,9 @@
           {
             "name": "LazyLib",
             "id": "lazylib"
-          },
-          {
-            "name": "Combat Activators"
           }
         ]
       },
-      "conflicts": [
-        {
-          "name": "ESR",
-          "quote": "This mod is NOT compatible with ESR and no further development will be continued for ESR (who I formerly modded).",
-          "type": "technical"
-        }
-      ],
       "types": [
         "mod"
       ],
@@ -33281,18 +33323,24 @@
         },
         {
           "title": "Exotica Technologies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29538.msg432789#new",
-          "id": "exotica-technologies-2",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=24660.0",
+          "id": "exotica-technologies-4",
           "authors": [
-            "Kaysaar",
             "presidentmattdamon"
           ],
-          "gameVersion": "0.97a",
-          "modVersion": "1.8.6",
-          "threadLastPostOn": "2025-03-27"
+          "gameVersion": "0.96a",
+          "modVersion": "1.8.5",
+          "threadLastPostOn": "2024-03-08"
         }
       ],
       "gallery": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1218337390570246274/1218337390813380748/T5VS6oG.png?ex=6af5a05d&is=6af44edd&hm=7e554c4bffaa690ed3884c96f1fff55c7a2dc4130c89af8fa26d2d3a1a8c0a6d&",
+          "aiCaption": "A circular emblem with the letters 'ET' in the center, surrounded by a blue gear-like border.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "discord"
+        },
         {
           "url": "https://i.imgur.com/T5VS6oG.png",
           "aiCaption": "A circular logo featuring the letters 'ET' in white against a blue and teal background with jagged edges.",
@@ -50907,263 +50955,6 @@
         "versionFileUrl": "https://github.com/Klark-Morrigan/Starsector-Mod-KMU/releases/latest/download/kmu-en.version"
       }
     },
-    "kadur-remnant": {
-      "summary": "New starting options when used with Vayra's Sector, including a starting option aligned with the Kadur Remnant",
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2013-09-14",
-      "editedOn": "2021-04-10",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib-2"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "latestUpdateNote": {
-          "quote": "updating it WILL break your saves!",
-          "answer": "no"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Kadur Remnant",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=35145.0",
-          "id": "kadur-remnant-2",
-          "authors": [
-            "Timid"
-          ],
-          "gameVersion": "0.98.5a",
-          "modVersion": "3.2.4support4",
-          "threadLastPostOn": "2026-12-02"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/AFZAQiL.png",
-          "aiCaption": "A title image showing ships in combat with the text 'Kadur Remnant'.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/QKd4BZj.png",
-          "aiCaption": "A collage of user comments and complaints about the mod.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/l2lnlyW.png",
-          "aiCaption": "A row of five ship sprites on a dark background.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/bL9g5ja.png",
-          "aiCaption": "A row of five ship sprites on a dark background.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/gTxho7P.png",
-          "aiCaption": "A grid of seven ship sprites on a dark background.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/brolqY0.png",
-          "aiCaption": "Three large ship sprites arranged side-by-side.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/jUBgjP7.png",
-          "aiCaption": "A detailed illustration of a large, complex ship hull with attached modules.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/IwnXYdi.png",
-          "aiCaption": "A small, blurry icon resembling a shield or emblem.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/qwV3IEK.png",
-          "aiCaption": "A small, blurry icon resembling a computer terminal or console.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/J2Qx10q.png",
-          "aiCaption": "A small, blurry icon resembling a bottle or canister.",
-          "aiKind": "other",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/P5WsR9l.png",
-          "aiCaption": "A small, pixelated image of a humanoid figure or ship component on a dark background.",
-          "aiKind": "art",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/63ipDfV.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/0AugCR2.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/GJAar8o.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/jtMh6wr.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/rJul0yJ.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/m5FageG.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/DqFH6Rh.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/pt1Pzl7.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/XEehBKC.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/zZ3f1nc.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/soCOIfO.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/V1Tdyjp.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/yfuZRbp.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/4YvAJmE.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/2WtwzRJ.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/UTHrqWl.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/L5xRSeY.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/pEWcgDg.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/CFVGVGN.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/nbm2NcW.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/Mg5J32c.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/y5UKfJh.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/wfdbx4b.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/0qZfpcT.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/OKpAMxC.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/gkpmszU.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/1pOHTwv.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/sFusSVJ.png",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/nYXN58D.png",
-          "aiCaption": "A button labeled 'Buy me a coffee'.",
-          "aiKind": "button",
-          "aiFit": "poor",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/fznejci.png?1",
-          "aiCaption": "An orange button with the text 'Become a Patron'.",
-          "aiKind": "button",
-          "aiFit": "poor",
-          "source": "forum"
-        }
-      ],
-      "modFile": {
-        "gameModId": "kadur_remnant",
-        "version": "3.2.3",
-        "gameVersion": "0.95a-RC9",
-        "versionFileUrl": "https://raw.githubusercontent.com/Vayraa/vayrasector/master/kadur_remnant.version"
-      }
-    },
     "kadur-remnant-2": {
       "summary": "Two colonies, both alike in zealotry, in fair Mirage-Truth, we lay our scene... -Original and more detailed information on the faction here-",
       "categories": [
@@ -51419,6 +51210,263 @@
           }
         ],
         "versionFileUrl": "https://raw.githubusercontent.com/TechpriestEnginseer/solid-vayra/master/kadur_remnant.version"
+      }
+    },
+    "kadur-remnant": {
+      "summary": "New starting options when used with Vayra's Sector, including a starting option aligned with the Kadur Remnant",
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2013-09-14",
+      "editedOn": "2021-04-10",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib-2"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "latestUpdateNote": {
+          "quote": "updating it WILL break your saves!",
+          "answer": "no"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Kadur Remnant",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=35145.0",
+          "id": "kadur-remnant-2",
+          "authors": [
+            "Timid"
+          ],
+          "gameVersion": "0.98.5a",
+          "modVersion": "3.2.4support4",
+          "threadLastPostOn": "2026-12-02"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/AFZAQiL.png",
+          "aiCaption": "A title image showing ships in combat with the text 'Kadur Remnant'.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/QKd4BZj.png",
+          "aiCaption": "A collage of user comments and complaints about the mod.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/l2lnlyW.png",
+          "aiCaption": "A row of five ship sprites on a dark background.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/bL9g5ja.png",
+          "aiCaption": "A row of five ship sprites on a dark background.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/gTxho7P.png",
+          "aiCaption": "A grid of seven ship sprites on a dark background.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/brolqY0.png",
+          "aiCaption": "Three large ship sprites arranged side-by-side.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/jUBgjP7.png",
+          "aiCaption": "A detailed illustration of a large, complex ship hull with attached modules.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/IwnXYdi.png",
+          "aiCaption": "A small, blurry icon resembling a shield or emblem.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/qwV3IEK.png",
+          "aiCaption": "A small, blurry icon resembling a computer terminal or console.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/J2Qx10q.png",
+          "aiCaption": "A small, blurry icon resembling a bottle or canister.",
+          "aiKind": "other",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/P5WsR9l.png",
+          "aiCaption": "A small, pixelated image of a humanoid figure or ship component on a dark background.",
+          "aiKind": "art",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/63ipDfV.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/0AugCR2.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/GJAar8o.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/jtMh6wr.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/rJul0yJ.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/m5FageG.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/DqFH6Rh.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/pt1Pzl7.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/XEehBKC.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/zZ3f1nc.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/soCOIfO.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/V1Tdyjp.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/yfuZRbp.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/4YvAJmE.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/2WtwzRJ.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/UTHrqWl.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/L5xRSeY.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/pEWcgDg.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/CFVGVGN.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/nbm2NcW.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/Mg5J32c.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/y5UKfJh.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/wfdbx4b.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/0qZfpcT.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/OKpAMxC.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/gkpmszU.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/1pOHTwv.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/sFusSVJ.png",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/nYXN58D.png",
+          "aiCaption": "A button labeled 'Buy me a coffee'.",
+          "aiKind": "button",
+          "aiFit": "poor",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/fznejci.png?1",
+          "aiCaption": "An orange button with the text 'Become a Patron'.",
+          "aiKind": "button",
+          "aiFit": "poor",
+          "source": "forum"
+        }
+      ],
+      "modFile": {
+        "gameModId": "kadur_remnant",
+        "version": "3.2.3",
+        "gameVersion": "0.95a-RC9",
+        "versionFileUrl": "https://raw.githubusercontent.com/Vayraa/vayrasector/master/kadur_remnant.version"
       }
     },
     "kaleidoscope": {
@@ -53467,7 +53515,7 @@
           },
           {
             "name": "Exotica Technologies",
-            "id": "exotica-technologies-2"
+            "id": "exotica-technologies-4"
           }
         ]
       },
@@ -53844,7 +53892,7 @@
         ]
       },
       "addedOn": "2026-07-17",
-      "editedOn": "2026-07-25",
+      "editedOn": "2026-12-11",
       "lastReleaseDate": "2026-11-12T00:00:00.000Z",
       "releases": [
         {
@@ -54245,7 +54293,8 @@
             "Vexlia Artemiss"
           ],
           "gameVersion": "0.98.5a-RC8",
-          "modVersion": "2.0"
+          "modVersion": "2.0",
+          "threadLastPostOn": "2026-12-11"
         }
       ],
       "gallery": [
@@ -55695,6 +55744,85 @@
         "versionFileUrl": "https://raw.githubusercontent.com/smangham/starsector-lg-extra/main/toaster_lg_extra.version"
       }
     },
+    "loadout-sharing-2": {
+      "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
+      "addedOn": "2026-06-28",
+      "editedOn": "2026-11-12",
+      "requirements": {
+        "required": [
+          {
+            "name": "NativeUI",
+            "id": "nativeui"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Can be added mid-save",
+          "answer": "yes"
+        },
+        "removing": {
+          "quote": "Can be removed mid-save",
+          "answer": "yes"
+        },
+        "latestUpdateNote": {
+          "quote": "Releases are always compatible with previous ones",
+          "answer": "yes"
+        }
+      },
+      "aiUse": {
+        "quote": "None",
+        "usesAi": false
+      },
+      "sameNameMods": [
+        {
+          "title": "Loadout Sharing",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=35658.0",
+          "id": "loadout-sharing",
+          "authors": [
+            "WolframSegler"
+          ],
+          "gameVersion": "0.98.5a",
+          "threadLastPostOn": "2026-06-28"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/loadout_sharing.png",
+          "aiCaption": "A teal logo featuring a stylized ship schematic with a white square icon in the top left corner.",
+          "aiKind": "logo",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://img.shields.io/github/downloads/WolframSegler/LoadoutSharing/total?label=Download%20Latest&style=for-the-badge",
+          "small": true,
+          "source": "forum"
+        },
+        {
+          "url": "https://img.shields.io/github/v/release/WolframSegler/LoadoutSharing?label=Other%20Versions&style=for-the-badge",
+          "small": true,
+          "source": "forum"
+        }
+      ],
+      "modFile": {
+        "gameModId": "wfg_loadout_sharing",
+        "version": "0.5.0",
+        "gameVersion": "0.98.5a-RC4",
+        "dependencies": [
+          {
+            "id": "wfg_native_ui",
+            "name": "NativeUI",
+            "version": "0.5.0",
+            "catalogId": "nativeui"
+          }
+        ],
+        "versionFileUrl": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/wfg_loadout_sharing.version"
+      }
+    },
     "loadout-sharing": {
       "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
       "categories": [
@@ -55739,85 +55867,6 @@
             "WolframSegler"
           ],
           "gameVersion": "0.98.5a"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/loadout_sharing.png",
-          "aiCaption": "A teal logo featuring a stylized ship schematic with a white square icon in the top left corner.",
-          "aiKind": "logo",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://img.shields.io/github/downloads/WolframSegler/LoadoutSharing/total?label=Download%20Latest&style=for-the-badge",
-          "small": true,
-          "source": "forum"
-        },
-        {
-          "url": "https://img.shields.io/github/v/release/WolframSegler/LoadoutSharing?label=Other%20Versions&style=for-the-badge",
-          "small": true,
-          "source": "forum"
-        }
-      ],
-      "modFile": {
-        "gameModId": "wfg_loadout_sharing",
-        "version": "0.5.0",
-        "gameVersion": "0.98.5a-RC4",
-        "dependencies": [
-          {
-            "id": "wfg_native_ui",
-            "name": "NativeUI",
-            "version": "0.5.0",
-            "catalogId": "nativeui"
-          }
-        ],
-        "versionFileUrl": "https://raw.githubusercontent.com/WolframSegler/LoadoutSharing/main/wfg_loadout_sharing.version"
-      }
-    },
-    "loadout-sharing-2": {
-      "summary": "Utility mod that lets you copy and paste ship variants as json data into your clipboard.",
-      "addedOn": "2026-06-28",
-      "editedOn": "2026-11-12",
-      "requirements": {
-        "required": [
-          {
-            "name": "NativeUI",
-            "id": "nativeui"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Can be added mid-save",
-          "answer": "yes"
-        },
-        "removing": {
-          "quote": "Can be removed mid-save",
-          "answer": "yes"
-        },
-        "latestUpdateNote": {
-          "quote": "Releases are always compatible with previous ones",
-          "answer": "yes"
-        }
-      },
-      "aiUse": {
-        "quote": "None",
-        "usesAi": false
-      },
-      "sameNameMods": [
-        {
-          "title": "Loadout Sharing",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=35658.0",
-          "id": "loadout-sharing",
-          "authors": [
-            "WolframSegler"
-          ],
-          "gameVersion": "0.98.5a",
-          "threadLastPostOn": "2026-06-28"
         }
       ],
       "gallery": [
@@ -58196,30 +58245,6 @@
         }
       ]
     },
-    "metelson-industries": {
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2014-06-30",
-      "editedOn": "2024-03-12",
-      "sameNameMods": [
-        {
-          "title": "Metelson Industries",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29549.0",
-          "id": "metelson-industries-2",
-          "authors": [
-            "Knight Chase",
-            "Petra aka Az the Squishy"
-          ],
-          "gameVersion": "0.97a",
-          "modVersion": "2.0.3",
-          "threadLastPostOn": "2026-09-26"
-        }
-      ]
-    },
     "metelson-industries-2": {
       "summary": "Metelson Industries boasts a lengthy history, yet it was only in the last 300 cycles that it evolved to compete with Tri-Tachyon.",
       "categories": [
@@ -58282,6 +58307,30 @@
         "gameVersion": "0.97a-RC11",
         "versionFileUrl": "https://github.com/KnightShii/Starsector/raw/master/metelson.version"
       }
+    },
+    "metelson-industries": {
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2014-06-30",
+      "editedOn": "2024-03-12",
+      "sameNameMods": [
+        {
+          "title": "Metelson Industries",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29549.0",
+          "id": "metelson-industries-2",
+          "authors": [
+            "Knight Chase",
+            "Petra aka Az the Squishy"
+          ],
+          "gameVersion": "0.97a",
+          "modVersion": "2.0.3",
+          "threadLastPostOn": "2026-09-26"
+        }
+      ]
     },
     "microforge": {
       "summary": "Note: This is infrastructure for other mods and does not add gameplay content by itself.",
@@ -61579,7 +61628,7 @@
         "gameModId": "MannVsMachine"
       }
     },
-    "my-little-pony-148": {
+    "my-little-pony-151": {
       "summary": "So it's finally happening. Be it your worst fear or your dream of a pony mod is coming to Starfarer come true.",
       "addedOn": "2012-05-17",
       "editedOn": "2012-07-07",
@@ -63537,7 +63586,7 @@
           "dividebyone"
         ]
       },
-      "addedOn": "2025-03-29",
+      "addedOn": "2025-03-30",
       "editedOn": "2026-11-12",
       "lastReleaseDate": "2026-08-25T00:00:00.000Z",
       "releases": [
@@ -68473,6 +68522,140 @@
         "gameVersion": "0.96a-RC10"
       }
     },
+    "outer-rim-alliance": {
+      "summary": "Welcome to the Outer Rim Alliance, a growing force of good in these dire times. One of the few groups, if not the only one, able to reverse the spiral of destruction that plagued our Sector since the Great Collapse.",
+      "categories": [
+        "Factions"
+      ],
+      "rawCategories": [
+        "Faction Mods"
+      ],
+      "addedOn": "2025-07-08",
+      "editedOn": "2025-09-02",
+      "requirements": {
+        "required": [
+          {
+            "name": "LazyLib",
+            "id": "lazylib"
+          },
+          {
+            "name": "MagicLib",
+            "id": "magiclib-2"
+          }
+        ]
+      },
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "latestUpdateNote": {
+          "quote": "x.y.z if a save uses a version of ORA that is different from the x and y numbers that means it is not save compatible.",
+          "answer": "depends"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Outer Rim Alliance",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=11646.0",
+          "id": "outer-rim-alliance-2",
+          "authors": [
+            "Tartiflette"
+          ],
+          "gameVersion": "0.95.1a",
+          "modVersion": "0.95rc1",
+          "threadLastPostOn": "2025-07-23"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "http://i.imgur.com/3F2EkQB.jpg",
+          "aiCaption": "A title banner with the text 'Outer Rim Alliance' in blue glowing letters against a purple nebula background.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/c2wbx3N.png",
+          "aiCaption": "A promotional graphic reading 'Embrace your future, Join the Alliance NOW'.",
+          "aiKind": "banner",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/8gFduzj.png",
+          "aiCaption": "A lineup of various ship sprites in dark blue and grey colors with orange accents.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/8UVxC6A.png",
+          "aiCaption": "A wide ship sprite labeled 'Addon skin mods'.",
+          "aiKind": "art",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/XzdZxvx.jpg",
+          "aiCaption": "A collection of ship sprites labeled 'Aquamarine skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/zJcgioIl.jpg",
+          "aiCaption": "A collection of ship sprites with a green camouflage pattern labeled 'Fractal Green skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/p7NpqkVl.jpg",
+          "aiCaption": "A collection of dark blue and grey ship sprites labeled 'Gunmetal skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/popgqtDl.jpg",
+          "aiCaption": "A collection of gold and white ship sprites labeled 'Imperial skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/UkjYJqVl.jpg",
+          "aiCaption": "A collection of red and yellow striped ship sprites labeled 'Invader skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "https://i.imgur.com/JFxnRbTl.jpg",
+          "aiCaption": "A collection of rust-colored ship sprites labeled 'Irradiated skin'.",
+          "aiKind": "art",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/LjFaAt2.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/OIHjUAg.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/nLOLPEm.jpg",
+          "source": "forum"
+        },
+        {
+          "url": "http://imgur.com/eyHs7gX.gif",
+          "source": "forum"
+        }
+      ]
+    },
     "outer-rim-alliance-2": {
       "summary": "Welcome to the Outer Rim Alliance, a growing force of good in these dire times. One of the few groups, if not the only one, able to reverse the spiral of destruction that plagued our Sector since the Great Collapse.",
       "categories": [
@@ -68616,140 +68799,6 @@
           "aiCaption": "An orange button labeled 'Patreon'.",
           "aiKind": "button",
           "aiFit": "poor",
-          "source": "forum"
-        }
-      ]
-    },
-    "outer-rim-alliance": {
-      "summary": "Welcome to the Outer Rim Alliance, a growing force of good in these dire times. One of the few groups, if not the only one, able to reverse the spiral of destruction that plagued our Sector since the Great Collapse.",
-      "categories": [
-        "Factions"
-      ],
-      "rawCategories": [
-        "Faction Mods"
-      ],
-      "addedOn": "2025-07-08",
-      "editedOn": "2025-09-02",
-      "requirements": {
-        "required": [
-          {
-            "name": "LazyLib",
-            "id": "lazylib"
-          },
-          {
-            "name": "MagicLib",
-            "id": "magiclib-2"
-          }
-        ]
-      },
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "latestUpdateNote": {
-          "quote": "x.y.z if a save uses a version of ORA that is different from the x and y numbers that means it is not save compatible.",
-          "answer": "depends"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Outer Rim Alliance",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=11646.0",
-          "id": "outer-rim-alliance-2",
-          "authors": [
-            "Tartiflette"
-          ],
-          "gameVersion": "0.95.1a",
-          "modVersion": "0.95rc1",
-          "threadLastPostOn": "2025-07-23"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "http://i.imgur.com/3F2EkQB.jpg",
-          "aiCaption": "A title banner with the text 'Outer Rim Alliance' in blue glowing letters against a purple nebula background.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/c2wbx3N.png",
-          "aiCaption": "A promotional graphic reading 'Embrace your future, Join the Alliance NOW'.",
-          "aiKind": "banner",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/8gFduzj.png",
-          "aiCaption": "A lineup of various ship sprites in dark blue and grey colors with orange accents.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/8UVxC6A.png",
-          "aiCaption": "A wide ship sprite labeled 'Addon skin mods'.",
-          "aiKind": "art",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/XzdZxvx.jpg",
-          "aiCaption": "A collection of ship sprites labeled 'Aquamarine skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/zJcgioIl.jpg",
-          "aiCaption": "A collection of ship sprites with a green camouflage pattern labeled 'Fractal Green skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/p7NpqkVl.jpg",
-          "aiCaption": "A collection of dark blue and grey ship sprites labeled 'Gunmetal skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/popgqtDl.jpg",
-          "aiCaption": "A collection of gold and white ship sprites labeled 'Imperial skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/UkjYJqVl.jpg",
-          "aiCaption": "A collection of red and yellow striped ship sprites labeled 'Invader skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "https://i.imgur.com/JFxnRbTl.jpg",
-          "aiCaption": "A collection of rust-colored ship sprites labeled 'Irradiated skin'.",
-          "aiKind": "art",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/LjFaAt2.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/OIHjUAg.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/nLOLPEm.jpg",
-          "source": "forum"
-        },
-        {
-          "url": "http://imgur.com/eyHs7gX.gif",
           "source": "forum"
         }
       ]
@@ -79010,7 +79059,8 @@
             "starficz"
           ],
           "gameVersion": "0.98.5a",
-          "modVersion": "4.0.0"
+          "modVersion": "4.0.0",
+          "threadLastPostOn": "2026-12-11"
         }
       ],
       "gallery": [
@@ -80752,7 +80802,7 @@
         "Misc. Campaign Mods"
       ],
       "addedOn": "2026-11-12",
-      "editedOn": "2026-11-13",
+      "editedOn": "2026-12-11",
       "lastReleaseDate": "2026-12-11T00:00:00.000Z",
       "releases": [
         {
@@ -82086,7 +82136,7 @@
         ]
       },
       "addedOn": "2025-05-18",
-      "editedOn": "2026-05-16",
+      "editedOn": "2026-12-11",
       "lastReleaseDate": "2026-12-12T00:00:00.000Z",
       "releases": [
         {
@@ -82984,31 +83034,6 @@
         "gameVersion": "0.98a-RC5"
       }
     },
-    "starsector-ship-weapon-editor": {
-      "summary": "This is an update of Trylobot's ship editor, forked from Trylobot's original works.",
-      "categories": [
-        "Utilities"
-      ],
-      "addedOn": "2016-12-13",
-      "editedOn": "2022-05-06",
-      "types": [
-        "tool"
-      ],
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "STARSECTOR Ship&Weapon Editor",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=375.0",
-          "id": "starsector-ship-weapon-editor-v",
-          "authors": [
-            "Trylobot"
-          ],
-          "gameVersion": "0.8.1a",
-          "modVersion": "2.7.4",
-          "threadLastPostOn": "2022-02-04"
-        }
-      ]
-    },
     "starsector-ship-weapon-editor-v": {
       "categories": [
         "Utilities"
@@ -83053,6 +83078,31 @@
           "aiKind": "screenshot",
           "aiFit": "good",
           "source": "forum"
+        }
+      ]
+    },
+    "starsector-ship-weapon-editor": {
+      "summary": "This is an update of Trylobot's ship editor, forked from Trylobot's original works.",
+      "categories": [
+        "Utilities"
+      ],
+      "addedOn": "2016-12-13",
+      "editedOn": "2022-05-06",
+      "types": [
+        "tool"
+      ],
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "STARSECTOR Ship&Weapon Editor",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=375.0",
+          "id": "starsector-ship-weapon-editor-v",
+          "authors": [
+            "Trylobot"
+          ],
+          "gameVersion": "0.8.1a",
+          "modVersion": "2.7.4",
+          "threadLastPostOn": "2022-02-04"
         }
       ]
     },
@@ -107760,76 +107810,6 @@
         "versionFileUrl": "https://raw.githubusercontent.com/JamesTripleQ/Unknown-Skies/master/US.version"
       }
     },
-    "unknown-skies-3": {
-      "summary": "Explore new systems, with more varied planets and backgrounds.",
-      "addedOn": "2024-02-26",
-      "editedOn": "2024-03-08",
-      "types": [
-        "mod"
-      ],
-      "saveCompat": {
-        "adding": {
-          "quote": "Interestingly, this means US can be added mid-playthrough and it will add the new backgrounds.",
-          "answer": "yes"
-        }
-      },
-      "aiUse": {},
-      "sameNameMods": [
-        {
-          "title": "Unknown Skies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=29876.0",
-          "id": "unknown-skies",
-          "authors": [
-            "JamesTripleQ",
-            "Tartiflette"
-          ],
-          "gameVersion": "0.98a",
-          "modVersion": "3.0.3",
-          "threadLastPostOn": "2026-11-20"
-        },
-        {
-          "title": "Unknown Skies",
-          "url": "https://fractalsoftworks.com/forum/index.php?topic=12041.0",
-          "id": "unknown-skies-2",
-          "authors": [
-            "Tartiflette"
-          ],
-          "gameVersion": "0.95.1a",
-          "modVersion": "1.00rc2",
-          "threadLastPostOn": "2025-12-10"
-        }
-      ],
-      "gallery": [
-        {
-          "url": "https://i.imgur.com/0OFyLKT.png",
-          "aiCaption": "A wide title banner with the text 'UNKNOWN SKIES' in large white letters over a space background.",
-          "aiKind": "banner",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/NrqyfZN.jpg",
-          "aiCaption": "A screenshot of a space scene featuring a large planet, an asteroid belt, and a black hole or dark object on the left.",
-          "aiKind": "screenshot",
-          "aiFit": "good",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/hD7VqEl.jpg",
-          "aiCaption": "A screenshot showing a red star and a planet with a text box titled 'Zeta Bentzon Disk I, Dust World' describing the planet's conditions.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        },
-        {
-          "url": "http://i.imgur.com/g4jKULI.jpg",
-          "aiCaption": "A screenshot of the planetary survey interface for 'Epsilon Kardashev I, Methane World', showing hazard ratings and resource requirements.",
-          "aiKind": "screenshot",
-          "aiFit": "okay",
-          "source": "forum"
-        }
-      ]
-    },
     "unknown-skies-2": {
       "summary": "This mod significantly expands the variety of systems and planets you'll encounter while exploring.",
       "categories": [
@@ -107923,6 +107903,76 @@
           "aiCaption": "An orange button labeled 'Patreon'.",
           "aiKind": "button",
           "aiFit": "poor",
+          "source": "forum"
+        }
+      ]
+    },
+    "unknown-skies-3": {
+      "summary": "Explore new systems, with more varied planets and backgrounds.",
+      "addedOn": "2024-02-26",
+      "editedOn": "2024-03-08",
+      "types": [
+        "mod"
+      ],
+      "saveCompat": {
+        "adding": {
+          "quote": "Interestingly, this means US can be added mid-playthrough and it will add the new backgrounds.",
+          "answer": "yes"
+        }
+      },
+      "aiUse": {},
+      "sameNameMods": [
+        {
+          "title": "Unknown Skies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=29876.0",
+          "id": "unknown-skies",
+          "authors": [
+            "JamesTripleQ",
+            "Tartiflette"
+          ],
+          "gameVersion": "0.98a",
+          "modVersion": "3.0.3",
+          "threadLastPostOn": "2026-11-20"
+        },
+        {
+          "title": "Unknown Skies",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=12041.0",
+          "id": "unknown-skies-2",
+          "authors": [
+            "Tartiflette"
+          ],
+          "gameVersion": "0.95.1a",
+          "modVersion": "1.00rc2",
+          "threadLastPostOn": "2025-12-10"
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://i.imgur.com/0OFyLKT.png",
+          "aiCaption": "A wide title banner with the text 'UNKNOWN SKIES' in large white letters over a space background.",
+          "aiKind": "banner",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/NrqyfZN.jpg",
+          "aiCaption": "A screenshot of a space scene featuring a large planet, an asteroid belt, and a black hole or dark object on the left.",
+          "aiKind": "screenshot",
+          "aiFit": "good",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/hD7VqEl.jpg",
+          "aiCaption": "A screenshot showing a red star and a planet with a text box titled 'Zeta Bentzon Disk I, Dust World' describing the planet's conditions.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
+          "source": "forum"
+        },
+        {
+          "url": "http://i.imgur.com/g4jKULI.jpg",
+          "aiCaption": "A screenshot of the planetary survey interface for 'Epsilon Kardashev I, Methane World', showing hazard ratings and resource requirements.",
+          "aiKind": "screenshot",
+          "aiFit": "okay",
           "source": "forum"
         }
       ]
@@ -110367,6 +110417,7 @@
     "veteran-refits": {
       "summary": "Veteran Refits gives your ships combat experience. A ship that fights earns XP. Spend that XP to raise the ship's S-mod limit, then build in or remove S-mods for credits. Vanilla's story-point build-in still works. This mod adds a second way to get S-mods.",
       "addedOn": "2026-11-12",
+      "editedOn": "2026-12-11",
       "requirements": {
         "required": [
           {
