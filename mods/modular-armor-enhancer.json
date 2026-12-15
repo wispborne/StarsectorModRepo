@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:12:49.391708Z",
+  "generatedAt": "2026-12-15T19:11:07.405258Z",
   "listing": {
     "id": "modular-armor-enhancer",
     "gameModId": "SN_ModularArmorEnhancer",
@@ -45,7 +45,12 @@
       "required": [
         {
           "name": "MagicLib",
-          "id": "magiclib-2"
+          "id": "magiclib"
+        },
+        {
+          "name": "LazyLib",
+          "id": "lazylib",
+          "via": "MagicLib"
         }
       ]
     }
@@ -131,7 +136,12 @@
     "required": [
       {
         "name": "MagicLib",
-        "id": "magiclib-2"
+        "id": "magiclib"
+      },
+      {
+        "name": "LazyLib",
+        "id": "lazylib",
+        "via": "MagicLib"
       }
     ]
   }
