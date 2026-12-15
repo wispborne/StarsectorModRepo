@@ -43,11 +43,11 @@
         "partOfThreadTitle": "[0.98a] Political Map - Sector Map Layers - KMU 0.2.1"
       },
       {
-        "id": "kmu",
+        "id": "political-map",
         "gameModId": "kmu",
         "name": "KMU",
         "authors": [
-          "klark_morrigan"
+          "Klark Morrigan"
         ],
         "otherAuthorNames": {},
         "categories": [
@@ -55,14 +55,15 @@
           "Quality of life"
         ],
         "sources": [
+          "forum",
           "discord"
         ],
         "gameVersion": "0.98a",
         "modVersion": "0.2.1",
-        "imageUrl": "https://cdn.discordapp.com/attachments/1549710766226014298/1549710768574963802/sector-1-vanilla.png?ex=6af8cfdf&is=6af77e5f&hm=df30a9977b68a7085b0828bf57e76ab7412fa354c39ae4c13b6ed118d015857c&",
-        "summary": "Currently in pre-release. Requires LazyLib and LunaLib. Safe to enable mid-save, uninstalled via settings.",
+        "imageUrl": "https://raw.githubusercontent.com/Klark-Morrigan/Starsector-Mod-KMU/refs/heads/master/promo/en/always-has-been.png",
+        "summary": "Sector Map Layers (colloquially known as the map mod) is an overlay for the map screen (Tab, Q), the intel screen (E, 1), the minimap in the bottom right corner of the screen (replaces the vanilla radar) if you have Random Assortment of Things installed.",
         "summaryIsGenerated": false,
-        "aiSummary": "Adds a political map layer to the sector map and intel screens, displaying colony allegiances with Faction, Alliance, and Claim views.",
+        "aiSummary": "Adds a political map layer to the sector and intel screens that visualizes faction territory, presence, and claims based on game data.",
         "saveCompat": {
           "adding": {
             "answer": "yes"
@@ -70,7 +71,7 @@
         },
         "hasDirectDownload": false,
         "bestDownload": {
-          "url": "https://trilink.wispborne.com/open.html?mod=%7B\"url\"%3A\"https%3A%2F%2Fgithub.com%2FKlark-Morrigan%2FStarsector-Mod-KMU%2Freleases%2Flatest%2Fdownload%2Fkmu-en.version\"%2C\"id\"%3A\"kmu\"%7D&dep=%7B\"url\"%3A\"https%3A%2F%2Fraw.githubusercontent.com%2FLazyWizard%2Flazylib%2Fmaster%2Fmod%2Flazylib.version\"%2C\"id\"%3A\"lw_lazylib\"%7D&dep=%7B\"url\"%3A\"https%3A%2F%2Fraw.githubusercontent.com%2FLukas22041%2FLunaLib%2Fmain%2FLunaLib.version\"%2C\"id\"%3A\"lunalib\"%7D&dep=%7B\"url\"%3A\"https%3A%2F%2Fgithub.com%2FKlark-Morrigan%2FStarsector-Mod-KMLib%2Freleases%2Flatest%2Fdownload%2Fkmlib-en.version\"%2C\"id\"%3A\"kmlib\"%7D",
+          "url": "https://trilink.wispborne.com/open.html?mod=%7B%22url%22%3A%22https%3A%2F%2Fgithub.com%2FKlark-Morrigan%2FStarsector-Mod-KMU%2Freleases%2Flatest%2Fdownload%2Fkmu-en.version%22%2C%22id%22%3A%22kmu%22%7D&dep=%7B%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FLazyWizard%2Flazylib%2Fmaster%2Fmod%2Flazylib.version%22%2C%22id%22%3A%22lw_lazylib%22%7D&dep=%7B%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FLukas22041%2FLunaLib%2Fmain%2FLunaLib.version%22%2C%22id%22%3A%22lunalib%22%7D&dep=%7B%22url%22%3A%22https%3A%2F%2Fgithub.com%2FKlark-Morrigan%2FStarsector-Mod-KMLib%2Freleases%2Flatest%2Fdownload%2Fkmlib-en.version%22%2C%22id%22%3A%22kmlib%22%7D",
           "type": "trios",
           "needsAnotherStep": false
         },
@@ -84,8 +85,24 @@
         "discordUrl": "https://discord.com/channels/187635036525166592/1549710766226014298/1549710766226014298",
         "sourceIsPublic": true,
         "isWorkInProgress": false,
+        "nicknames": [
+          "Sector Map Layers",
+          "map mod"
+        ],
+        "usesAi": true,
+        "aiUses": [
+          {
+            "area": "code",
+            "how": "generated"
+          },
+          {
+            "area": "translation",
+            "how": "assisted"
+          }
+        ],
         "addedOn": "2026-09-16",
-        "editedOn": "2026-10-16",
+        "threadLastPostOn": "2026-11-11",
+        "editedOn": "2026-11-02",
         "requirements": {
           "required": [
             {
@@ -95,14 +112,10 @@
             {
               "name": "LunaLib",
               "id": "lunalib"
-            },
-            {
-              "name": "KMLib",
-              "id": "kmlib"
             }
           ]
         },
-        "partOfThreadTitle": "Political Map - Sector Map Layers - KMU"
+        "partOfThreadTitle": "[0.98a] Political Map - Sector Map Layers - KMU 0.2.1"
       }
     ]
   }
