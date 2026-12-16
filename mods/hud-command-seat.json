@@ -1,0 +1,152 @@
+{
+  "generatedAt": "2026-12-16T19:11:49.380867Z",
+  "listing": {
+    "id": "hud-command-seat",
+    "gameModId": "hud_command_seat",
+    "name": "HUD Command Seat",
+    "authors": [
+      "ABCZYZ"
+    ],
+    "otherAuthorNames": {},
+    "categories": [],
+    "sources": [
+      "forum"
+    ],
+    "gameVersion": "0.98.5a",
+    "modVersion": "0.1.0",
+    "imageUrl": "https://raw.githubusercontent.com/dinhvudinh/HUD-Command-Seat/main/screenshots/cockpit_frigate.jpg",
+    "summary": "A cockpit / bridge view for the ship you fly.",
+    "summaryIsGenerated": false,
+    "aiSummary": "Adds a cockpit or bridge view to the bottom of the screen during combat, featuring crew chatter, damage alerts, and weapon callouts.",
+    "saveCompat": {
+      "adding": {
+        "answer": "yes"
+      }
+    },
+    "hasDirectDownload": true,
+    "bestDownload": {
+      "url": "https://github.com/dinhvudinh/HUD-Command-Seat/releases/download/v0.1.0/HUD-Command-Seat-0.1.0.zip",
+      "type": "direct",
+      "needsAnotherStep": false
+    },
+    "downloadCount": 1,
+    "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=36931.0",
+    "sourceIsPublic": true,
+    "isWorkInProgress": false,
+    "usesAi": true,
+    "aiUses": [
+      {
+        "area": "code",
+        "how": "assisted"
+      },
+      {
+        "area": "illustrations",
+        "how": "edited",
+        "extent": "all"
+      },
+      {
+        "area": "writing",
+        "how": "assisted"
+      }
+    ],
+    "addedOn": "2026-12-16",
+    "requirements": {
+      "required": [
+        {
+          "name": "LazyLib",
+          "id": "lazylib"
+        }
+      ]
+    }
+  },
+  "description": "HUD Command Seat\nA cockpit / bridge view for the ship you fly.\n\nWhile you pilot a ship in combat, the bottom of the screen shows the pilot in the cockpit, or the crew on the bridge, of that ship's size class. The HUD calls out your big weapons and ship system, reacts to damage, and on multi-crew bridges the crew talk to you.\n\nDownload: HUD Command Seat 0.1.0 (all versions: GitHub releases)\nSource: GitHub (also included in the download, src/)\nRequires: LazyLib\nSave compatibility: combat only, no campaign data - safe to add to or remove from a running save.\n\nScreenshots (click to open)\n\nSpoiler\nFrigate - a single pilot:\n\nDestroyer - pilot and co-pilot:\n\nCarrier, cruiser or capital ship - the five-crew bridge:\n\nFeatures\n\nCockpit / bridge picture by ship class\nFrigates: a single pilot (10 cockpits; each ship keeps its own).\nDestroyers: a two-seat cockpit, pilot and co-pilot.\nCruisers, capital ships and carriers: a five-crew bridge at the bottom right.\nCarriers are ships with built-in fighter bays and few guns for them (Condor, Heron, Drover, Mora, Astral...); battlecarriers like the Legion count with a carrier hullmod.\nMale or female pilot pictures follow your captain.\n\nCallouts beside the pilot: the name of a long-charging weapon while it charges, then SHOOOOT!!!!; your ship system's name while it runs.\nDamage alerts: MODULE LOST, ARMOR BREACHED, HULL DAMAGED and a blinking WARNING: HULL CRITICAL, with a red alert plate, warning stripes and red screen edges.\nHUD shake: a single pilot's cockpit jolts with every hit; under 25% hull only a light, uneven tremor of failing machinery stays. Crewed cockpits and bridges shake as a whole room - thrown away from the side that was hit, swaying back slower on bigger ships, with rattle, rumble under sustained fire, flickering lights and falling sparks.\nCrew chatter on the destroyer and bridge pictures: Pilot, Co-pilot, Helm, Weapons, Engineering, Sensors and XO speak up on contact, missiles, fighters, kills, flux, overload, damage, hits from a given side, losses and victory.\n\nCompatibility\nWorks with any ship, vanilla or modded: it only looks at the ship's size class and fighter bays. Pictures, crew seats and lines are plain CSV data; other mods can add their own or ask the crew to speak (see MODDING.md in the download).\n\nInstallation\nUnzip into Starsector/mods/ (so that mods/HUD Command Seat/mod_info.json exists) and enable it in the launcher, together with LazyLib.\n\nFuture plans\n\nMore cockpit and bridge pictures for each ship class and tech level (let's hope for Nano Banana 4).\nMore male and female pilot pictures.\nMore basic crew lines.\nA HUD outside combat too, with fitting lines.\nShield and hull impact effects on the HUD that reflect the ship's actual state (Nano Banana 5, maybe).\nSound - if someone can help me with it, or else I wait for Gemini's next-next-next big update.\n\nAI content disclaimer\n\nArt: all cockpit and bridge pictures were generated with Google Gemini (AI image generation) from my own prompts, then cut out, cleaned and scaled by me.\nCode, crew lines and text: written with the help of an AI assistant (Anthropic's Claude), directed, reviewed and tested by me.\n\nChangelog\n0.1.0 - first release.\n\nFeedback and bug reports are welcome in this thread.",
+  "descriptionHtml": "<span class=\"size-bigger\"><b>HUD Command Seat</b></span><br>A cockpit / bridge view for the ship you fly.<br><br>While you pilot a ship in combat, the bottom of the screen shows the pilot in the cockpit, or the crew on the bridge, of that ship's size class. The HUD calls out your big weapons and ship system, reacts to damage, and on multi-crew bridges the crew talk to you.<br><br><b>Download:</b> <a href=\"https://github.com/dinhvudinh/HUD-Command-Seat/releases/download/v0.1.0/HUD-Command-Seat-0.1.0.zip\" rel=\"nofollow noopener\" target=\"_blank\">HUD Command Seat 0.1.0</a> (all versions: <a href=\"https://github.com/dinhvudinh/HUD-Command-Seat/releases\" rel=\"nofollow noopener\" target=\"_blank\">GitHub releases</a>)<br><b>Source:</b> <a href=\"https://github.com/dinhvudinh/HUD-Command-Seat\" rel=\"nofollow noopener\" target=\"_blank\">GitHub</a> (also included in the download, <i>src/</i>)<br><b>Requires:</b> <a href=\"https://fractalsoftworks.com/forum/index.php?topic=5444.0\" rel=\"nofollow noopener\" target=\"_blank\">LazyLib</a><br><b>Save compatibility:</b> combat only, no campaign data - safe to add to or remove from a running save.<br><br><b>Screenshots</b> (click to open)<br><details class=\"spoiler\"><summary>Spoiler</summary><i>Frigate - a single pilot:</i><br><img src=\"https://raw.githubusercontent.com/dinhvudinh/HUD-Command-Seat/main/screenshots/cockpit_frigate.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"><br><br><i>Destroyer - pilot and co-pilot:</i><br><img src=\"https://raw.githubusercontent.com/dinhvudinh/HUD-Command-Seat/main/screenshots/cockpit_destroyer.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"><br><br><i>Carrier, cruiser or capital ship - the five-crew bridge:</i><br><img src=\"https://raw.githubusercontent.com/dinhvudinh/HUD-Command-Seat/main/screenshots/bridge_carrier.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></details><br><span class=\"size-big\"><b>Features</b></span><br><ul><li><b>Cockpit / bridge picture by ship class</b><br><ul><li>Frigates: a single pilot (10 cockpits; each ship keeps its own).</li><li>Destroyers: a two-seat cockpit, pilot and co-pilot.</li><li>Cruisers, capital ships and carriers: a five-crew bridge at the bottom right.</li><li>Carriers are ships with built-in fighter bays and few guns for them (Condor, Heron, Drover, Mora, Astral...); battlecarriers like the Legion count with a carrier hullmod.</li><li>Male or female pilot pictures follow your captain.</li></ul></li><li><b>Callouts</b> beside the pilot: the name of a long-charging weapon while it charges, then <b>SHOOOOT!!!!</b>; your ship system's name while it runs.</li><li><b>Damage alerts</b>: MODULE LOST, ARMOR BREACHED, HULL DAMAGED and a blinking WARNING: HULL CRITICAL, with a red alert plate, warning stripes and red screen edges.</li><li><b>HUD shake</b>: a single pilot's cockpit jolts with every hit; under 25% hull only a light, uneven tremor of failing machinery stays. Crewed cockpits and bridges shake as a whole room - thrown away from the side that was hit, swaying back slower on bigger ships, with rattle, rumble under sustained fire, flickering lights and falling sparks.</li><li><b>Crew chatter</b> on the destroyer and bridge pictures: Pilot, Co-pilot, Helm, Weapons, Engineering, Sensors and XO speak up on contact, missiles, fighters, kills, flux, overload, damage, hits from a given side, losses and victory.</li></ul><br><span class=\"size-big\"><b>Compatibility</b></span><br>Works with any ship, vanilla or modded: it only looks at the ship's size class and fighter bays. Pictures, crew seats and lines are plain CSV data; other mods can add their own or ask the crew to speak (see <i>MODDING.md</i> in the download).<br><br><span class=\"size-big\"><b>Installation</b></span><br>Unzip into <i>Starsector/mods/</i> (so that <i>mods/HUD Command Seat/mod_info.json</i> exists) and enable it in the launcher, together with LazyLib.<br><br><span class=\"size-big\"><b>Future plans</b></span><br><ul><li>More cockpit and bridge pictures for each ship class and tech level (let's hope for Nano Banana 4).</li><li>More male and female pilot pictures.</li><li>More basic crew lines.</li><li>A HUD outside combat too, with fitting lines.</li><li>Shield and hull impact effects on the HUD that reflect the ship's actual state (Nano Banana 5, maybe).</li><li>Sound - if someone can help me with it, or else I wait for Gemini's next-next-next big update.</li></ul><br><span class=\"size-big\"><b>AI content disclaimer</b></span><br><ul><li><b>Art:</b> all cockpit and bridge pictures were generated with Google Gemini (AI image generation) from my own prompts, then cut out, cleaned and scaled by me.</li><li><b>Code, crew lines and text:</b> written with the help of an AI assistant (Anthropic's Claude), directed, reviewed and tested by me.</li></ul><br><span class=\"size-big\"><b>Changelog</b></span><br>0.1.0 - first release.<br><br>Feedback and bug reports are welcome in this thread.",
+  "descriptionIsGenerated": false,
+  "descriptionIsForumPost": true,
+  "aiDescription": "Displays a cockpit or bridge interface based on the ship's size class while piloting in combat. The HUD shows weapon charging, ship system status, and damage alerts with visual effects like screen shake and red edges. On multi-crew ships, the crew members speak to the player during combat events.",
+  "saveCompat": {
+    "adding": {
+      "quote": "safe to add to or remove from a running save",
+      "answer": "yes"
+    },
+    "removing": {
+      "quote": "safe to add to or remove from a running save",
+      "answer": "yes"
+    }
+  },
+  "aiUse": {
+    "quote": "Art: all cockpit and bridge pictures were generated with Google Gemini (AI image generation) from my own prompts, then cut out, cleaned and scaled by me.\nCode, crew lines and text: written with the help of an AI assistant (Anthropic's Claude), directed, reviewed and tested by me.",
+    "usesAi": true,
+    "uses": [
+      {
+        "area": "illustrations",
+        "how": "edited",
+        "extent": "all"
+      },
+      {
+        "area": "code",
+        "how": "assisted"
+      },
+      {
+        "area": "writing",
+        "how": "assisted"
+      }
+    ],
+    "tools": [
+      "Google Gemini",
+      "Anthropic's Claude"
+    ]
+  },
+  "rawCategories": [],
+  "gallery": [
+    {
+      "url": "https://raw.githubusercontent.com/dinhvudinh/HUD-Command-Seat/main/screenshots/cockpit_frigate.jpg",
+      "aiCaption": "A gameplay screenshot showing a ship with a long yellow targeting line and a command seat interface at the bottom.",
+      "aiKind": "screenshot",
+      "aiFit": "good",
+      "source": "forum"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dinhvudinh/HUD-Command-Seat/main/screenshots/cockpit_destroyer.jpg",
+      "aiCaption": "A gameplay screenshot displaying a ship surrounded by yellow radar arcs and a command seat interface at the bottom.",
+      "aiKind": "screenshot",
+      "aiFit": "good",
+      "source": "forum"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dinhvudinh/HUD-Command-Seat/main/screenshots/bridge_carrier.jpg",
+      "aiCaption": "A gameplay screenshot featuring a large ship, a blue planet, and a detailed command seat interface in the bottom right corner.",
+      "aiKind": "screenshot",
+      "aiFit": "good",
+      "source": "forum"
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://github.com/dinhvudinh/HUD-Command-Seat/releases/download/v0.1.0/HUD-Command-Seat-0.1.0.zip",
+      "directUrl": "https://github.com/dinhvudinh/HUD-Command-Seat/releases/download/v0.1.0/HUD-Command-Seat-0.1.0.zip",
+      "fileName": "HUD-Command-Seat-0.1.0.zip",
+      "type": "direct",
+      "label": "HUD Command Seat 0.1.0",
+      "host": "GitHub",
+      "needsAnotherStep": false
+    }
+  ],
+  "changelog": {
+    "0.1.0": "first release."
+  },
+  "sourceCodeUrl": "https://github.com/dinhvudinh/HUD-Command-Seat",
+  "supportLinks": [],
+  "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=36931.0",
+  "releases": [],
+  "sameNameMods": [],
+  "addons": [],
+  "requirements": {
+    "required": [
+      {
+        "name": "LazyLib",
+        "id": "lazylib"
+      }
+    ]
+  }
+}
