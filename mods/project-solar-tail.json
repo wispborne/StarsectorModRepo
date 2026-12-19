@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:10:55.307365Z",
+  "generatedAt": "2026-12-19T07:09:19.074649Z",
   "listing": {
     "id": "project-solar-tail",
     "gameModId": "solar_tail",
@@ -38,7 +38,12 @@
       "required": [
         {
           "name": "MagicLib",
-          "id": "magiclib-2"
+          "id": "magiclib"
+        },
+        {
+          "name": "LazyLib",
+          "id": "lazylib",
+          "via": "MagicLib"
         }
       ]
     }
@@ -86,7 +91,12 @@
     "required": [
       {
         "name": "MagicLib",
-        "id": "magiclib-2"
+        "id": "magiclib"
+      },
+      {
+        "name": "LazyLib",
+        "id": "lazylib",
+        "via": "MagicLib"
       }
     ]
   }
