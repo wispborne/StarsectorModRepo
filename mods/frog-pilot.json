@@ -1,0 +1,156 @@
+{
+  "generatedAt": "2026-12-20T07:09:02.489965Z",
+  "listing": {
+    "id": "frog-pilot",
+    "gameModId": "frog_pilot",
+    "name": "Frog Pilot",
+    "authors": [
+      "Inheritance"
+    ],
+    "otherAuthorNames": {},
+    "categories": [],
+    "sources": [
+      "forum"
+    ],
+    "gameVersion": "0.98.5",
+    "imageUrl": "https://cdn.discordapp.com/attachments/908471701707325461/1583951209323040788/image.png?ex=6b284104&is=6b26ef84&hm=a7bc7ae0a2a089dde3edf0de48ecbd9dd40ab14260b1109a5aeb66ae2b785dba&",
+    "summary": "Sit back, relax, and let your little green copilot take the helm. Frog Pilot hops between systems, dodges hazards, finds fuel-efficient routes, and manages your waypoints so you can spend less time navigating and more time conquering the stars.",
+    "summaryIsGenerated": false,
+    "aiSummary": "Automates multi-stop journeys with hazard avoidance, fuel-efficient routing, and automatic travel abilities.",
+    "hasDirectDownload": true,
+    "bestDownload": {
+      "url": "https://trilink.wispborne.com/open.html?mod=%7B%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FinheritanceXIV%2FStarsector-Frog-Pilot-%2Fmain%2FFrogPilot.version%22%2C%22id%22%3A%22frog_pilot%22%7D",
+      "type": "trios",
+      "needsAnotherStep": false
+    },
+    "plainDownload": {
+      "url": "https://github.com/inheritanceXIV/Starsector-Frog-Pilot-/releases/latest/download/FrogPilot.zip",
+      "type": "direct",
+      "needsAnotherStep": false
+    },
+    "downloadCount": 2,
+    "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=36972.0",
+    "sourceIsPublic": true,
+    "isWorkInProgress": false,
+    "usesAi": true,
+    "aiUses": [
+      {
+        "area": "other"
+      }
+    ],
+    "addedOn": "2026-12-20",
+    "requirements": {
+      "required": [
+        {
+          "name": "LazyLib",
+          "id": "lazylib"
+        },
+        {
+          "name": "PatchLib",
+          "id": "patchlib"
+        },
+        {
+          "name": "StarUILib -alpha.2",
+          "id": "staruilib-1-0-0-alpha-2"
+        }
+      ]
+    }
+  },
+  "description": "Frog Pilot\nBased on Auto-er Pilot by Mjolniar\n\nSit back, relax, and let your little green copilot take the helm. Frog Pilot hops between systems, dodges hazards, finds fuel-efficient routes, and manages your waypoints so you can spend less time navigating and more time conquering the stars.\n\nYou plan the trip. We handle the hops.\n\nRequired mods: LazyLib, PatchLib, StarUILib\nOptional mods: LunaLib, Console Commands\nUpdating: Remove the previous FrogPilot folder and extract the new ZIP into your mods folder.\n\nStarsector 0.98.5a\n\nQuality of Life\n\nLunaLib Support\n\nShort summary\nSit back, relax, and let your little green copilot take the helm!\n\nFrog Pilot is an advanced campaign autopilot that handles multi-stop journeys, hazard avoidance, fuel-efficient routing, and automatic travel abilities. Queue up your destinations, watch your route unfold across the Sector, and let Frog Pilot handle the rest.\n\nLess clicking. More exploring. Happy hopping!\n\nWhat it does\nMulti-waypoint navigation\nQueue up to 15 destinations, including star systems, planets, stations, salvage, jump points, and specific locations in space. Your fleet automatically travels between them in order. Interactive waypoint queue\nManage your journey through a compact panel in the upper-right corner of your screen. Drag destinations to reorder them, double-click to remove them, or temporarily override your route.\nRoute visualization\nPreview your entire journey on the sector and system maps, including anticipated gate connections. Color-coded course arrows show exactly what your fleet is approaching. Fuel-efficient routing\nCompares direct travel against nearby Gates, Bifrost Gates, and available wormholes. Automatically selects the cheapest fuel option among the routes considered.\nStorms and deep hyperspace\nSlows down before entering storms and takes reasonable detours around dangerous weather. Plans longer journeys around deep hyperspace when doing so saves time. Slipstreams\nFinds favorable slipstreams, rides them toward your destination, calculates where to exit, and corrects sideways drift. Avoids opposing streams or crosses them at weaker points.\nReverse Polarity\nAutomatically uses Reverse Polarity to travel against slipstreams when beneficial. Accounts for combat readiness and respects manual overrides. Sustained Burn\nAutomatically activates Sustained Burn during long journeys and slipstream travel. Avoids activating it near stronger hostile fleets and respects your decision to disable it manually.\nHazard avoidance\nSteers around stars, coronas, and black holes. Calculates safer approaches to destinations inside coronas and stops outside dangerous regions when targeting a star directly. Asteroids and hostile fleets\nSlows down or detours around asteroid belts and fields to reduce drive bubble impacts. Attempts to avoid stronger hostile fleets that can detect you.\nEmergency escape\nIf your fleet becomes trapped by stellar winds or pulsar beams, Frog Pilot can disable Sustained Burn, activate Emergency Burn, and ultimately attempt a Transverse Jump when appropriate. Pulsar beam awareness\nChecks whether the other side of a jump is inside a pulsar beam and waits for the beam to pass before proceeding, for up to ten in-game days.\nAutomatic jumps\nHandles routine jump-point transitions automatically while retaining important safety confirmations for dangerous exits, unstable jump points, insufficient fuel, and other special circumstances. Automatic transponder\nAutomatically enables your transponder when entering systems and disables it when returning to hyperspace. Retains warnings when activation could reveal hostile actions.\nGates and wormholes\nAutomatically travels through eligible Gates and stable wormholes when they save fuel. Respects network availability, mission interactions, and transit requirements. Bifrost support\nIntegrates with AoTD's Bifrost network, accounting for network access, supply requirements, and cooldowns when planning your journey.\nAutomatic interactions\nAutomatically opens interaction dialogs when arriving at colonies, uninhabited planets, stations, salvage, and other interactable destinations. Continues your journey once the dialog closes. Fuel safeguards\nCalculates whether you have enough fuel to reach your next destination. If you're running short, the fleet stops and the course turns red. Press A to proceed anyway.\nManual control and persistence\nTake control whenever you want without losing your queued journey. Waypoints persist across saves, and autopilot always starts suspended after loading. Unreachable destinations are automatically skipped by default. Extensive customization\nConfigure navigation behavior, target categories, hazard avoidance, travel abilities, queue capacity, and route visualization through LunaLib's F3 menu or the included JSON configuration file.\n\nControls and waypoint management\nRight-click Set your first destination or replace a single existing waypoint.\nRight-click with multiple waypoints Temporarily override your current journey while preserving the queue.\nCtrl + Right-click Append a destination to your waypoint queue.\nDrag and drop Rearrange the order of your waypoints.\nDouble-click Remove an individual waypoint.\nA / Resume Resume your queued journey or override an insufficient fuel warning.\nClear Click once, then click \"You Sure?\" to empty the queue and cancel your active course.\nHome Set a course for your capital when Auto Colonies is installed.\n\nNavigation indicators\nGreen arrows Traveling toward a destination.\nOrange arrows Traveling toward a Gate or wormhole for transit.\nBlue arrows Traveling toward a Bifrost Gate for transit.\nRed arrows Insufficient fuel to reach the next waypoint, including during a manual fuel override.\nGate connection circles Anticipated Gate transit. Bifrost connections appear in cyan.\nGreen Frog Pilot title Autopilot is currently engaged.\nWaypoint counter Displays the number of remaining destinations and your configured queue capacity.\n\nAdditional mod integrations\nRandom Assortment of Things — Abyssal Burn, Abyssal Depths storm handling, and Gate Beacons.\n\nIndustrial Evolution — Minefield avoidance, incoming meteors, and mortar impact avoidance.\n\nSEEKER — Enhanced Sustained Burn and Enhanced Emergency Burn.\n\nAoTD Vaults of Knowledge — Bifrost Gate routing and cooldown management.\n\nAuto Colonies — Configurable capital navigation shortcut.\n\nLunaLib — In-game configuration menu.\n\nConsole Commands — Includes the ActivateAllGates command for testing purposes.\n\nHappy hopping!\n\nYou may do whatever you please with the code as long as no money is involved.\n\nSome or all assets and code in this mod were created using AI tools",
+  "descriptionHtml": "<div class=\"align-center\"><span class=\"size-biggest\"><b><span class=\"author-colour\" style=\"--c:#32cd32\">Frog Pilot</span></b></span><br><i>Based on Auto-er Pilot by Mjolniar</i><br><br><span class=\"size-bigger\">Sit back, relax, and let your little green copilot take the helm. Frog Pilot hops between systems, dodges hazards, finds fuel-efficient routes, and manages your waypoints so you can spend less time navigating and more time conquering the stars.<br><br><i>You plan the trip. We handle the hops.</i></span><br><br><a href=\"https://trilink.wispborne.com/open.html?mod=%7B%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FinheritanceXIV%2FStarsector-Frog-Pilot-%2Fmain%2FFrogPilot.version%22%2C%22id%22%3A%22frog_pilot%22%7D\" rel=\"nofollow noopener\" target=\"_blank\"><img src=\"https://trilink.wispborne.com/badges/install-badge-forthebadge.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></a>  <a href=\"https://github.com/inheritanceXIV/Starsector-Frog-Pilot-/releases/latest/download/FrogPilot.zip\" rel=\"nofollow noopener\" target=\"_blank\"><img src=\"https://img.shields.io/badge/Download-GitHub-blue?style=for-the-badge&amp;logo=github\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></a>  <a href=\"https://github.com/inheritanceXIV/Starsector-Frog-Pilot-/blob/main/CHANGELOG.md\" rel=\"nofollow noopener\" target=\"_blank\"><img src=\"https://img.shields.io/badge/Changelog-All_versions-gray?style=for-the-badge&amp;logo=github\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></a><br><br><b>Required mods:</b> LazyLib, PatchLib, StarUILib<br><b>Optional mods:</b> LunaLib, Console Commands<br><b>Updating:</b> Remove the previous FrogPilot folder and extract the new ZIP into your mods folder.<br><br><img src=\"https://cdn.discordapp.com/attachments/908471701707325461/1583951209323040788/image.png?ex=6b284104&amp;is=6b26ef84&amp;hm=a7bc7ae0a2a089dde3edf0de48ecbd9dd40ab14260b1109a5aeb66ae2b785dba&amp;\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"><br><br><div class=\"table-scroll\"><table><tbody><tr><td><table style=\"--bg:#d6e8d4;--pad:3px 10px;--round:12px\"><tbody><tr><td class=\"author-colour\" style=\"--c:#1d5e1d\"><span class=\"size-small\"><b>Starsector 0.98.5a</b></span></td></tr></tbody></table></td><td><table style=\"--bg:#d6e8d4;--pad:3px 10px;--round:12px\"><tbody><tr><td class=\"author-colour\" style=\"--c:#1d5e1d\"><span class=\"size-small\"><b>Quality of Life</b></span></td></tr></tbody></table></td><td><table style=\"--bg:#cfddef;--pad:3px 10px;--round:12px\"><tbody><tr><td class=\"author-colour\" style=\"--c:#1f3a66\"><span class=\"size-small\"><b>LunaLib Support</b></span></td></tr></tbody></table></td></tr></tbody></table></div><br><br><div class=\"table-scroll\"><table style=\"--bg:#f3f6f8;--line:#c8d8e8;--pad:8px 14px;--round:6px;--w:100%\"><tbody><tr style=\"--row-bg:#c8d8e8\"><td><b>Short summary</b></td></tr><tr><td>Sit back, relax, and let your little green copilot take the helm!<br><br>Frog Pilot is an advanced campaign autopilot that handles multi-stop journeys, hazard avoidance, fuel-efficient routing, and automatic travel abilities. Queue up your destinations, watch your route unfold across the Sector, and let Frog Pilot handle the rest.<br><br><b>Less clicking. More exploring. Happy hopping!</b></td></tr></tbody></table></div><br><hr><br><div class=\"table-scroll\"><table style=\"--bg:#f4f4f4;--line:#dedede;--pad:8px 14px;--round:6px;--w:100%\"><tbody><tr style=\"--row-bg:#dedede\"><td><b>What it does</b></td></tr><tr><td><table style=\"--pad:6px 4px;--w:100%\"><tbody><tr><td style=\"--w:50%\"><b>Multi-waypoint navigation</b><br>Queue up to 15 destinations, including star systems, planets, stations, salvage, jump points, and specific locations in space. Your fleet automatically travels between them in order.</td><td style=\"--w:50%\"><b>Interactive waypoint queue</b><br>Manage your journey through a compact panel in the upper-right corner of your screen. Drag destinations to reorder them, double-click to remove them, or temporarily override your route.</td></tr><tr><td style=\"--w:50%\"><b>Route visualization</b><br>Preview your entire journey on the sector and system maps, including anticipated gate connections. Color-coded course arrows show exactly what your fleet is approaching.</td><td style=\"--w:50%\"><b>Fuel-efficient routing</b><br>Compares direct travel against nearby Gates, Bifrost Gates, and available wormholes. Automatically selects the cheapest fuel option among the routes considered.</td></tr><tr><td style=\"--w:50%\"><b>Storms and deep hyperspace</b><br>Slows down before entering storms and takes reasonable detours around dangerous weather. Plans longer journeys around deep hyperspace when doing so saves time.</td><td style=\"--w:50%\"><b>Slipstreams</b><br>Finds favorable slipstreams, rides them toward your destination, calculates where to exit, and corrects sideways drift. Avoids opposing streams or crosses them at weaker points.</td></tr><tr><td style=\"--w:50%\"><b>Reverse Polarity</b><br>Automatically uses Reverse Polarity to travel against slipstreams when beneficial. Accounts for combat readiness and respects manual overrides.</td><td style=\"--w:50%\"><b>Sustained Burn</b><br>Automatically activates Sustained Burn during long journeys and slipstream travel. Avoids activating it near stronger hostile fleets and respects your decision to disable it manually.</td></tr><tr><td style=\"--w:50%\"><b>Hazard avoidance</b><br>Steers around stars, coronas, and black holes. Calculates safer approaches to destinations inside coronas and stops outside dangerous regions when targeting a star directly.</td><td style=\"--w:50%\"><b>Asteroids and hostile fleets</b><br>Slows down or detours around asteroid belts and fields to reduce drive bubble impacts. Attempts to avoid stronger hostile fleets that can detect you.</td></tr><tr><td style=\"--w:50%\"><b>Emergency escape</b><br>If your fleet becomes trapped by stellar winds or pulsar beams, Frog Pilot can disable Sustained Burn, activate Emergency Burn, and ultimately attempt a Transverse Jump when appropriate.</td><td style=\"--w:50%\"><b>Pulsar beam awareness</b><br>Checks whether the other side of a jump is inside a pulsar beam and waits for the beam to pass before proceeding, for up to ten in-game days.</td></tr><tr><td style=\"--w:50%\"><b>Automatic jumps</b><br>Handles routine jump-point transitions automatically while retaining important safety confirmations for dangerous exits, unstable jump points, insufficient fuel, and other special circumstances.</td><td style=\"--w:50%\"><b>Automatic transponder</b><br>Automatically enables your transponder when entering systems and disables it when returning to hyperspace. Retains warnings when activation could reveal hostile actions.</td></tr><tr><td style=\"--w:50%\"><b>Gates and wormholes</b><br>Automatically travels through eligible Gates and stable wormholes when they save fuel. Respects network availability, mission interactions, and transit requirements.</td><td style=\"--w:50%\"><b>Bifrost support</b><br>Integrates with AoTD's Bifrost network, accounting for network access, supply requirements, and cooldowns when planning your journey.</td></tr><tr><td style=\"--w:50%\"><b>Automatic interactions</b><br>Automatically opens interaction dialogs when arriving at colonies, uninhabited planets, stations, salvage, and other interactable destinations. Continues your journey once the dialog closes.</td><td style=\"--w:50%\"><b>Fuel safeguards</b><br>Calculates whether you have enough fuel to reach your next destination. If you're running short, the fleet stops and the course turns red. Press A to proceed anyway.</td></tr><tr><td style=\"--w:50%\"><b>Manual control and persistence</b><br>Take control whenever you want without losing your queued journey. Waypoints persist across saves, and autopilot always starts suspended after loading. Unreachable destinations are automatically skipped by default.</td><td style=\"--w:50%\"><b>Extensive customization</b><br>Configure navigation behavior, target categories, hazard avoidance, travel abilities, queue capacity, and route visualization through LunaLib's F3 menu or the included JSON configuration file.</td></tr></tbody></table></td></tr></tbody></table></div><br><hr><br><div class=\"table-scroll\"><table style=\"--bg:#f3f6f8;--line:#c8d8e8;--pad:8px 14px;--round:6px;--w:100%\"><tbody><tr style=\"--row-bg:#c8d8e8\"><td><b>Controls and waypoint management</b></td></tr><tr><td><table style=\"--pad:6px 4px;--w:100%\"><tbody><tr><td style=\"--w:30%\"><b>Right-click</b></td><td style=\"--w:70%\">Set your first destination or replace a single existing waypoint.</td></tr><tr><td style=\"--w:30%\"><b>Right-click with multiple waypoints</b></td><td style=\"--w:70%\">Temporarily override your current journey while preserving the queue.</td></tr><tr><td style=\"--w:30%\"><b>Ctrl + Right-click</b></td><td style=\"--w:70%\">Append a destination to your waypoint queue.</td></tr><tr><td style=\"--w:30%\"><b>Drag and drop</b></td><td style=\"--w:70%\">Rearrange the order of your waypoints.</td></tr><tr><td style=\"--w:30%\"><b>Double-click</b></td><td style=\"--w:70%\">Remove an individual waypoint.</td></tr><tr><td style=\"--w:30%\"><b>A / Resume</b></td><td style=\"--w:70%\">Resume your queued journey or override an insufficient fuel warning.</td></tr><tr><td style=\"--w:30%\"><b>Clear</b></td><td style=\"--w:70%\">Click once, then click \"You Sure?\" to empty the queue and cancel your active course.</td></tr><tr><td style=\"--w:30%\"><b>Home</b></td><td style=\"--w:70%\">Set a course for your capital when Auto Colonies is installed.</td></tr></tbody></table></td></tr></tbody></table></div><br><hr><br><div class=\"table-scroll\"><table style=\"--bg:#f4f4f4;--line:#dedede;--pad:8px 14px;--round:6px;--w:100%\"><tbody><tr style=\"--row-bg:#dedede\"><td><b>Navigation indicators</b></td></tr><tr><td><table style=\"--pad:6px 4px;--w:100%\"><tbody><tr><td style=\"--w:30%\"><span class=\"author-colour\" style=\"--c:#299438\"><b>Green arrows</b></span></td><td style=\"--w:70%\">Traveling toward a destination.</td></tr><tr><td style=\"--w:30%\"><span class=\"author-colour\" style=\"--c:#e58a14\"><b>Orange arrows</b></span></td><td style=\"--w:70%\">Traveling toward a Gate or wormhole for transit.</td></tr><tr><td style=\"--w:30%\"><span class=\"author-colour\" style=\"--c:#3478d4\"><b>Blue arrows</b></span></td><td style=\"--w:70%\">Traveling toward a Bifrost Gate for transit.</td></tr><tr><td style=\"--w:30%\"><span class=\"author-colour\" style=\"--c:#d63333\"><b>Red arrows</b></span></td><td style=\"--w:70%\">Insufficient fuel to reach the next waypoint, including during a manual fuel override.</td></tr><tr><td style=\"--w:30%\"><b>Gate connection circles</b></td><td style=\"--w:70%\">Anticipated Gate transit. Bifrost connections appear in cyan.</td></tr><tr><td style=\"--w:30%\"><span class=\"author-colour\" style=\"--c:#299438\"><b>Green Frog Pilot title</b></span></td><td style=\"--w:70%\">Autopilot is currently engaged.</td></tr><tr><td style=\"--w:30%\"><b>Waypoint counter</b></td><td style=\"--w:70%\">Displays the number of remaining destinations and your configured queue capacity.</td></tr></tbody></table></td></tr></tbody></table></div><br><hr><br><div class=\"table-scroll\"><table style=\"--bg:#f3f6f8;--line:#c8d8e8;--pad:8px 14px;--round:6px;--w:100%\"><tbody><tr style=\"--row-bg:#c8d8e8\"><td><b>Additional mod integrations</b></td></tr><tr><td><b>Random Assortment of Things</b> — Abyssal Burn, Abyssal Depths storm handling, and Gate Beacons.<br><br><b>Industrial Evolution</b> — Minefield avoidance, incoming meteors, and mortar impact avoidance.<br><br><b>SEEKER</b> — Enhanced Sustained Burn and Enhanced Emergency Burn.<br><br><b>AoTD Vaults of Knowledge</b> — Bifrost Gate routing and cooldown management.<br><br><b>Auto Colonies</b> — Configurable capital navigation shortcut.<br><br><b>LunaLib</b> — In-game configuration menu.<br><br><b>Console Commands</b> — Includes the ActivateAllGates command for testing purposes.</td></tr></tbody></table></div><br><hr><br><span class=\"size-biggest\"><span class=\"author-colour\" style=\"--c:#68c957\"><b>Happy hopping!</b></span></span></div><br><div class=\"align-center\"><span class=\"size-bigger\">You may do whatever you please with the code as long as no money is involved. </span></div><div class=\"align-center\">Some or all assets and code in this mod were created using AI tools</div>",
+  "descriptionIsGenerated": false,
+  "descriptionIsForumPost": true,
+  "aiDescription": "Automates multi-stop journeys with hazard avoidance, fuel-efficient routing, and automatic travel abilities. Queues up to 15 destinations and visualizes the route on sector and system maps. Handles slipstreams, storms, gates, and emergency escapes while allowing manual overrides.",
+  "saveCompat": {
+    "latestUpdateNote": {
+      "quote": "Remove the previous FrogPilot folder and extract the new ZIP into your mods folder.",
+      "answer": "depends"
+    }
+  },
+  "aiUse": {
+    "quote": "Some or all assets and code in this mod were created using AI tools",
+    "usesAi": true,
+    "uses": [
+      {
+        "area": "other"
+      }
+    ]
+  },
+  "rawCategories": [],
+  "gallery": [
+    {
+      "url": "https://trilink.wispborne.com/badges/install-badge-forthebadge.svg",
+      "small": true,
+      "source": "forum"
+    },
+    {
+      "url": "https://img.shields.io/badge/Download-GitHub-blue?style=for-the-badge&logo=github",
+      "small": true,
+      "source": "forum"
+    },
+    {
+      "url": "https://img.shields.io/badge/Changelog-All_versions-gray?style=for-the-badge&logo=github",
+      "small": true,
+      "source": "forum"
+    },
+    {
+      "url": "https://cdn.discordapp.com/attachments/908471701707325461/1583951209323040788/image.png?ex=6b284104&is=6b26ef84&hm=a7bc7ae0a2a089dde3edf0de48ecbd9dd40ab14260b1109a5aeb66ae2b785dba&",
+      "aiCaption": "A Starsector star map showing a green flight path and a 'Frog Pilot' menu panel in the top right corner.",
+      "aiKind": "screenshot",
+      "aiFit": "good",
+      "source": "forum"
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://trilink.wispborne.com/open.html?mod=%7B%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FinheritanceXIV%2FStarsector-Frog-Pilot-%2Fmain%2FFrogPilot.version%22%2C%22id%22%3A%22frog_pilot%22%7D",
+      "type": "trios",
+      "label": "",
+      "host": "trilink.wispborne.com",
+      "needsAnotherStep": true
+    },
+    {
+      "url": "https://github.com/inheritanceXIV/Starsector-Frog-Pilot-/releases/latest/download/FrogPilot.zip",
+      "directUrl": "https://github.com/inheritanceXIV/Starsector-Frog-Pilot-/releases/latest/download/FrogPilot.zip",
+      "fileName": "FrogPilot.zip",
+      "type": "direct",
+      "label": "",
+      "host": "GitHub",
+      "needsAnotherStep": false
+    }
+  ],
+  "changelog": {},
+  "changelogUrl": "https://github.com/inheritanceXIV/Starsector-Frog-Pilot-/blob/main/CHANGELOG.md",
+  "sourceCodeUrl": "https://github.com/inheritanceXIV/Starsector-Frog-Pilot-",
+  "supportLinks": [],
+  "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=36972.0",
+  "releases": [],
+  "sameNameMods": [],
+  "addons": [],
+  "requirements": {
+    "required": [
+      {
+        "name": "LazyLib",
+        "id": "lazylib"
+      },
+      {
+        "name": "PatchLib",
+        "id": "patchlib"
+      },
+      {
+        "name": "StarUILib -alpha.2",
+        "id": "staruilib-1-0-0-alpha-2"
+      }
+    ],
+    "optional": [
+      {
+        "name": "LunaLib",
+        "id": "lunalib"
+      },
+      {
+        "name": "Console Commands",
+        "id": "console-commands"
+      }
+    ]
+  }
+}
