@@ -4,9 +4,37 @@
   <subtitle>Mods whose version really moved forward, newest first.</subtitle>
   <id>tag:starmodder,2026:releases</id>
   <author><name>Starmodder</name></author>
-  <updated>2026-12-20T19:10:25Z</updated>
+  <updated>2026-12-21T07:09:55Z</updated>
   <link rel="self" href="updates.xml"/>
   <link rel="alternate" type="text/html" href="index.html"/>
+  <entry>
+    <title>Refit Filters 4.1.0</title>
+    <id>tag:starmodder,2026:release/refit-filters/4.1.0</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/refit-filters"/>
+    <content type="text">Refit Filters went from 4.0.0 to 4.1.0.
+
+- Changed the `EFF` filter and sort to use vanilla's Flux/damage (lower is better) instead of damage/flux
+- Added Fighter Speed filter (0 to 600 by default, configurable max) and Speed sort option
+- Reworked weapon and fighter search:
+  + Supports mod name, mod ID, design type, "Vanilla", and weapon/fighter roles and tags (such as PD, EMP, Beam, Strike)
+  + Improved short-query matching, acronyms, multi-word queries, and typo tolerance while cutting false positives
+  + Fixed whitespace-only queries hiding all items and respected the Design Type setting in search sorting
+- Fixed picker border alignment on empty slots and fighter pickers, and matched the sort divider to vanilla's
+- Fixed holding or pressing Ctrl (and other modifier/non-printing keys) playing the buzz sound in pickers</content>
+  </entry>
+  <entry>
+    <title>Per Class Limits 1.0.2</title>
+    <id>tag:starmodder,2026:release/per-class-limits/1.0.2</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/per-class-limits"/>
+    <content type="text">Per Class Limits went from v1.0.1 to 1.0.2.
+
+Updated for Starsector 0.98.5a.
+ Civilian ships no longer count toward the limits unless flagged for combat.
+ Fixed penalties and warnings staying on the wrong ship after a same-size swap.
+ The mod now runs without a separate Kotlin runtime. LunaLib remains optional.</content>
+  </entry>
   <entry>
     <title>Wide Horizons 1.5.2</title>
     <id>tag:starmodder,2026:release/wide-horizons/1.5.2</id>
@@ -49,18 +77,6 @@ Fixed - Fish map button no longer covers the Map layers button (KMU)
 Fixed - Outfitter and route planner rows now show with UI scaling above 100%
 Fixed - Fisherman and captain fleets no longer spawn at low CR (again)
 Fixed - Ships from quest rewards no longer arrive at low CR</content>
-  </entry>
-  <entry>
-    <title>Per Class Limits 1.0.2</title>
-    <id>tag:starmodder,2026:release/per-class-limits/1.0.2</id>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/per-class-limits"/>
-    <content type="text">Per Class Limits went from v1.0.1 to 1.0.2.
-
-Updated for Starsector 0.98.5a.
- Civilian ships no longer count toward the limits unless flagged for combat.
- Fixed penalties and warnings staying on the wrong ship after a same-size swap.
- The mod now runs without a separate Kotlin runtime. LunaLib remains optional.</content>
   </entry>
   <entry>
     <title>Rise of the Concordact Navy 0.3.5</title>
@@ -110,6 +126,15 @@ New: procurement, where a task group buys ships, weapons, fighters, hullmods, sp
  Fixed: a fleet that was between trades when you saved lost part of its next cargo if you kept playing without reloading</content>
   </entry>
   <entry>
+    <title>Industrial.Evolution 5.1.d</title>
+    <id>tag:starmodder,2026:release/industrial-evolution/5.1.d</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/industrial-evolution"/>
+    <content type="text">Industrial.Evolution went from 5.1.c to 5.1.d.
+
+Saves: Save compatible with 5.1</content>
+  </entry>
+  <entry>
     <title>The Abyssal War 0.9.6</title>
     <id>tag:starmodder,2026:release/the-abyssal-war/0.9.6</id>
     <updated>2026-12-17T00:00:00Z</updated>
@@ -119,15 +144,6 @@ New: procurement, where a task group buys ships, weapons, fighters, hullmods, sp
 Saves: Saves from 0.9 carry on.
 
 Hives live on their supply lines now: a blockade or a broken port cuts them, and your fleets and the factions' bomb, raid and land on whole systems. Saves from 0.9 carry on.</content>
-  </entry>
-  <entry>
-    <title>Industrial.Evolution 5.1.d</title>
-    <id>tag:starmodder,2026:release/industrial-evolution/5.1.d</id>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/industrial-evolution"/>
-    <content type="text">Industrial.Evolution went from 5.1.c to 5.1.d.
-
-Saves: Save compatible with 5.1</content>
   </entry>
   <entry>
     <title>The Invisible Hand 2.1.0</title>
@@ -192,15 +208,6 @@ Saves: Clean installation recommended when replacing an older version</content>
    -Updated the mod info to reflect 0.98.5a-RC10 compatibility</content>
   </entry>
   <entry>
-    <title>Nexerelin 0.12.3d</title>
-    <id>tag:starmodder,2026:release/nexerelin/0.12.3d</id>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/nexerelin"/>
-    <content type="text">Nexerelin went from 0.12.3c to 0.12.3d.
-
-Saves: Updates will almost always be save-compatible for several versions.</content>
-  </entry>
-  <entry>
     <title>The Invisible Hand 2.0.0</title>
     <id>tag:starmodder,2026:release/the-invisible-hand/2.0.0</id>
     <updated>2026-12-13T00:00:00Z</updated>
@@ -238,6 +245,15 @@ Rewrite of the whole mod. Saves from v0.1.0 to v1.0.2 load as they are.
     <content type="text">Refit Inspector went from 0.5 to 0.5.4.</content>
   </entry>
   <entry>
+    <title>Nexerelin 0.12.3d</title>
+    <id>tag:starmodder,2026:release/nexerelin/0.12.3d</id>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/nexerelin"/>
+    <content type="text">Nexerelin went from 0.12.3c to 0.12.3d.
+
+Saves: Updates will almost always be save-compatible for several versions.</content>
+  </entry>
+  <entry>
     <title>Captains, Crews &amp; Consciousness 0.83.0</title>
     <id>tag:starmodder,2026:release/captains-crews-consciousness/0.83.0</id>
     <updated>2026-12-12T00:00:00Z</updated>
@@ -273,15 +289,6 @@ Saves: Save compatible with 1.2.0 and 1.0.x.
 One new market condition and a discoverable event. Condition tooltips now follow the base game's layout, and ALL descriptions were rewritten (De-Sloppified) to more resemble base game starsector style. Minor edits to two existing conditions. Small story text fixes for consistency. Save compatible with 1.2.0 and 1.0.x. Full notes.</content>
   </entry>
   <entry>
-    <title>Pre-battle Deployment Orders 1.4.1</title>
-    <id>tag:starmodder,2026:release/pre-battle-deployment-orders/1.4.1</id>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/pre-battle-deployment-orders"/>
-    <content type="text">Pre-battle Deployment Orders went from 1.4.0 to 1.4.1.
-
-updated for 0.98.5a-RC10</content>
-  </entry>
-  <entry>
     <title>Luddic Retrofitting 0.5.4</title>
     <id>tag:starmodder,2026:release/luddic-path-retrofitting/0.5.4</id>
     <updated>2026-12-11T00:00:00Z</updated>
@@ -291,18 +298,20 @@ updated for 0.98.5a-RC10</content>
 Updated for 0.98.5a-RC10</content>
   </entry>
   <entry>
+    <title>Pre-battle Deployment Orders 1.4.1</title>
+    <id>tag:starmodder,2026:release/pre-battle-deployment-orders/1.4.1</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/pre-battle-deployment-orders"/>
+    <content type="text">Pre-battle Deployment Orders went from 1.4.0 to 1.4.1.
+
+updated for 0.98.5a-RC10</content>
+  </entry>
+  <entry>
     <title>Refit Inspector 0.5</title>
     <id>tag:starmodder,2026:release/refit-inspector/0.5</id>
     <updated>2026-12-10T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/refit-inspector"/>
     <content type="text">Refit Inspector went from 0.4.32 to 0.5.</content>
-  </entry>
-  <entry>
-    <title>prv Starworks 29.1</title>
-    <id>tag:starmodder,2026:release/prv-starworks/29.1</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/prv-starworks"/>
-    <content type="text">prv Starworks went from 29 to 29.1.</content>
   </entry>
   <entry>
     <title>Fast Rendering 1.0.9</title>
@@ -312,11 +321,35 @@ Updated for 0.98.5a-RC10</content>
     <content type="text">Fast Rendering went from 1.0.8 to 1.0.9.</content>
   </entry>
   <entry>
+    <title>prv Starworks 29.1</title>
+    <id>tag:starmodder,2026:release/prv-starworks/29.1</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/prv-starworks"/>
+    <content type="text">prv Starworks went from 29 to 29.1.</content>
+  </entry>
+  <entry>
     <title>Captains, Crews &amp; Consciousness 0.82.1</title>
     <id>tag:starmodder,2026:release/captains-crews-consciousness/0.82.1</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/captains-crews-consciousness"/>
     <content type="text">Captains, Crews &amp; Consciousness went from 0.82.0 to 0.82.1.</content>
+  </entry>
+  <entry>
+    <title>Junk Yard Dogs 3.7.2</title>
+    <id>tag:starmodder,2026:release/junk-yard-dogs/3.7.2</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/junk-yard-dogs"/>
+    <content type="text">Junk Yard Dogs went from 3.7.1 to 3.7.2.
+
+Saves: Save Compatible
+
+-Updated the mod info to reflect 0.98.5a-RC9 compatibility
+   -Corrected the file path of the optional portrait pack ZIP
+   -Mite: Changed the left weapon from the Light Asteroid Blaster to the Drone PD gun - A more fitting weapon for an interceptor
+   -Mite Variant: changed the wing name from new variant to standard variant - Ty KalHirol for noting my oopsie
+   -Heavy Drone: Changed the rear weapon from the Asteroid Breaker to the Drone PD gun - It is a drone after all :)
+   -Tick: Increased the max flux from 400 to 600 and flux dissipation from 100 to 200 - Ty KalHirol for noting its flux starving nature
+   -Adorable: Changed the built-in hull mod from Ballistic Rangefinder to Dedicated Targeting Core - TY Sky for noting the former doesn't work with composite mounts</content>
   </entry>
   <entry>
     <title>The Convergence 0.21.0</title>
@@ -342,21 +375,38 @@ New
  Mod ships should no longer appear in markets and other inappropriate places.</content>
   </entry>
   <entry>
-    <title>Junk Yard Dogs 3.7.2</title>
-    <id>tag:starmodder,2026:release/junk-yard-dogs/3.7.2</id>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/junk-yard-dogs"/>
-    <content type="text">Junk Yard Dogs went from 3.7.1 to 3.7.2.
+    <title>Captains, Crews &amp; Consciousness 0.82.0</title>
+    <id>tag:starmodder,2026:release/captains-crews-consciousness/0.82.0</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/captains-crews-consciousness"/>
+    <content type="text">Captains, Crews &amp; Consciousness went from 0.81.0 to 0.82.0.</content>
+  </entry>
+  <entry>
+    <title>Piracy Reworked 0.3.0</title>
+    <id>tag:starmodder,2026:release/piracy-reworked/0.3.0</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/piracy-reworked"/>
+    <content type="text">Piracy Reworked went from 0.2.0 to 0.3.0.
 
-Saves: Save Compatible
+Saves: Saves from 0.2 carry on: existing bases get their new stations on load, and their garrisons are resized the next time you are out of the system.
 
--Updated the mod info to reflect 0.98.5a-RC9 compatibility
-   -Corrected the file path of the optional portrait pack ZIP
-   -Mite: Changed the left weapon from the Light Asteroid Blaster to the Drone PD gun - A more fitting weapon for an interceptor
-   -Mite Variant: changed the wing name from new variant to standard variant - Ty KalHirol for noting my oopsie
-   -Heavy Drone: Changed the rear weapon from the Asteroid Breaker to the Drone PD gun - It is a drone after all :)
-   -Tick: Increased the max flux from 400 to 600 and flux dissipation from 100 to 200 - Ty KalHirol for noting its flux starving nature
-   -Adorable: Changed the built-in hull mod from Ballistic Rangefinder to Dedicated Targeting Core - TY Sky for noting the former doesn't work with composite mounts</content>
+Pirate bases grow into real stations, raid your colonies, and the factions they prey on strike back. Saves from 0.2 carry on: existing bases get their new stations on load, and their garrisons are resized the next time you are out of the system.</content>
+  </entry>
+  <entry>
+    <title>Nexerelin 0.12.3c</title>
+    <id>tag:starmodder,2026:release/nexerelin/0.12.3c</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/nexerelin"/>
+    <content type="text">Nexerelin went from 0.12.3b to 0.12.3c.</content>
+  </entry>
+  <entry>
+    <title>Starship Legends 2.7.2</title>
+    <id>tag:starmodder,2026:release/starship-legends/2.7.2</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/starship-legends"/>
+    <content type="text">Starship Legends went from 2.7.1 to 2.7.2.
+
+Saves: All updates are save-compatible unless stated otherwise.</content>
   </entry>
   <entry>
     <title>Bird's Collection 1.6.3</title>
@@ -374,15 +424,13 @@ Saves: Not compatible with previous versions of Bird's Collection
 -Fays Co. now toggled off by default</content>
   </entry>
   <entry>
-    <title>Piracy Reworked 0.3.0</title>
-    <id>tag:starmodder,2026:release/piracy-reworked/0.3.0</id>
+    <title>Phase Shunt 0.0.7</title>
+    <id>tag:starmodder,2026:release/phase-shunt/0.0.7</id>
     <updated>2026-12-07T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/piracy-reworked"/>
-    <content type="text">Piracy Reworked went from 0.2.0 to 0.3.0.
+    <link rel="alternate" type="text/html" href="index.html#/mods/phase-shunt"/>
+    <content type="text">Phase Shunt went from 0.0.6 to 0.0.7.
 
-Saves: Saves from 0.2 carry on: existing bases get their new stations on load, and their garrisons are resized the next time you are out of the system.
-
-Pirate bases grow into real stations, raid your colonies, and the factions they prey on strike back. Saves from 0.2 carry on: existing bases get their new stations on load, and their garrisons are resized the next time you are out of the system.</content>
+fixed crash for Windows. Some code became obfuscated.</content>
   </entry>
   <entry>
     <title>Rogue Planets 1.2.0</title>
@@ -396,36 +444,29 @@ Saves: Save compatible with 1.0.x.
 Made for 0.98.5a-RC9. Tar worlds and other new worlds to find, two new market conditions, more things out there to discover, and Survival Mode support. Nocturnal worlds reworked (nerfed) and one unique world's condition simplified, updated looks for some of the earlier design worlds, new condition icons, and fixes for missing planet descriptions and a few events that never fired. Save compatible with 1.0.x. Full notes.</content>
   </entry>
   <entry>
-    <title>Nexerelin 0.12.3c</title>
-    <id>tag:starmodder,2026:release/nexerelin/0.12.3c</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/nexerelin"/>
-    <content type="text">Nexerelin went from 0.12.3b to 0.12.3c.</content>
+    <title>SEED Reporter 2.2.0</title>
+    <id>tag:starmodder,2026:release/seed-reporter/2.2.0</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/seed-reporter"/>
+    <content type="text">SEED Reporter went from 2.1.0 to 2.2.0.</content>
   </entry>
   <entry>
-    <title>Phase Shunt 0.0.7</title>
-    <id>tag:starmodder,2026:release/phase-shunt/0.0.7</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/phase-shunt"/>
-    <content type="text">Phase Shunt went from 0.0.6 to 0.0.7.
+    <title>The Abyssal War 0.9.5</title>
+    <id>tag:starmodder,2026:release/the-abyssal-war/0.9.5</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/the-abyssal-war"/>
+    <content type="text">The Abyssal War went from 0.9.4 to 0.9.5.
 
-fixed crash for Windows. Some code became obfuscated.</content>
-  </entry>
-  <entry>
-    <title>Captains, Crews &amp; Consciousness 0.82.0</title>
-    <id>tag:starmodder,2026:release/captains-crews-consciousness/0.82.0</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/captains-crews-consciousness"/>
-    <content type="text">Captains, Crews &amp; Consciousness went from 0.81.0 to 0.82.0.</content>
-  </entry>
-  <entry>
-    <title>Starship Legends 2.7.2</title>
-    <id>tag:starmodder,2026:release/starship-legends/2.7.2</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/starship-legends"/>
-    <content type="text">Starship Legends went from 2.7.1 to 2.7.2.
+Saves: Saves from 0.9 carry on.
 
-Saves: All updates are save-compatible unless stated otherwise.</content>
+Converted hulls can be recovered and flown, an occupied world pays the swarm as it is eaten, and a strike has to beat a world's station before it lands. Saves from 0.9 carry on.</content>
+  </entry>
+  <entry>
+    <title>Fast Rendering 1.0.8</title>
+    <id>tag:starmodder,2026:release/fast-rendering/1.0.8</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/fast-rendering"/>
+    <content type="text">Fast Rendering went from 1.0.3 to 1.0.8.</content>
   </entry>
   <entry>
     <title>Prismatic Kites 0.2.6</title>
@@ -458,49 +499,6 @@ Saves: SAVE COMPATIBLE
 -added Hazel variants</content>
   </entry>
   <entry>
-    <title>The Abyssal War 0.9.5</title>
-    <id>tag:starmodder,2026:release/the-abyssal-war/0.9.5</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/the-abyssal-war"/>
-    <content type="text">The Abyssal War went from 0.9.4 to 0.9.5.
-
-Saves: Saves from 0.9 carry on.
-
-Converted hulls can be recovered and flown, an occupied world pays the swarm as it is eaten, and a strike has to beat a world's station before it lands. Saves from 0.9 carry on.</content>
-  </entry>
-  <entry>
-    <title>Fast Rendering 1.0.8</title>
-    <id>tag:starmodder,2026:release/fast-rendering/1.0.8</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/fast-rendering"/>
-    <content type="text">Fast Rendering went from 1.0.3 to 1.0.8.</content>
-  </entry>
-  <entry>
-    <title>SEED Reporter 2.2.0</title>
-    <id>tag:starmodder,2026:release/seed-reporter/2.2.0</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/seed-reporter"/>
-    <content type="text">SEED Reporter went from 2.1.0 to 2.2.0.</content>
-  </entry>
-  <entry>
-    <title>System Rename 1.0.3</title>
-    <id>tag:starmodder,2026:release/system-rename/1.0.3</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/system-rename"/>
-    <content type="text">System Rename went from 1.0.2 to 1.0.3.
-
-Saves: Updating: Safe</content>
-  </entry>
-  <entry>
-    <title>Phase Shunt 0.0.6</title>
-    <id>tag:starmodder,2026:release/phase-shunt/0.0.6</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/phase-shunt"/>
-    <content type="text">Phase Shunt went from 0.0.5 to 0.0.6.
-
-fixed crash with 0.98.5a</content>
-  </entry>
-  <entry>
     <title>Starsector Language Pack - French 2.1.2</title>
     <id>tag:starmodder,2026:release/starsector-language-pack-french/2.1.2</id>
     <updated>2026-12-05T00:00:00Z</updated>
@@ -513,6 +511,15 @@ fixed crash with 0.98.5a</content>
     <updated>2026-12-05T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/portrait-changer-1-0-7b-updated-english-version"/>
     <content type="text">Portrait Changer went from 1.0.7b to 1.0.7c.</content>
+  </entry>
+  <entry>
+    <title>Phase Shunt 0.0.6</title>
+    <id>tag:starmodder,2026:release/phase-shunt/0.0.6</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/phase-shunt"/>
+    <content type="text">Phase Shunt went from 0.0.5 to 0.0.6.
+
+fixed crash with 0.98.5a</content>
   </entry>
   <entry>
     <title>The Abyssal War 0.9.4</title>
@@ -528,6 +535,22 @@ For Starsector 0.98.5a-RC9. Fixes a crash on that version when opening the milit
  Starsector 0.98.5a
  Fixed a crash on 0.98.5a when choosing the military options at a Threat world (RuntimeException: May only anchor on siblings)
  Built against 0.98.5a-RC9; the mod's game version is now 0.98.5a-RC9</content>
+  </entry>
+  <entry>
+    <title>System Rename 1.0.3</title>
+    <id>tag:starmodder,2026:release/system-rename/1.0.3</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/system-rename"/>
+    <content type="text">System Rename went from 1.0.2 to 1.0.3.
+
+Saves: Updating: Safe</content>
+  </entry>
+  <entry>
+    <title>Combat Chatter 1.15.3</title>
+    <id>tag:starmodder,2026:release/combat-chatter/1.15.3</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/combat-chatter"/>
+    <content type="text">Combat Chatter went from 1.15.2 to 1.15.3.</content>
   </entry>
   <entry>
     <title>Captains, Crews &amp; Consciousness 0.81.0</title>
@@ -553,13 +576,6 @@ The Ninth Throne
     <content type="text">Magic Achievements: Vanilla Pack went from 1.2.5 to 1.3.0.</content>
   </entry>
   <entry>
-    <title>Combat Chatter 1.15.3</title>
-    <id>tag:starmodder,2026:release/combat-chatter/1.15.3</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/combat-chatter"/>
-    <content type="text">Combat Chatter went from 1.15.2 to 1.15.3.</content>
-  </entry>
-  <entry>
     <title>Wide Horizons 1.5.1e</title>
     <id>tag:starmodder,2026:release/wide-horizons/1.5.1e</id>
     <updated>2026-12-03T00:00:00Z</updated>
@@ -581,6 +597,20 @@ Note:
     I'm counting on your feedback to help me adjust the default settings for the current system sizes.</content>
   </entry>
   <entry>
+    <title>SEED Reporter 2.1.0</title>
+    <id>tag:starmodder,2026:release/seed-reporter/2.1.0</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/seed-reporter"/>
+    <content type="text">SEED Reporter went from 2.0.0 to 2.1.0.</content>
+  </entry>
+  <entry>
+    <title>Captains, Crews &amp; Consciousness 0.80.1</title>
+    <id>tag:starmodder,2026:release/captains-crews-consciousness/0.80.1</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/captains-crews-consciousness"/>
+    <content type="text">Captains, Crews &amp; Consciousness went from 0.80.0 to 0.80.1.</content>
+  </entry>
+  <entry>
     <title>Sea of Stars 0.6.7</title>
     <id>tag:starmodder,2026:release/sea-of-stars-0-5-1-go-beyond-the-persean-sector/0.6.7</id>
     <updated>2026-12-02T00:00:00Z</updated>
@@ -593,18 +623,29 @@ Rewrote Sinni's black hole, neutron star, white dwarf, main-sequence, giant and 
  Larger vignette rewards: Nebula -10% sensor profile, Black Hole -50% corona damage, Neutron Star -5% supply use, White Dwarf -10% supply use, Trinary -10% survey cost, Main Sequence adds Gramato Sales (+500 credits a month), One More Horizon gives +2 base Burn.</content>
   </entry>
   <entry>
-    <title>Captains, Crews &amp; Consciousness 0.80.1</title>
-    <id>tag:starmodder,2026:release/captains-crews-consciousness/0.80.1</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/captains-crews-consciousness"/>
-    <content type="text">Captains, Crews &amp; Consciousness went from 0.80.0 to 0.80.1.</content>
+    <title>systemRescan 20261130</title>
+    <id>tag:starmodder,2026:release/systemrescan/20261130</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/systemrescan"/>
+    <content type="text">systemRescan went from 20260110 to 20261130.
+
+made the panel resizable</content>
   </entry>
   <entry>
-    <title>SEED Reporter 2.1.0</title>
-    <id>tag:starmodder,2026:release/seed-reporter/2.1.0</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/seed-reporter"/>
-    <content type="text">SEED Reporter went from 2.0.0 to 2.1.0.</content>
+    <title>Diktat Enhancement 1.3.0c</title>
+    <id>tag:starmodder,2026:release/diktat-enhancement/1.3.0c</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/diktat-enhancement"/>
+    <content type="text">Diktat Enhancement went from 1.3.0b to 1.3.0c.
+
+Saves: PAGSM versions 1.11 and above are compatible ONLY with DE versions 1.2.0f and above.</content>
+  </entry>
+  <entry>
+    <title>Industrial.Evolution 5.1.a</title>
+    <id>tag:starmodder,2026:release/industrial-evolution/5.1.a</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/industrial-evolution"/>
+    <content type="text">Industrial.Evolution went from 4.1.b to 5.1.a.</content>
   </entry>
   <entry>
     <title>ba-Nanoforge 20261130</title>
@@ -618,23 +659,11 @@ Rewrote Sinni's black hole, neutron star, white dwarf, main-sequence, giant and 
 - updated for 0.98.5a</content>
   </entry>
   <entry>
-    <title>bananaLib 20261130</title>
-    <id>tag:starmodder,2026:release/bananalib/20261130</id>
+    <title>Secrets of the Frontier 0.15.3a</title>
+    <id>tag:starmodder,2026:release/secrets-of-the-frontier/0.15.3a</id>
     <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/bananalib"/>
-    <content type="text">bananaLib went from 20260110.1 to 20261130.
-
-- a lot of under-the-hood improvements to visual elements of other mods
-- fixes for tech tree not working properly
-- rework of component normalization math, some changes to the json structure required
-- UserConfig.txt support across all my mods</content>
-  </entry>
-  <entry>
-    <title>Industrial.Evolution 5.1.a</title>
-    <id>tag:starmodder,2026:release/industrial-evolution/5.1.a</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/industrial-evolution"/>
-    <content type="text">Industrial.Evolution went from 4.1.b to 5.1.a.</content>
+    <link rel="alternate" type="text/html" href="index.html#/mods/secrets-of-the-frontier"/>
+    <content type="text">Secrets of the Frontier went from 0.15.3 to 0.15.3a.</content>
   </entry>
   <entry>
     <title>Underworld 1.9.0b</title>
@@ -644,32 +673,6 @@ Rewrote Sinni's black hole, neutron star, white dwarf, main-sequence, giant and 
     <content type="text">Underworld went from 1.9.0 to 1.9.0b.
 
 Fixed Cabal submarket-related NPE in Normal Mode</content>
-  </entry>
-  <entry>
-    <title>Diktat Enhancement 1.3.0c</title>
-    <id>tag:starmodder,2026:release/diktat-enhancement/1.3.0c</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/diktat-enhancement"/>
-    <content type="text">Diktat Enhancement went from 1.3.0b to 1.3.0c.
-
-Saves: PAGSM versions 1.11 and above are compatible ONLY with DE versions 1.2.0f and above.</content>
-  </entry>
-  <entry>
-    <title>Secrets of the Frontier 0.15.3a</title>
-    <id>tag:starmodder,2026:release/secrets-of-the-frontier/0.15.3a</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/secrets-of-the-frontier"/>
-    <content type="text">Secrets of the Frontier went from 0.15.3 to 0.15.3a.</content>
-  </entry>
-  <entry>
-    <title>sidebarLib 20261130</title>
-    <id>tag:starmodder,2026:release/sidebarlib/20261130</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/sidebarlib"/>
-    <content type="text">sidebarLib went from 20260609 to 20261130.
-
-- panels can now be resized; internal changes require update to all dependent plugins;
-- font for small text is exposed in UserConfig, most plugins should respect that; if not, my bad, will handle that later, forgor.</content>
   </entry>
   <entry>
     <title>Advanced Modifications 1.4.3</title>
@@ -698,6 +701,39 @@ Saves: PAGSM versions 1.11 and above are compatible ONLY with DE versions 1.2.0f
  -Other code optimizations.</content>
   </entry>
   <entry>
+    <title>sidebarLib 20261130</title>
+    <id>tag:starmodder,2026:release/sidebarlib/20261130</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/sidebarlib"/>
+    <content type="text">sidebarLib went from 20260609 to 20261130.
+
+- panels can now be resized; internal changes require update to all dependent plugins;
+- font for small text is exposed in UserConfig, most plugins should respect that; if not, my bad, will handle that later, forgor.</content>
+  </entry>
+  <entry>
+    <title>bananaLib 20261130</title>
+    <id>tag:starmodder,2026:release/bananalib/20261130</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/bananalib"/>
+    <content type="text">bananaLib went from 20260110.1 to 20261130.
+
+- a lot of under-the-hood improvements to visual elements of other mods
+- fixes for tech tree not working properly
+- rework of component normalization math, some changes to the json structure required
+- UserConfig.txt support across all my mods</content>
+  </entry>
+  <entry>
+    <title>biggerAbilityBar 20261130</title>
+    <id>tag:starmodder,2026:release/biggerabilitybar/20261130</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/biggerabilitybar"/>
+    <content type="text">biggerAbilityBar went from 20260609 to 20261130.
+
+- fix for screen scale compatibility
+- adjusted render order so tooltips don't overlap
+- added toggle for "limited mode" - bigger icons but only 34 of them</content>
+  </entry>
+  <entry>
     <title>bananaFactory 20261130</title>
     <id>tag:starmodder,2026:release/bananafactory/20261130</id>
     <updated>2026-12-01T00:00:00Z</updated>
@@ -718,24 +754,56 @@ Saves: PAGSM versions 1.11 and above are compatible ONLY with DE versions 1.2.0f
 - added userConfig option for beep volume</content>
   </entry>
   <entry>
-    <title>systemRescan 20261130</title>
-    <id>tag:starmodder,2026:release/systemrescan/20261130</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/systemrescan"/>
-    <content type="text">systemRescan went from 20260110 to 20261130.
+    <title>Detailed Combat Results 6.0.2</title>
+    <id>tag:starmodder,2026:release/detailed-combat-results/6.0.2</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/detailed-combat-results"/>
+    <content type="text">Detailed Combat Results went from 6.0.1 to 6.0.2.
 
-made the panel resizable</content>
+Column titles in the combat report use an antialiased font, easier to read
+ New LunaLib setting for the combat report's font size (Small, Normal, Large)
+ New "Download as TSV" button on combat reports: saves all of the report's combat data as a .tsv file in saves/common/DetailedCombatResults
+ New LunaLib setting "Enforce export size limit": turn it off to export reports larger than the game's 1 MB file limit</content>
   </entry>
   <entry>
-    <title>biggerAbilityBar 20261130</title>
-    <id>tag:starmodder,2026:release/biggerabilitybar/20261130</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/biggerabilitybar"/>
-    <content type="text">biggerAbilityBar went from 20260609 to 20261130.
+    <title>Ship/Weapon Pack 1.17.0</title>
+    <id>tag:starmodder,2026:release/ship-weapon-pack/1.17.0</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/ship-weapon-pack"/>
+    <content type="text">Ship/Weapon Pack went from 1.16.6 to 1.17.0.
 
-- fix for screen scale compatibility
-- adjusted render order so tooltips don't overlap
-- added toggle for "limited mode" - bigger icons but only 34 of them</content>
+- Updated for Starsector 0.98.5a
+- Champion (LG) ordnance points increased to 170 from 150
+- Vulture (LG) ordnance points increased to 125 from 105
+- Vulture (LG) and Vulture (P) supplies to recover (DP) increased to 19 from 17
+- Vulture and Vulture (P) ordnance points increased to 135 from 120
+- Enforcer (LP) supplies to recover (DP) increased to 13 from 11
+- Caliber removed from Hegemony hull list and added to Luddic Church hull list, variants adjusted accordingly
+- Improved Tri-Tachyon doctrine/fleet spawning logic
+  * As a reminder, this mod has a hook that modifies Tri-Tachyon doctrine dynamically to allow spawning additional smaller-sized carriers within fleets that are large enough to spawn an Astral
+  * Eos and Vortex are no longer listed as priority ships
+  * When the hook runs, *all* priority ships are temporarily removed from the Tri-Tachyon faction roster, which allows smaller carriers like Eos and Vortex to spawn
+  * Astral will also spawn (albeit slightly less often) because the hook increases the Carrier doctrine level
+  * Overall effect is that Tri-Tachyon will have the same number of flight decks in the same types of fleets
+  * Special logic if Emergent Threats is active, because that mod (perhaps erroneously) changes the Tri-Tachyon doctrine to make carriers too likely to spawn
+- Ion Torpedo speed reduced to 200 from 300, max range unchanged, handling stats reduced
+- Trebuchet speed reduced to 200 from 350, max range unchanged, handling stats tremendously reduced
+- Trebuchet HP reduced to 225 from 250
+- Heavy Ion Blaster damage &amp; secondary arc damage (but not EMP) reduced to 750 from 1000
+- Plasma Flamer damage reduced to 25 from 30
+- Light Phase Lance flux per second increased to 600 from 550
+- Excelsior's phase cooldown is adjusted to approximately match its original value with Phase Modulation active
+- Slightly adjusted various ship prices and Domain-era part costs
+- Adjusted IBB bounty rewards:
+  * Standard Mode awards fewer credits, retains the guaranteed recovery, and still grants a bonus Story Point with each clear
+  * Survival Mode awards more credits (about the same as the previous version), has no guaranteed recovery of IBB ships whatsoever, and only grants a bonus Story Point on the 1st, 3rd, 6th, 10th, 15th, 21st, and 28th clear
+- Balance adjustments for some IBB ships
+- Using a Story Point to skip an IBB bounty will prevent that bounty from appearing again until *all* un-skipped bounties have been defeated
+  * You will not be prompted to spend a Story Point to skip it when it eventually reappears
+- Removed the frankly kind of unfair lightning gun Hyperion from Duel of the Century (you're fighting 10 frigates rather than 11, now)
+- Adjusted a few tooltips and fixed a few Codex entries
+- Some balance changes for Survival Mode, most notably the IBB changes listed above
+- Fixed some minor AI-related mathematical errors</content>
   </entry>
   <entry>
     <title>Tri-Tac Special Circumstances 1.6.1</title>
@@ -749,11 +817,178 @@ Saves: Save game compatible
 -Updated the mod for 0.98.5a-RC3 compatibility</content>
   </entry>
   <entry>
+    <title>Prismatic Kites 0.2.5</title>
+    <id>tag:starmodder,2026:release/prismatic-kites-v/0.2.5</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/prismatic-kites-v"/>
+    <content type="text">Prismatic Kites went from 0.2.4 to 0.2.5.
+
+Saves: SAVE COMPATIBLE
+
+-adjusted AI of Piercing Light
+-Piercing light changes
+--lowered cooldown from 5 to 3
+--lowered fluxcost/sec from 750 to 600
+--lowered fluxuse from 250 to 200
+--reduced turn rate debuff
+--removed hard flux trait
+-lowered dp cost of the special Mega Kites from 15 to 12
+-changed Standard variant of Alabaster
+-changed Alabaster and Sable dp from 18 to 19
+-decreased Terminator Kite refit time from 2.5 to 2
+-adjusted fleet points for Mega-Kite line and Uber-Kite line</content>
+  </entry>
+  <entry>
+    <title>Substance.Abuse 1.1.f</title>
+    <id>tag:starmodder,2026:release/substance-abuse/1.1.f</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/substance-abuse"/>
+    <content type="text">Substance.Abuse went from 1.1.e to 1.1.f.
+
+Adjusted - Updated for Starsector 0.98.5a
+ Adjusted - Now requires PatchLib
+ Adjusted - Minimum consumption per drink 1 -&gt; 0.1 units per day
+ Adjusted - Fleets now open one unit at a time, so partly drunk units no longer stay in cargo
+ Fixed - Crash after saving when other mods read markets of former colonies (reported by DeCEll-1)
+ Drink effects
+ Adjusted - Phoenix Stout: Armor regeneration is limited to 200% of max armor per deployment (this is a nerf)
+ Fixed - Absynth's OP correction now puts weapons and wings stripped from bought ships into your cargo
+ Blackouts
+ Adjusted - The first blackout now always gives a free recipe, also in Survival and with a single ship
+ Fixed - Blackouts could leave the player in hidden systems deep in the abyss
+ Removed - Blackouts wiping what nearby fleets knew about your transponder
+ Markets
+ Added - Drink tooltips show the monthly crew requirement and drink effects
+ Fixed - Drink production no longer makes Light Industry demand extra organics
+ Removed - Fullerene Spool on Qaras (new games only, it was free raid loot)
+ Survival mode only: Drink effects
+ Adjusted - Askonia Sunshine fuel use reduction 25% -&gt; 15%
+ Adjusted - Kings Favour crew loss reduction 20% -&gt; 10%
+ Fixed - Sweet Freedom now changes tariffs and black market bribes
+ Survival mode only: Blackouts
+ Adjusted - Blackouts leave you in a system your flagship has the fuel to fly back from
+ Adjusted - Blackouts cost a bar tab and some crew instead of giving supplies
+ Survival mode only: Markets
+ Adjusted - Reduced drink stock on markets to 35% (65% at own colonies)
+ Adjusted - Recipes trade at 30% on open markets, full price on black markets</content>
+  </entry>
+  <entry>
+    <title>Radial.Menu 1.1.a</title>
+    <id>tag:starmodder,2026:release/radial-menu/1.1.a</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/radial-menu"/>
+    <content type="text">Radial.Menu went from 1.0.c to 1.1.a.</content>
+  </entry>
+  <entry>
     <title>Trails of Tooth and Claw 1.3.1</title>
     <id>tag:starmodder,2026:release/trails-of-tooth-and-claw/1.3.1</id>
     <updated>2026-11-30T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/trails-of-tooth-and-claw"/>
     <content type="text">Trails of Tooth and Claw went from 1.3.0 to 1.3.1.</content>
+  </entry>
+  <entry>
+    <title>Wide Horizons 1.5.1d</title>
+    <id>tag:starmodder,2026:release/wide-horizons/1.5.1d</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/wide-horizons"/>
+    <content type="text">Wide Horizons went from 1.5.1b to 1.5.1d.
+
+Save compatible with 1.5.x
+
+Modified:
+    Mission chains have been adjusted for smoother gameplay.
+    Intel has been adjusted for better pathfinding.
+
+Fixed:
+
+Note:
+    I'm counting on your feedback to help me adjust the default settings for the current system sizes.</content>
+  </entry>
+  <entry>
+    <title>Divisions: Command and Control | Combat AI Overhaul 1.26a</title>
+    <id>tag:starmodder,2026:release/divisions-command-and-control-combat-ai-overhaul/1.26a</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/divisions-command-and-control-combat-ai-overhaul"/>
+    <content type="text">Divisions: Command and Control | Combat AI Overhaul went from 1.25a to 1.26a.
+
+Restored compatibility with Advanced Gunnery Control.
+ Content aware Convergence OTC flavor text and portraits.</content>
+  </entry>
+  <entry>
+    <title>Underworld 1.9.0</title>
+    <id>tag:starmodder,2026:release/underworld/1.9.0</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/underworld"/>
+    <content type="text">Underworld went from 1.8.8 to 1.9.0.
+
+- Updated for Starsector 0.98.5a
+- Updated sprites for Predator, Predator-X, Shark, and Torch (thank you, BigBeans!)
+- Killer Bee is now properly marked as a drone wing
+- Trade fleets resisting extortion no longer continue to attack after being defeated once
+- Removed Cabal custom start (it should have a real faction start now)
+- Starlight Afflictor's mounts are updated to reflect vanilla changes
+- Dragon flux capacity reduced to 12500 from 14000, shield efficiency improved to 1 from 1.2
+- Stalker top speed increased to 55 from 45, two small turrets on the side changed from ballistic to missile with reduced arcs
+- Burst Drive can now be canceled at will
+- Boar now has Degraded Phase Skimmer instead of Burst Drive
+- Barbarian changes:
+  * Has a Damper Field instead of shields
+  * Armor increased to 1650 from 1000
+  * Two small turrets on the left side are changed from ballistic to composite
+  * Top speed is increased to 40 from 35
+  * Ballistic Rangefinder and Ruggedized Construction are built-in
+- Sidecar, Mongrel, and Amalgam changes:
+  * Ruggedized Construction added to Sidecar
+  * Roughly twice as many ordnance points (30 -&gt; 60 for Sidecar, 145 -&gt; 270 for Mongrel, 270 -&gt; 480 for Amalgam)
+  * New built-in Junk Design hullmod that doubles the cost of weapons and increases the number of logistics and built-in hullmods that can be installed by 1 and 2, respectively
+- Cabal Upgrades no longer increases crew casualties
+- Improved Cabal extortion logic (fleets will leave you alone properly if you fast-talk or pay them, unless vengeful)
+- Slightly adjusted various ship prices and Domain-era part costs
+- Various balance changes for Survival Mode, most notably:
+  * More Cabal reputation is required to gain access to special items
+  * Palace fleets emerge half as often
+  * Trader extortion yields less cargo and fewer credits
+  * Automatic scaling of Cabal fleet size is significantly reduced (takes *much* longer and makes less of an impact)
+- Fixed some minor AI-related mathematical errors</content>
+  </entry>
+  <entry>
+    <title>Nexerelin 0.12.3b</title>
+    <id>tag:starmodder,2026:release/nexerelin/0.12.3b</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/nexerelin"/>
+    <content type="text">Nexerelin went from 0.12.3 to 0.12.3b.</content>
+  </entry>
+  <entry>
+    <title>SWORDS OF KAIROS 0.5</title>
+    <id>tag:starmodder,2026:release/swords-of-kairos-pre-alpha/0.5</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/swords-of-kairos-pre-alpha"/>
+    <content type="text">SWORDS OF KAIROS went from v0.1 to 0.5.
+
+Added 3 "Regalia" variants to each ship, with a special hullmod that boosts various stats unique to each type (but basically always good no matter what build). They can be found in certain faction markets rarely and for an absurd price, but cannot be built. Think of them a late-game credit sink, or a lucky find early and midgame.
+The three variants are:
+&gt;House Dyrnwyn Regalia: Improves CR, armor and flux dissipation, found in Luddic, Pirate and Independent fleets and markets.
+&gt;House Clarent Regalia: Improves CR, top speed and maneuverability, found in Tritach, Pirate and Independent fleets and markets.
+&gt;House Orna Regalia: Improves CR, hull and shield strength / phase cooldown, found in Luddic, Tritach and Independent fleets and markets.
+Added 4 player faction flags, based on the noble Houses, in tasteful player-faction-coded blues.
+
+Added Melusine Prototype Droneship. A fast destroyer with high armor and a large hardpoint (and 5 small turrets), found with the Remnants. Has no Regalia variants.
+
+Added the Viviane-class "Flying City". An all-in-one logistic ship that's main downside is the immense crew requirement it's complete lack of survivability.
+Has a huge mass-driver that can help smash stations, and can be modified to have 5 fighter bays.
+
+Added the Aneirin-class Maintenance Rig. A small freighter with a Salvage Gantry.
+
+Added the Temporal Overclocked hullmod. Gives a small boost to ship system cooldown (does not affect charge-based systems; so Ammo Feeder benefits but HIE does not) for a -15% max CR penalty. Hullmod is relatively cheap, and gives a +10% bonus to flux dissipation when built in. This hullmod is intended to offset the CR bonus given by the Regalia ships, so you still have a reason to use both Crew Training and officers with Combat Readiness on a full regalia fleet.
+
+Added the Couter Gunship. It's almost a bomber. But not quite.
+
+Rebalanced literally everything. Too numerous to outline everything, so I'll paint in broad strokes:
+The weapons now heavily rely on their intended ship systems to be good; the long range guns have great per-hit damage but terrible efficiency (1.1-1.4 flux per damage) and overall dps, and the short range guns have high dps, but their dps falls off hard outside bursts. The long-range weapons really needs the DPS boost, and short range needs the ammo regen.
+
+Reworked the sprites of all ships and guns. (Purely visual change, except for Laudine, Lunette and Guinevere, which were changed substantially.)
+
+Made the Temporal Burst activation sound less annoying.</content>
   </entry>
   <entry>
     <title>Interstellar Imperium 2.7.0</title>
@@ -804,223 +1039,30 @@ Saves: May or may not be save compatible. I literally don’t know; try and find
   * Imperium Commissioned Crew crew loss reduction is now 10% in Survival Mode (normally it's 25%)</content>
   </entry>
   <entry>
-    <title>Wide Horizons 1.5.1d</title>
-    <id>tag:starmodder,2026:release/wide-horizons/1.5.1d</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/wide-horizons"/>
-    <content type="text">Wide Horizons went from 1.5.1b to 1.5.1d.
+    <title>Advanced Modifications 1.4.1</title>
+    <id>tag:starmodder,2026:release/advanced-modifications/1.4.1</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/advanced-modifications"/>
+    <content type="text">Advanced Modifications went from 1.4 to 1.4.1.
 
-Save compatible with 1.5.x
-
-Modified:
-    Mission chains have been adjusted for smoother gameplay.
-    Intel has been adjusted for better pathfinding.
-
-Fixed:
-
-Note:
-    I'm counting on your feedback to help me adjust the default settings for the current system sizes.</content>
+-Added a new Hullmod category "Flux Manipulation Systems", Hullmods within this category are incompatible with each others.
+ -The following Hullmods are now considered "Flux Manipulation Systems":
+ Flux Core Overdrive.
+ Thermal Conduits.
+ Fusion cores.
+ - Flux Core Overdrive:
+ Alpha upgrade damage per hit is now capped at 600 (1200dps total).
+ - Flux Shield Matrix:
+ Fixed a crash when used with Delta upgrade on ships that had their shields removed.</content>
   </entry>
   <entry>
-    <title>Prismatic Kites 0.2.5</title>
-    <id>tag:starmodder,2026:release/prismatic-kites-v/0.2.5</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/prismatic-kites-v"/>
-    <content type="text">Prismatic Kites went from 0.2.4 to 0.2.5.
-
-Saves: SAVE COMPATIBLE
-
--adjusted AI of Piercing Light
--Piercing light changes
---lowered cooldown from 5 to 3
---lowered fluxcost/sec from 750 to 600
---lowered fluxuse from 250 to 200
---reduced turn rate debuff
---removed hard flux trait
--lowered dp cost of the special Mega Kites from 15 to 12
--changed Standard variant of Alabaster
--changed Alabaster and Sable dp from 18 to 19
--decreased Terminator Kite refit time from 2.5 to 2
--adjusted fleet points for Mega-Kite line and Uber-Kite line</content>
-  </entry>
-  <entry>
-    <title>Ship/Weapon Pack 1.17.0</title>
-    <id>tag:starmodder,2026:release/ship-weapon-pack/1.17.0</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/ship-weapon-pack"/>
-    <content type="text">Ship/Weapon Pack went from 1.16.6 to 1.17.0.
-
-- Updated for Starsector 0.98.5a
-- Champion (LG) ordnance points increased to 170 from 150
-- Vulture (LG) ordnance points increased to 125 from 105
-- Vulture (LG) and Vulture (P) supplies to recover (DP) increased to 19 from 17
-- Vulture and Vulture (P) ordnance points increased to 135 from 120
-- Enforcer (LP) supplies to recover (DP) increased to 13 from 11
-- Caliber removed from Hegemony hull list and added to Luddic Church hull list, variants adjusted accordingly
-- Improved Tri-Tachyon doctrine/fleet spawning logic
-  * As a reminder, this mod has a hook that modifies Tri-Tachyon doctrine dynamically to allow spawning additional smaller-sized carriers within fleets that are large enough to spawn an Astral
-  * Eos and Vortex are no longer listed as priority ships
-  * When the hook runs, *all* priority ships are temporarily removed from the Tri-Tachyon faction roster, which allows smaller carriers like Eos and Vortex to spawn
-  * Astral will also spawn (albeit slightly less often) because the hook increases the Carrier doctrine level
-  * Overall effect is that Tri-Tachyon will have the same number of flight decks in the same types of fleets
-  * Special logic if Emergent Threats is active, because that mod (perhaps erroneously) changes the Tri-Tachyon doctrine to make carriers too likely to spawn
-- Ion Torpedo speed reduced to 200 from 300, max range unchanged, handling stats reduced
-- Trebuchet speed reduced to 200 from 350, max range unchanged, handling stats tremendously reduced
-- Trebuchet HP reduced to 225 from 250
-- Heavy Ion Blaster damage &amp; secondary arc damage (but not EMP) reduced to 750 from 1000
-- Plasma Flamer damage reduced to 25 from 30
-- Light Phase Lance flux per second increased to 600 from 550
-- Excelsior's phase cooldown is adjusted to approximately match its original value with Phase Modulation active
-- Slightly adjusted various ship prices and Domain-era part costs
-- Adjusted IBB bounty rewards:
-  * Standard Mode awards fewer credits, retains the guaranteed recovery, and still grants a bonus Story Point with each clear
-  * Survival Mode awards more credits (about the same as the previous version), has no guaranteed recovery of IBB ships whatsoever, and only grants a bonus Story Point on the 1st, 3rd, 6th, 10th, 15th, 21st, and 28th clear
-- Balance adjustments for some IBB ships
-- Using a Story Point to skip an IBB bounty will prevent that bounty from appearing again until *all* un-skipped bounties have been defeated
-  * You will not be prompted to spend a Story Point to skip it when it eventually reappears
-- Removed the frankly kind of unfair lightning gun Hyperion from Duel of the Century (you're fighting 10 frigates rather than 11, now)
-- Adjusted a few tooltips and fixed a few Codex entries
-- Some balance changes for Survival Mode, most notably the IBB changes listed above
-- Fixed some minor AI-related mathematical errors</content>
-  </entry>
-  <entry>
-    <title>Substance.Abuse 1.1.f</title>
-    <id>tag:starmodder,2026:release/substance-abuse/1.1.f</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/substance-abuse"/>
-    <content type="text">Substance.Abuse went from 1.1.e to 1.1.f.
-
-Adjusted - Updated for Starsector 0.98.5a
- Adjusted - Now requires PatchLib
- Adjusted - Minimum consumption per drink 1 -&gt; 0.1 units per day
- Adjusted - Fleets now open one unit at a time, so partly drunk units no longer stay in cargo
- Fixed - Crash after saving when other mods read markets of former colonies (reported by DeCEll-1)
- Drink effects
- Adjusted - Phoenix Stout: Armor regeneration is limited to 200% of max armor per deployment (this is a nerf)
- Fixed - Absynth's OP correction now puts weapons and wings stripped from bought ships into your cargo
- Blackouts
- Adjusted - The first blackout now always gives a free recipe, also in Survival and with a single ship
- Fixed - Blackouts could leave the player in hidden systems deep in the abyss
- Removed - Blackouts wiping what nearby fleets knew about your transponder
- Markets
- Added - Drink tooltips show the monthly crew requirement and drink effects
- Fixed - Drink production no longer makes Light Industry demand extra organics
- Removed - Fullerene Spool on Qaras (new games only, it was free raid loot)
- Survival mode only: Drink effects
- Adjusted - Askonia Sunshine fuel use reduction 25% -&gt; 15%
- Adjusted - Kings Favour crew loss reduction 20% -&gt; 10%
- Fixed - Sweet Freedom now changes tariffs and black market bribes
- Survival mode only: Blackouts
- Adjusted - Blackouts leave you in a system your flagship has the fuel to fly back from
- Adjusted - Blackouts cost a bar tab and some crew instead of giving supplies
- Survival mode only: Markets
- Adjusted - Reduced drink stock on markets to 35% (65% at own colonies)
- Adjusted - Recipes trade at 30% on open markets, full price on black markets</content>
-  </entry>
-  <entry>
-    <title>SWORDS OF KAIROS 0.5</title>
-    <id>tag:starmodder,2026:release/swords-of-kairos-pre-alpha/0.5</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/swords-of-kairos-pre-alpha"/>
-    <content type="text">SWORDS OF KAIROS went from v0.1 to 0.5.
-
-Added 3 "Regalia" variants to each ship, with a special hullmod that boosts various stats unique to each type (but basically always good no matter what build). They can be found in certain faction markets rarely and for an absurd price, but cannot be built. Think of them a late-game credit sink, or a lucky find early and midgame.
-The three variants are:
-&gt;House Dyrnwyn Regalia: Improves CR, armor and flux dissipation, found in Luddic, Pirate and Independent fleets and markets.
-&gt;House Clarent Regalia: Improves CR, top speed and maneuverability, found in Tritach, Pirate and Independent fleets and markets.
-&gt;House Orna Regalia: Improves CR, hull and shield strength / phase cooldown, found in Luddic, Tritach and Independent fleets and markets.
-Added 4 player faction flags, based on the noble Houses, in tasteful player-faction-coded blues.
-
-Added Melusine Prototype Droneship. A fast destroyer with high armor and a large hardpoint (and 5 small turrets), found with the Remnants. Has no Regalia variants.
-
-Added the Viviane-class "Flying City". An all-in-one logistic ship that's main downside is the immense crew requirement it's complete lack of survivability.
-Has a huge mass-driver that can help smash stations, and can be modified to have 5 fighter bays.
-
-Added the Aneirin-class Maintenance Rig. A small freighter with a Salvage Gantry.
-
-Added the Temporal Overclocked hullmod. Gives a small boost to ship system cooldown (does not affect charge-based systems; so Ammo Feeder benefits but HIE does not) for a -15% max CR penalty. Hullmod is relatively cheap, and gives a +10% bonus to flux dissipation when built in. This hullmod is intended to offset the CR bonus given by the Regalia ships, so you still have a reason to use both Crew Training and officers with Combat Readiness on a full regalia fleet.
-
-Added the Couter Gunship. It's almost a bomber. But not quite.
-
-Rebalanced literally everything. Too numerous to outline everything, so I'll paint in broad strokes:
-The weapons now heavily rely on their intended ship systems to be good; the long range guns have great per-hit damage but terrible efficiency (1.1-1.4 flux per damage) and overall dps, and the short range guns have high dps, but their dps falls off hard outside bursts. The long-range weapons really needs the DPS boost, and short range needs the ammo regen.
-
-Reworked the sprites of all ships and guns. (Purely visual change, except for Laudine, Lunette and Guinevere, which were changed substantially.)
-
-Made the Temporal Burst activation sound less annoying.</content>
-  </entry>
-  <entry>
-    <title>Nexerelin 0.12.3b</title>
-    <id>tag:starmodder,2026:release/nexerelin/0.12.3b</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/nexerelin"/>
-    <content type="text">Nexerelin went from 0.12.3 to 0.12.3b.</content>
-  </entry>
-  <entry>
-    <title>Radial.Menu 1.1.a</title>
-    <id>tag:starmodder,2026:release/radial-menu/1.1.a</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/radial-menu"/>
-    <content type="text">Radial.Menu went from 1.0.c to 1.1.a.</content>
-  </entry>
-  <entry>
-    <title>Divisions: Command and Control | Combat AI Overhaul 1.26a</title>
-    <id>tag:starmodder,2026:release/divisions-command-and-control-combat-ai-overhaul/1.26a</id>
-    <updated>2026-11-30T00:00:00Z</updated>
+    <title>Divisions: Command and Control | Combat AI Overhaul 1.25a</title>
+    <id>tag:starmodder,2026:release/divisions-command-and-control-combat-ai-overhaul/1.25a</id>
+    <updated>2026-11-29T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/divisions-command-and-control-combat-ai-overhaul"/>
-    <content type="text">Divisions: Command and Control | Combat AI Overhaul went from 1.25a to 1.26a.
+    <content type="text">Divisions: Command and Control | Combat AI Overhaul went from 1.25 to 1.25a.
 
-Restored compatibility with Advanced Gunnery Control.
- Content aware Convergence OTC flavor text and portraits.</content>
-  </entry>
-  <entry>
-    <title>Detailed Combat Results 6.0.2</title>
-    <id>tag:starmodder,2026:release/detailed-combat-results/6.0.2</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/detailed-combat-results"/>
-    <content type="text">Detailed Combat Results went from 6.0.1 to 6.0.2.
-
-Column titles in the combat report use an antialiased font, easier to read
- New LunaLib setting for the combat report's font size (Small, Normal, Large)
- New "Download as TSV" button on combat reports: saves all of the report's combat data as a .tsv file in saves/common/DetailedCombatResults
- New LunaLib setting "Enforce export size limit": turn it off to export reports larger than the game's 1 MB file limit</content>
-  </entry>
-  <entry>
-    <title>Underworld 1.9.0</title>
-    <id>tag:starmodder,2026:release/underworld/1.9.0</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/underworld"/>
-    <content type="text">Underworld went from 1.8.8 to 1.9.0.
-
-- Updated for Starsector 0.98.5a
-- Updated sprites for Predator, Predator-X, Shark, and Torch (thank you, BigBeans!)
-- Killer Bee is now properly marked as a drone wing
-- Trade fleets resisting extortion no longer continue to attack after being defeated once
-- Removed Cabal custom start (it should have a real faction start now)
-- Starlight Afflictor's mounts are updated to reflect vanilla changes
-- Dragon flux capacity reduced to 12500 from 14000, shield efficiency improved to 1 from 1.2
-- Stalker top speed increased to 55 from 45, two small turrets on the side changed from ballistic to missile with reduced arcs
-- Burst Drive can now be canceled at will
-- Boar now has Degraded Phase Skimmer instead of Burst Drive
-- Barbarian changes:
-  * Has a Damper Field instead of shields
-  * Armor increased to 1650 from 1000
-  * Two small turrets on the left side are changed from ballistic to composite
-  * Top speed is increased to 40 from 35
-  * Ballistic Rangefinder and Ruggedized Construction are built-in
-- Sidecar, Mongrel, and Amalgam changes:
-  * Ruggedized Construction added to Sidecar
-  * Roughly twice as many ordnance points (30 -&gt; 60 for Sidecar, 145 -&gt; 270 for Mongrel, 270 -&gt; 480 for Amalgam)
-  * New built-in Junk Design hullmod that doubles the cost of weapons and increases the number of logistics and built-in hullmods that can be installed by 1 and 2, respectively
-- Cabal Upgrades no longer increases crew casualties
-- Improved Cabal extortion logic (fleets will leave you alone properly if you fast-talk or pay them, unless vengeful)
-- Slightly adjusted various ship prices and Domain-era part costs
-- Various balance changes for Survival Mode, most notably:
-  * More Cabal reputation is required to gain access to special items
-  * Palace fleets emerge half as often
-  * Trader extortion yields less cargo and fewer credits
-  * Automatic scaling of Cabal fleet size is significantly reduced (takes *much* longer and makes less of an impact)
-- Fixed some minor AI-related mathematical errors</content>
+Fixed some deployment bugs that vetoed NPC fleet candidates which could have ended in being soft-locked.</content>
   </entry>
   <entry>
     <title>Emergent Threats 1.5.1</title>
@@ -1041,6 +1083,13 @@ Saves: v1.5.1 should be compatible with v1.1+
 
  Weapons
 -Ion Streamer base cost lowered from 2500 to 2000</content>
+  </entry>
+  <entry>
+    <title>Starsector Language Pack - French 2.1.0</title>
+    <id>tag:starmodder,2026:release/starsector-language-pack-french/2.1.0</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/starsector-language-pack-french"/>
+    <content type="text">Starsector Language Pack - French went from 2.0.15 to 2.1.0.</content>
   </entry>
   <entry>
     <title>Stardust Ventures 0.9.7</title>
@@ -1150,52 +1199,6 @@ Saves: SAVE COMPATIBLE
 -removing .git files for now and for future releases for better trios compatibility (also thanks Ichronosol)</content>
   </entry>
   <entry>
-    <title>Starsector Language Pack - French 2.1.0</title>
-    <id>tag:starmodder,2026:release/starsector-language-pack-french/2.1.0</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/starsector-language-pack-french"/>
-    <content type="text">Starsector Language Pack - French went from 2.0.15 to 2.1.0.</content>
-  </entry>
-  <entry>
-    <title>Divisions: Command and Control | Combat AI Overhaul 1.25a</title>
-    <id>tag:starmodder,2026:release/divisions-command-and-control-combat-ai-overhaul/1.25a</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/divisions-command-and-control-combat-ai-overhaul"/>
-    <content type="text">Divisions: Command and Control | Combat AI Overhaul went from 1.25 to 1.25a.
-
-Fixed some deployment bugs that vetoed NPC fleet candidates which could have ended in being soft-locked.</content>
-  </entry>
-  <entry>
-    <title>Advanced Modifications 1.4.1</title>
-    <id>tag:starmodder,2026:release/advanced-modifications/1.4.1</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/advanced-modifications"/>
-    <content type="text">Advanced Modifications went from 1.4 to 1.4.1.
-
--Added a new Hullmod category "Flux Manipulation Systems", Hullmods within this category are incompatible with each others.
- -The following Hullmods are now considered "Flux Manipulation Systems":
- Flux Core Overdrive.
- Thermal Conduits.
- Fusion cores.
- - Flux Core Overdrive:
- Alpha upgrade damage per hit is now capped at 600 (1200dps total).
- - Flux Shield Matrix:
- Fixed a crash when used with Delta upgrade on ships that had their shields removed.</content>
-  </entry>
-  <entry>
-    <title>San-Iris Federation 1.1.1</title>
-    <id>tag:starmodder,2026:release/san-iris-federation/1.1.1</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/san-iris-federation"/>
-    <content type="text">San-Iris Federation went from 1.1.0 to 1.1.1.
-
-Saves: Not save compatible with previous version
-
-Two new mech
-Improved visuals of all ship sprites
-Updated to latest game version</content>
-  </entry>
-  <entry>
     <title>Prismatic Kites 0.2.3</title>
     <id>tag:starmodder,2026:release/prismatic-kites-v/0.2.3</id>
     <updated>2026-11-28T00:00:00Z</updated>
@@ -1216,13 +1219,24 @@ Saves: SAVE COMPATIBLE
 -changed Mega-Kite line speed values</content>
   </entry>
   <entry>
-    <title>GraphicsLib 1.12.4</title>
-    <id>tag:starmodder,2026:release/graphicslib/1.12.4</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/graphicslib"/>
-    <content type="text">GraphicsLib went from 1.12.3 to 1.12.4.
+    <title>San-Iris Federation 1.1.1</title>
+    <id>tag:starmodder,2026:release/san-iris-federation/1.1.1</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/san-iris-federation"/>
+    <content type="text">San-Iris Federation went from 1.1.0 to 1.1.1.
 
-Fixed asteroid rendering (no idea why it broke)</content>
+Saves: Not save compatible with previous version
+
+Two new mech
+Improved visuals of all ship sprites
+Updated to latest game version</content>
+  </entry>
+  <entry>
+    <title>prv Starworks 29</title>
+    <id>tag:starmodder,2026:release/prv-starworks/29</id>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/prv-starworks"/>
+    <content type="text">prv Starworks went from v28.6 to 29.</content>
   </entry>
   <entry>
     <title>Advanced Modifications 1.4</title>
@@ -1248,13 +1262,6 @@ Fixed asteroid rendering (no idea why it broke)</content>
  -Tooltip changes and code optimizations.</content>
   </entry>
   <entry>
-    <title>prv Starworks 29</title>
-    <id>tag:starmodder,2026:release/prv-starworks/29</id>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/prv-starworks"/>
-    <content type="text">prv Starworks went from v28.6 to 29.</content>
-  </entry>
-  <entry>
     <title>Divisions: Command and Control | Combat AI Overhaul 1.25</title>
     <id>tag:starmodder,2026:release/divisions-command-and-control-combat-ai-overhaul/1.25</id>
     <updated>2026-11-27T00:00:00Z</updated>
@@ -1275,6 +1282,15 @@ The same behaviors with D:CC in vanilla can now be seen while using it alongside
  Auto-assign logic now prefers to group the same hulls together in a division rather than distributing ships randomly.</content>
   </entry>
   <entry>
+    <title>GraphicsLib 1.12.4</title>
+    <id>tag:starmodder,2026:release/graphicslib/1.12.4</id>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/graphicslib"/>
+    <content type="text">GraphicsLib went from 1.12.3 to 1.12.4.
+
+Fixed asteroid rendering (no idea why it broke)</content>
+  </entry>
+  <entry>
     <title>Play HQ 1.7.8 [Mod] 1.7.8</title>
     <id>tag:starmodder,2026:release/play-hq-1-7-2-mod/1.7.8</id>
     <updated>2026-11-27T00:00:00Z</updated>
@@ -1292,17 +1308,6 @@ Fixed structures other then the Player HQ structures showing up in the Player HQ
     <content type="text">Battlefleets of the Gothic Sector went from 0.5.3 to 0.5.4.</content>
   </entry>
   <entry>
-    <title>SpeedUp 1.3.0</title>
-    <id>tag:starmodder,2026:release/speedup/1.3.0</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/speedup"/>
-    <content type="text">SpeedUp went from 1.2.2 to 1.3.0.
-
-- Updated for Starsector 0.98.5a
-- No longer incorrectly active on the title screen, in certain cases
-- Added LunaLib support for configuring hotkeys</content>
-  </entry>
-  <entry>
     <title>Advanced Modifications 1.3.1</title>
     <id>tag:starmodder,2026:release/advanced-modifications/1.3.1</id>
     <updated>2026-11-26T00:00:00Z</updated>
@@ -1310,6 +1315,30 @@ Fixed structures other then the Player HQ structures showing up in the Player HQ
     <content type="text">Advanced Modifications went from 1.2a to 1.3.1.
 
 Crash hotfix.</content>
+  </entry>
+  <entry>
+    <title>Wide Horizons 1.5.1b</title>
+    <id>tag:starmodder,2026:release/wide-horizons/1.5.1b</id>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/wide-horizons"/>
+    <content type="text">Wide Horizons went from 1.5.1a to 1.5.1b.
+
+Save compatible with 1.5.x
+
+Modified:
+    Backward compatibility added to version 0.98a-RC8.
+    Music pool function adapted for backward compatibility.
+    Coronal Hypershunt counts now scale with the number of constellations in new campaigns.
+    Added system support for the "Blue Moon Syndicate" mod.
+
+Fixed:
+    Abyss encounters and system detection now follow vanilla rules while respecting the configured Abyss scaling.
+    Loading a campaign now removes outdated Abyss encounter sources left behind by Wide Horizons.
+    Fixed an Abyss scaling issue when combining the 50% sector preset with maximum Abyss scaling.
+    Fixed the encounter with the Quantum Entity; it now occurs much less frequently.
+
+Note:
+    I'm counting on your feedback to help me adjust the default settings for the current system sizes.</content>
   </entry>
   <entry>
     <title>Carter's Freetraders 3.3.3</title>
@@ -1342,55 +1371,6 @@ Saves: Save game compatible
     <content type="text">Diable Avionics-Joestar edition went from v2.9.5 to 2.9.6.
 
 Saves: (Should be Save comp if you are/were using the previous version before)</content>
-  </entry>
-  <entry>
-    <title>Wide Horizons 1.5.1b</title>
-    <id>tag:starmodder,2026:release/wide-horizons/1.5.1b</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/wide-horizons"/>
-    <content type="text">Wide Horizons went from 1.5.1a to 1.5.1b.
-
-Save compatible with 1.5.x
-
-Modified:
-    Backward compatibility added to version 0.98a-RC8.
-    Music pool function adapted for backward compatibility.
-    Coronal Hypershunt counts now scale with the number of constellations in new campaigns.
-    Added system support for the "Blue Moon Syndicate" mod.
-
-Fixed:
-    Abyss encounters and system detection now follow vanilla rules while respecting the configured Abyss scaling.
-    Loading a campaign now removes outdated Abyss encounter sources left behind by Wide Horizons.
-    Fixed an Abyss scaling issue when combining the 50% sector preset with maximum Abyss scaling.
-    Fixed the encounter with the Quantum Entity; it now occurs much less frequently.
-
-Note:
-    I'm counting on your feedback to help me adjust the default settings for the current system sizes.</content>
-  </entry>
-  <entry>
-    <title>Terraforming and Station Construction 11.0.0</title>
-    <id>tag:starmodder,2026:release/terraforming-and-station-construction/11.0.0</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/terraforming-and-station-construction"/>
-    <content type="text">Terraforming and Station Construction went from 10.2.0 to 11.0.0.
-
-Saves: not backwards compatible
-
-- Removed Domain-era artifacts and replaced them with a new commodity, hyperlattice alloys. This is purely a cosmetic change and underlying mechanics are not modified. (See my post here for an explanation of why I made this change. For those who would prefer not to see hyperlattice alloys content, disable the Domain Archaeology building using the LunaLib settings.)
-- Building Domain-tech stable location structures now requires Domain-grade parts, not hyperlattice alloys.
-- Stellar Reflector Array no longer requires hyperlattice alloys.
-- Updated the descriptions and artwork for several buildings.
-- Hydroponics is now enabled by default.
-- Hydroponics base food production is now (colony size - 2) instead of (colony size).</content>
-  </entry>
-  <entry>
-    <title>GraphicsLib 1.12.3</title>
-    <id>tag:starmodder,2026:release/graphicslib/1.12.3</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/graphicslib"/>
-    <content type="text">GraphicsLib went from 1.12.2 to 1.12.3.
-
-Updated for Starsector 0.98.5a</content>
   </entry>
   <entry>
     <title>Wingman Project: Online Combat Co-op battles for Starsector.(BETA) 0.9.4-beta</title>
@@ -1428,15 +1408,6 @@ Saves: host and joiners need the same game build and this version, 0.9.3 can't p
  [FIX] Arma Armatura mechs changing hull size mid-battle.</content>
   </entry>
   <entry>
-    <title>Audio Plus 1.2.4</title>
-    <id>tag:starmodder,2026:release/audio-plus/1.2.4</id>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/audio-plus"/>
-    <content type="text">Audio Plus went from 1.2.3 to 1.2.4.
-
-Updated for Starsector 0.98.5a</content>
-  </entry>
-  <entry>
     <title>Leading Pip 1.11.0</title>
     <id>tag:starmodder,2026:release/leading-pip/1.11.0</id>
     <updated>2026-11-26T00:00:00Z</updated>
@@ -1449,6 +1420,51 @@ Updated for Starsector 0.98.5a</content>
 - Added new option to attempt drawing pips for guided missiles, the same way they are drawn for rocket-type missiles
   * Usually pointless, but sometimes helpful for missiles with very poor guidance
   * Applies to: MISSILE, MIRV, CIRCLE_TARGET, HEATSEEKER, MISSILE_TWO_STAGE_SECOND_UNGUIDED</content>
+  </entry>
+  <entry>
+    <title>Audio Plus 1.2.4</title>
+    <id>tag:starmodder,2026:release/audio-plus/1.2.4</id>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/audio-plus"/>
+    <content type="text">Audio Plus went from 1.2.3 to 1.2.4.
+
+Updated for Starsector 0.98.5a</content>
+  </entry>
+  <entry>
+    <title>SpeedUp 1.3.0</title>
+    <id>tag:starmodder,2026:release/speedup/1.3.0</id>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/speedup"/>
+    <content type="text">SpeedUp went from 1.2.2 to 1.3.0.
+
+- Updated for Starsector 0.98.5a
+- No longer incorrectly active on the title screen, in certain cases
+- Added LunaLib support for configuring hotkeys</content>
+  </entry>
+  <entry>
+    <title>Terraforming and Station Construction 11.0.0</title>
+    <id>tag:starmodder,2026:release/terraforming-and-station-construction/11.0.0</id>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/terraforming-and-station-construction"/>
+    <content type="text">Terraforming and Station Construction went from 10.2.0 to 11.0.0.
+
+Saves: not backwards compatible
+
+- Removed Domain-era artifacts and replaced them with a new commodity, hyperlattice alloys. This is purely a cosmetic change and underlying mechanics are not modified. (See my post here for an explanation of why I made this change. For those who would prefer not to see hyperlattice alloys content, disable the Domain Archaeology building using the LunaLib settings.)
+- Building Domain-tech stable location structures now requires Domain-grade parts, not hyperlattice alloys.
+- Stellar Reflector Array no longer requires hyperlattice alloys.
+- Updated the descriptions and artwork for several buildings.
+- Hydroponics is now enabled by default.
+- Hydroponics base food production is now (colony size - 2) instead of (colony size).</content>
+  </entry>
+  <entry>
+    <title>GraphicsLib 1.12.3</title>
+    <id>tag:starmodder,2026:release/graphicslib/1.12.3</id>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/graphicslib"/>
+    <content type="text">GraphicsLib went from 1.12.2 to 1.12.3.
+
+Updated for Starsector 0.98.5a</content>
   </entry>
   <entry>
     <title>Prismatic Kites 0.2.2</title>
@@ -1474,24 +1490,6 @@ Saves: SAVE COMPATIBLE
     <content type="text">Secrets of the Frontier went from 0.15.2 to 0.15.3.</content>
   </entry>
   <entry>
-    <title>NPC SMods 1.1.0</title>
-    <id>tag:starmodder,2026:release/npc-smods/1.1.0</id>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/npc-smods"/>
-    <content type="text">NPC SMods went from 1.0.6a to 1.1.0.
-
-Saves: For best results, befor updating fully remove the old mod version and keep it until basic functionality of the new version is confirmed!</content>
-  </entry>
-  <entry>
-    <title>Prismatic Kites 0.2.0</title>
-    <id>tag:starmodder,2026:release/prismatic-kites-v/0.2.0</id>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/prismatic-kites-v"/>
-    <content type="text">Prismatic Kites went from v0.1.1 to 0.2.0.
-
-Saves: SAVE INCOMPATIBLE</content>
-  </entry>
-  <entry>
     <title>Detailed Combat Results 6.0.1</title>
     <id>tag:starmodder,2026:release/detailed-combat-results/6.0.1</id>
     <updated>2026-11-24T00:00:00Z</updated>
@@ -1504,13 +1502,6 @@ PD weapons that only shot down missiles or fighters are no longer hidden from th
  Ships killed or assisted are drawn with their modules</content>
   </entry>
   <entry>
-    <title>Guarantee Rare Items 0.6.1</title>
-    <id>tag:starmodder,2026:release/guarantee-rare-items/0.6.1</id>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/guarantee-rare-items"/>
-    <content type="text">Guarantee Rare Items went from 0.5.0 to 0.6.1.</content>
-  </entry>
-  <entry>
     <title>Lion's Guard Extras &amp; Decommissioning 1.1.0</title>
     <id>tag:starmodder,2026:release/lion-s-guard-extras/1.1.0</id>
     <updated>2026-11-24T00:00:00Z</updated>
@@ -1518,6 +1509,31 @@ PD weapons that only shot down missiles or fighters are no longer hidden from th
     <content type="text">Lion's Guard Extras &amp; Decommissioning went from 1.0.2 to 1.1.0.
 
 Added Agreus breaker's yard selling Lion's Guard ships after the Diktat collapses.</content>
+  </entry>
+  <entry>
+    <title>Prismatic Kites 0.2.0</title>
+    <id>tag:starmodder,2026:release/prismatic-kites-v/0.2.0</id>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/prismatic-kites-v"/>
+    <content type="text">Prismatic Kites went from v0.1.1 to 0.2.0.
+
+Saves: SAVE INCOMPATIBLE</content>
+  </entry>
+  <entry>
+    <title>Guarantee Rare Items 0.6.1</title>
+    <id>tag:starmodder,2026:release/guarantee-rare-items/0.6.1</id>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/guarantee-rare-items"/>
+    <content type="text">Guarantee Rare Items went from 0.5.0 to 0.6.1.</content>
+  </entry>
+  <entry>
+    <title>NPC SMods 1.1.0</title>
+    <id>tag:starmodder,2026:release/npc-smods/1.1.0</id>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/npc-smods"/>
+    <content type="text">NPC SMods went from 1.0.6a to 1.1.0.
+
+Saves: For best results, befor updating fully remove the old mod version and keep it until basic functionality of the new version is confirmed!</content>
   </entry>
   <entry>
     <title>Terraforming and Station Construction 10.2.0</title>
@@ -1540,6 +1556,35 @@ Saves: not backwards compatible
     <content type="text">Battlegroup XVI went from 1.0.4 to 1.0.5.</content>
   </entry>
   <entry>
+    <title>Nexerelin 0.12.3</title>
+    <id>tag:starmodder,2026:release/nexerelin/0.12.3</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/nexerelin"/>
+    <content type="text">Nexerelin went from 0.12.2d to 0.12.3.</content>
+  </entry>
+  <entry>
+    <title>Frontier Cooperations Ship Pack 0.1.0</title>
+    <id>tag:starmodder,2026:release/frontier-cooperations-ship-pack/0.1.0</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/frontier-cooperations-ship-pack"/>
+    <content type="text">Frontier Cooperations Ship Pack went from 0.0.2c to 0.1.0.
+
+Saves: If you had an older version installed it is fine for your save unless otherwise stated to update; following the guidlines laid out in the next sentence. Updates are save compatible unless stated otherwise.</content>
+  </entry>
+  <entry>
+    <title>Better Combat 0.5.4</title>
+    <id>tag:starmodder,2026:release/better-combat/0.5.4</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/better-combat"/>
+    <content type="text">Better Combat went from 0.5.1 to 0.5.4.
+
+changed DEM beam stats to be based on the DEM beam id in custom stats
+   disabled custom stats for size, tech type, and weapon tags for using the missile stats because missiles can be on multiple weapons.
+   changed missile modification so launch speed is consistently applied, where previously it was not.
+   modified AI hints along with increased system speed for better use by the AI
+   updated to be on Starsector version 0.98.5a</content>
+  </entry>
+  <entry>
     <title>Celestial Orbits 1.2.1</title>
     <id>tag:starmodder,2026:release/celestial-orbits/1.2.1</id>
     <updated>2026-11-23T00:00:00Z</updated>
@@ -1556,40 +1601,11 @@ Saves: not backwards compatible
 Saves: For best results befor updates fully remove the old mod version and back it up, until basic functionality of the new version is confirmed!</content>
   </entry>
   <entry>
-    <title>Frontier Cooperations Ship Pack 0.1.0</title>
-    <id>tag:starmodder,2026:release/frontier-cooperations-ship-pack/0.1.0</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/frontier-cooperations-ship-pack"/>
-    <content type="text">Frontier Cooperations Ship Pack went from 0.0.2c to 0.1.0.
-
-Saves: If you had an older version installed it is fine for your save unless otherwise stated to update; following the guidlines laid out in the next sentence. Updates are save compatible unless stated otherwise.</content>
-  </entry>
-  <entry>
-    <title>Nexerelin 0.12.3</title>
-    <id>tag:starmodder,2026:release/nexerelin/0.12.3</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/nexerelin"/>
-    <content type="text">Nexerelin went from 0.12.2d to 0.12.3.</content>
-  </entry>
-  <entry>
     <title>Strike Craft Expansion 2.1.0</title>
     <id>tag:starmodder,2026:release/strike-craft-expansion/2.1.0</id>
     <updated>2026-11-23T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/strike-craft-expansion"/>
     <content type="text">Strike Craft Expansion went from 2.0.5g to 2.1.0.</content>
-  </entry>
-  <entry>
-    <title>Better Combat 0.5.4</title>
-    <id>tag:starmodder,2026:release/better-combat/0.5.4</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/better-combat"/>
-    <content type="text">Better Combat went from 0.5.1 to 0.5.4.
-
-changed DEM beam stats to be based on the DEM beam id in custom stats
-   disabled custom stats for size, tech type, and weapon tags for using the missile stats because missiles can be on multiple weapons.
-   changed missile modification so launch speed is consistently applied, where previously it was not.
-   modified AI hints along with increased system speed for better use by the AI
-   updated to be on Starsector version 0.98.5a</content>
   </entry>
   <entry>
     <title>Faces in the Void 0.75</title>
@@ -1614,6 +1630,25 @@ Starsector 0.98.5a compatible
         Removed more bloom. Continuing to find more... so much bloom...</content>
   </entry>
   <entry>
+    <title>ED Shipyard 2.8.1</title>
+    <id>tag:starmodder,2026:release/ed-shipyard/2.8.1</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/ed-shipyard"/>
+    <content type="text">ED Shipyard went from 2.8.0 to 2.8.1.
+
+- Various bug fixes
+- Changes to be in line with "extended/survival" mode
+- Improved Tyrant Maw visuals and AI
+- Newfoundland (Train) has a much improved AI
+- Retriever (Repair ship) has a much improved AI
+- Saluki-X
+  - Better Phase Performance
+  - Recovery costs story points
+- Safety Removal now also raises the ship's crew salaries
+- Balancing pass on Papillion missile bomber (nerfed)
+- Plasma Drive reworked to be more of a general movement system to support a stick-and-move play style</content>
+  </entry>
+  <entry>
     <title>Weapon Tooltip Preview - Pew pew on the fly 0.4.2</title>
     <id>tag:starmodder,2026:release/weapon-tooltip-preview-pew-pew-on-the-fly/0.4.2</id>
     <updated>2026-11-22T00:00:00Z</updated>
@@ -1635,39 +1670,11 @@ Starsector 0.98.5a compatible
     <content type="text">Sea of Stars went from 0.6.0 to 0.6.6.</content>
   </entry>
   <entry>
-    <title>ED Shipyard 2.8.1</title>
-    <id>tag:starmodder,2026:release/ed-shipyard/2.8.1</id>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/ed-shipyard"/>
-    <content type="text">ED Shipyard went from 2.8.0 to 2.8.1.
-
-- Various bug fixes
-- Changes to be in line with "extended/survival" mode
-- Improved Tyrant Maw visuals and AI
-- Newfoundland (Train) has a much improved AI
-- Retriever (Repair ship) has a much improved AI
-- Saluki-X
-  - Better Phase Performance
-  - Recovery costs story points
-- Safety Removal now also raises the ship's crew salaries
-- Balancing pass on Papillion missile bomber (nerfed)
-- Plasma Drive reworked to be more of a general movement system to support a stick-and-move play style</content>
-  </entry>
-  <entry>
     <title>Hull Mod Industrial Services 1.1.0</title>
     <id>tag:starmodder,2026:release/hull-mod-industrial-services/1.1.0</id>
     <updated>2026-11-21T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/hull-mod-industrial-services"/>
     <content type="text">Hull Mod Industrial Services went from 1.0.9 to 1.1.0.</content>
-  </entry>
-  <entry>
-    <title>Truly Automated Ships 2.0.1</title>
-    <id>tag:starmodder,2026:release/truly-automated-ships/2.0.1</id>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/truly-automated-ships"/>
-    <content type="text">Truly Automated Ships went from v2.0 to 2.0.1.
-
-Ensured the mod works with the new game version 0.98.5a-RC8</content>
   </entry>
   <entry>
     <title>Phase Shunt 0.0.5</title>
@@ -1689,30 +1696,13 @@ added custom hullmod icon</content>
 Saves: Save compatible</content>
   </entry>
   <entry>
-    <title>Limiting Conditions 1.0.1</title>
-    <id>tag:starmodder,2026:release/limiting-conditions/1.0.1</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/limiting-conditions"/>
-    <content type="text">Limiting Conditions went from 1.0.0 to 1.0.1.
+    <title>Truly Automated Ships 2.0.1</title>
+    <id>tag:starmodder,2026:release/truly-automated-ships/2.0.1</id>
+    <updated>2026-11-21T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/truly-automated-ships"/>
+    <content type="text">Truly Automated Ships went from v2.0 to 2.0.1.
 
-Update to 0.98.5a</content>
-  </entry>
-  <entry>
-    <title>Celestial Orbits 1.2.0</title>
-    <id>tag:starmodder,2026:release/celestial-orbits/1.2.0</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/celestial-orbits"/>
-    <content type="text">Celestial Orbits went from 1.1.0 to 1.2.0.</content>
-  </entry>
-  <entry>
-    <title>Free Cam 2025 0.3.2</title>
-    <id>tag:starmodder,2026:release/free-cam-2025/0.3.2</id>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/free-cam-2025"/>
-    <content type="text">Free Cam 2025 went from 0.2.4 to 0.3.2.
-
-added texture and frame buffer unloading
-made FOG_FADE_DISTANCE not require restart</content>
+Ensured the mod works with the new game version 0.98.5a-RC8</content>
   </entry>
   <entry>
     <title>Planetary Shield: Access Control 1.8</title>
@@ -1748,6 +1738,22 @@ Saves: Save compatibility: v2.3.2 or later
     <content type="text">D-MOD Services went from v3.2.0 to 4.0.0.</content>
   </entry>
   <entry>
+    <title>Limiting Conditions 1.0.1</title>
+    <id>tag:starmodder,2026:release/limiting-conditions/1.0.1</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/limiting-conditions"/>
+    <content type="text">Limiting Conditions went from 1.0.0 to 1.0.1.
+
+Update to 0.98.5a</content>
+  </entry>
+  <entry>
+    <title>Celestial Orbits 1.2.0</title>
+    <id>tag:starmodder,2026:release/celestial-orbits/1.2.0</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/celestial-orbits"/>
+    <content type="text">Celestial Orbits went from 1.1.0 to 1.2.0.</content>
+  </entry>
+  <entry>
     <title>RetroLib 1.1.2</title>
     <id>tag:starmodder,2026:release/retrolib/1.1.2</id>
     <updated>2026-11-20T00:00:00Z</updated>
@@ -1763,11 +1769,35 @@ Saves: Save compatibility: v2.3.2 or later
  - Removed a bunch of retrofit specs that got missed when RetroLib split out from Roider Union</content>
   </entry>
   <entry>
+    <title>Free Cam 2025 0.3.2</title>
+    <id>tag:starmodder,2026:release/free-cam-2025/0.3.2</id>
+    <updated>2026-11-20T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/free-cam-2025"/>
+    <content type="text">Free Cam 2025 went from 0.2.4 to 0.3.2.
+
+added texture and frame buffer unloading
+made FOG_FADE_DISTANCE not require restart</content>
+  </entry>
+  <entry>
     <title>3D Sector 0.3.8.2</title>
     <id>tag:starmodder,2026:release/3d-sector-2/0.3.8.2</id>
     <updated>2026-11-19T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/3d-sector-2"/>
     <content type="text">3D Sector went from 0.3.8 to 0.3.8.2.</content>
+  </entry>
+  <entry>
+    <title>Survival Dial 0.1.3</title>
+    <id>tag:starmodder,2026:release/survival-dial/0.1.3</id>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/survival-dial"/>
+    <content type="text">Survival Dial went from 0.1.2 to 0.1.3.</content>
+  </entry>
+  <entry>
+    <title>Fast Rendering 1.0.2</title>
+    <id>tag:starmodder,2026:release/fast-rendering/1.0.2</id>
+    <updated>2026-11-19T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/fast-rendering"/>
+    <content type="text">Fast Rendering went from 1.0.1 to 1.0.2.</content>
   </entry>
   <entry>
     <title>Unthemed Weapons Collection 0.7.6</title>
@@ -1793,18 +1823,37 @@ Arkoship compat
 Roider station compat</content>
   </entry>
   <entry>
-    <title>Fast Rendering 1.0.2</title>
-    <id>tag:starmodder,2026:release/fast-rendering/1.0.2</id>
-    <updated>2026-11-19T00:00:00Z</updated>
+    <title>Fast Rendering 1.0.1</title>
+    <id>tag:starmodder,2026:release/fast-rendering/1.0.1</id>
+    <updated>2026-11-18T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/fast-rendering"/>
-    <content type="text">Fast Rendering went from 1.0.1 to 1.0.2.</content>
+    <content type="text">Fast Rendering went from 1.0.0 to 1.0.1.</content>
   </entry>
   <entry>
-    <title>Survival Dial 0.1.3</title>
-    <id>tag:starmodder,2026:release/survival-dial/0.1.3</id>
-    <updated>2026-11-19T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/survival-dial"/>
-    <content type="text">Survival Dial went from 0.1.2 to 0.1.3.</content>
+    <title>Terraforming Made Easy 2.10.6</title>
+    <id>tag:starmodder,2026:release/terraforming-made-easy/2.10.6</id>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/terraforming-made-easy"/>
+    <content type="text">Terraforming Made Easy went from 2.9.8 to 2.10.6.</content>
+  </entry>
+  <entry>
+    <title>Rise of the Concordact Navy 0.3.0</title>
+    <id>tag:starmodder,2026:release/rise-of-the-concordact-navy/0.3.0</id>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/rise-of-the-concordact-navy"/>
+    <content type="text">Rise of the Concordact Navy went from 0.2.0 to 0.3.0.
+
+Saves: new save required
+
+- Added four new Concordact Navy ships: The Henki (CN), Bathory (CN) (courtesy of Amazigh's Ship Foundry, go check it out!), Victory (CN) and Vulture (CN) (thank you Dark.Revenant and Gwyvern for permission!)
+- Added three new auxiliary ships: Dram (CN), Phaeton (CN), and Prometheus (CN) (both these and the existing Atlas (CN) and Buffalo (CN) have been recategorised under the 'Concordact Auxiliary'.)
+- Removed Odyssey (CN) and Sunder (CN): Didn't feel like they fit the lineup anymore. But don't worry! If you did like them, they'll be returning in a bonus pack down the line.
+- Updated star systems: Aegeir is looking fresher and there's been some minor improvements across the board.
+Recategorised the Radiant (CN): now acquired via the Lazarus Site, no longer spawns in Concordact fleets
+ - Added Scintilla (LD): acquired via the Lazarus Site
+ - Added new [VERY REDACTED] weapons: acquired via the Lazarus Site
+ - Updated sprites for [VERY REDACTED] ships for sale at the Lazarus Site
+- General bug fixes</content>
   </entry>
   <entry>
     <title>Emergent Threats 1.5.0</title>
@@ -1828,13 +1877,6 @@ Saves: v1.5.0 should be compatible with v1.1+
     <content type="text">EventLogger went from 1.5.2 to 1.6.1.</content>
   </entry>
   <entry>
-    <title>Terraforming Made Easy 2.10.6</title>
-    <id>tag:starmodder,2026:release/terraforming-made-easy/2.10.6</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/terraforming-made-easy"/>
-    <content type="text">Terraforming Made Easy went from 2.9.8 to 2.10.6.</content>
-  </entry>
-  <entry>
     <title>Divisions: Command and Control | Combat AI Overhaul 1.2a</title>
     <id>tag:starmodder,2026:release/divisions-command-and-control-combat-ai-overhaul/1.2a</id>
     <updated>2026-11-18T00:00:00Z</updated>
@@ -1842,32 +1884,6 @@ Saves: v1.5.0 should be compatible with v1.1+
     <content type="text">Divisions: Command and Control | Combat AI Overhaul went from 1.1.2c to 1.2a.
 
 Restored default Simulation deployment window.</content>
-  </entry>
-  <entry>
-    <title>Fast Rendering 1.0.1</title>
-    <id>tag:starmodder,2026:release/fast-rendering/1.0.1</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/fast-rendering"/>
-    <content type="text">Fast Rendering went from 1.0.0 to 1.0.1.</content>
-  </entry>
-  <entry>
-    <title>Rise of the Concordact Navy 0.3.0</title>
-    <id>tag:starmodder,2026:release/rise-of-the-concordact-navy/0.3.0</id>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/rise-of-the-concordact-navy"/>
-    <content type="text">Rise of the Concordact Navy went from 0.2.0 to 0.3.0.
-
-Saves: new save required
-
-- Added four new Concordact Navy ships: The Henki (CN), Bathory (CN) (courtesy of Amazigh's Ship Foundry, go check it out!), Victory (CN) and Vulture (CN) (thank you Dark.Revenant and Gwyvern for permission!)
-- Added three new auxiliary ships: Dram (CN), Phaeton (CN), and Prometheus (CN) (both these and the existing Atlas (CN) and Buffalo (CN) have been recategorised under the 'Concordact Auxiliary'.)
-- Removed Odyssey (CN) and Sunder (CN): Didn't feel like they fit the lineup anymore. But don't worry! If you did like them, they'll be returning in a bonus pack down the line.
-- Updated star systems: Aegeir is looking fresher and there's been some minor improvements across the board.
-Recategorised the Radiant (CN): now acquired via the Lazarus Site, no longer spawns in Concordact fleets
- - Added Scintilla (LD): acquired via the Lazarus Site
- - Added new [VERY REDACTED] weapons: acquired via the Lazarus Site
- - Updated sprites for [VERY REDACTED] ships for sale at the Lazarus Site
-- General bug fixes</content>
   </entry>
   <entry>
     <title>Kazeron Navarchy 1.8.1</title>
@@ -1880,30 +1896,14 @@ Recategorised the Radiant (CN): now acquired via the Lazarus Site, no longer spa
 - Fixed PL fighters being duplicated as ship BP</content>
   </entry>
   <entry>
-    <title>Hostile Intercept 1.6.2</title>
-    <id>tag:starmodder,2026:release/hostile-intercept-and-autopause/1.6.2</id>
+    <title>More Bar Missions 0.0.8</title>
+    <id>tag:starmodder,2026:release/more-bar-missions/0.0.8</id>
     <updated>2026-11-17T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/hostile-intercept-and-autopause"/>
-    <content type="text">Hostile Intercept went from 1.6.0 to 1.6.2.
+    <link rel="alternate" type="text/html" href="index.html#/mods/more-bar-missions"/>
+    <content type="text">More Bar Missions went from 0.0.7 to 0.0.8.
 
-- Update to 0.98.5a
-- Fixed a hard LunaLib dependency</content>
-  </entry>
-  <entry>
-    <title>Logistics Notifications 1.7.3</title>
-    <id>tag:starmodder,2026:release/logistics-notifications/1.7.3</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/logistics-notifications"/>
-    <content type="text">Logistics Notifications went from 1.7.2 to 1.7.3.
-
-Update to 0.98.5</content>
-  </entry>
-  <entry>
-    <title>Caymon's Ship Pack 1.2.6</title>
-    <id>tag:starmodder,2026:release/caymon-s-ship-pack/1.2.6</id>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/caymon-s-ship-pack"/>
-    <content type="text">Caymon's Ship Pack went from 1.2.5 to 1.2.6.</content>
+- added a console command (mbm_Missions) to list supported missions and force mission to be active
+- fixed an issue with DeliveryBarEvent (old-style delivery event) not showing up as frequently as expected</content>
   </entry>
   <entry>
     <title>Wide Horizons 1.5.1a</title>
@@ -1934,50 +1934,53 @@ Strange Hyperspace and Black Project mission entries now show their faction cres
 Black Project now marks the correct destination for each leg and clears the marker when the deadline expires.</content>
   </entry>
   <entry>
-    <title>More Bar Missions 0.0.8</title>
-    <id>tag:starmodder,2026:release/more-bar-missions/0.0.8</id>
+    <title>Logistics Notifications 1.7.3</title>
+    <id>tag:starmodder,2026:release/logistics-notifications/1.7.3</id>
     <updated>2026-11-17T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/more-bar-missions"/>
-    <content type="text">More Bar Missions went from 0.0.7 to 0.0.8.
+    <link rel="alternate" type="text/html" href="index.html#/mods/logistics-notifications"/>
+    <content type="text">Logistics Notifications went from 1.7.2 to 1.7.3.
 
-- added a console command (mbm_Missions) to list supported missions and force mission to be active
-- fixed an issue with DeliveryBarEvent (old-style delivery event) not showing up as frequently as expected</content>
+Update to 0.98.5</content>
   </entry>
   <entry>
-    <title>Ore Refinery 1.0.1</title>
-    <id>tag:starmodder,2026:release/ore-refinery/1.0.1</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/ore-refinery"/>
-    <content type="text">Ore Refinery went from 1.0 to 1.0.1.
+    <title>Hostile Intercept 1.6.2</title>
+    <id>tag:starmodder,2026:release/hostile-intercept-and-autopause/1.6.2</id>
+    <updated>2026-11-17T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/hostile-intercept-and-autopause"/>
+    <content type="text">Hostile Intercept went from 1.6.0 to 1.6.2.
 
-Saves: Save game compatible</content>
+- Update to 0.98.5a
+- Fixed a hard LunaLib dependency</content>
   </entry>
   <entry>
-    <title>Hiver Swarm 1.3.8</title>
-    <id>tag:starmodder,2026:release/hiver-swarm/1.3.8</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/hiver-swarm"/>
-    <content type="text">Hiver Swarm went from 1.3.7 to 1.3.8.
-
-Saves: Save compatible
-
--Updated the mod for 0.98.5a-RC3 compatibility</content>
+    <title>Caymon's Ship Pack 1.2.6</title>
+    <id>tag:starmodder,2026:release/caymon-s-ship-pack/1.2.6</id>
+    <updated>2026-11-17T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/caymon-s-ship-pack"/>
+    <content type="text">Caymon's Ship Pack went from 1.2.5 to 1.2.6.</content>
   </entry>
   <entry>
-    <title>Demand Indicators 1.0.g</title>
-    <id>tag:starmodder,2026:release/demand-indicators/1.0.g</id>
+    <title>Progressive S-Mods 1.2.1</title>
+    <id>tag:starmodder,2026:release/progressive-s-mods/1.2.1</id>
     <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/demand-indicators"/>
-    <content type="text">Demand Indicators went from 1.0.f to 1.0.g.</content>
+    <link rel="alternate" type="text/html" href="index.html#/mods/progressive-s-mods"/>
+    <content type="text">Progressive S-Mods went from 1.2.0 to 1.2.1.</content>
   </entry>
   <entry>
-    <title>ClearCommands 1.0.h</title>
-    <id>tag:starmodder,2026:release/clearcommands/1.0.h</id>
+    <title>Kaleidoscope 1.0.f</title>
+    <id>tag:starmodder,2026:release/kaleidoscope/1.0.f</id>
     <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/clearcommands"/>
-    <content type="text">ClearCommands went from 1.0.g to 1.0.h.
+    <link rel="alternate" type="text/html" href="index.html#/mods/kaleidoscope"/>
+    <content type="text">Kaleidoscope went from 1.0.e to 1.0.f.
 
-Saves: SAVE COMPATIBLE with any prior version</content>
+Saves: Unsafe to update mid-game</content>
+  </entry>
+  <entry>
+    <title>Radial.Menu 1.0.c</title>
+    <id>tag:starmodder,2026:release/radial-menu/1.0.c</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/radial-menu"/>
+    <content type="text">Radial.Menu went from 1.0.b to 1.0.c.</content>
   </entry>
   <entry>
     <title>Diable Avionics: Original Flavor 3.0.7.beta</title>
@@ -1985,6 +1988,67 @@ Saves: SAVE COMPATIBLE with any prior version</content>
     <updated>2026-11-16T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/diable-avionics-original-flavor"/>
     <content type="text">Diable Avionics: Original Flavor went from 3.0.4 to 3.0.7.beta.</content>
+  </entry>
+  <entry>
+    <title>Advanced Modifications 1.2a</title>
+    <id>tag:starmodder,2026:release/advanced-modifications/1.2a</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/advanced-modifications"/>
+    <content type="text">Advanced Modifications went from 1.2 to 1.2a.
+
+-Advanced Hullmods with item requirements can now be installed for free on modules (Parent ship(s) are unaffected by this change).
+ -Many code optimizations.</content>
+  </entry>
+  <entry>
+    <title>Illustrated.Entities 2.1.a</title>
+    <id>tag:starmodder,2026:release/illustrated-entities/2.1.a</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/illustrated-entities"/>
+    <content type="text">Illustrated.Entities went from 2.0.c to 2.1.a.
+
+Saves: Save compatible with 2.0</content>
+  </entry>
+  <entry>
+    <title>Suitable Star Systems 2.5.0</title>
+    <id>tag:starmodder,2026:release/suitable-star-systems/2.5.0</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/suitable-star-systems"/>
+    <content type="text">Suitable Star Systems went from 2.4.4d to 2.5.0.
+
+Saves: Not compatible with saves on 2.4.4j and below</content>
+  </entry>
+  <entry>
+    <title>Pirate Utility Pack 0.6.1</title>
+    <id>tag:starmodder,2026:release/pirate-utility-pack/0.6.1</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/pirate-utility-pack"/>
+    <content type="text">Pirate Utility Pack went from v0.6 to 0.6.1.
+
+-Updated the mod for 0.98.5a-RC3 compatibility
+   -Avast: Redrew the boundary lines and re-centered the shields - TY Szasz for informing me there was an issue with collisions</content>
+  </entry>
+  <entry>
+    <title>Tri-Tachyon Expansion 0.9.9</title>
+    <id>tag:starmodder,2026:release/tri-tachyon-expansion/0.9.9</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/tri-tachyon-expansion"/>
+    <content type="text">Tri-Tachyon Expansion went from 0.9.8 to 0.9.9.
+
+Saves: Save Game compatible
+
+Updated the mod for 0.98.5a-RC3 compatibility</content>
+  </entry>
+  <entry>
+    <title>Additional Console Commands 1.4.2</title>
+    <id>tag:starmodder,2026:release/additional-console-commands/1.4.2</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/additional-console-commands"/>
+    <content type="text">Additional Console Commands went from 1.3.16 to 1.4.2.
+
+- AddPermaMod and RemoveHullmod
+   - Now can be used without specifying a ship to apply to the one currently selected in the refit menu.
+      - This can be used to apply the commands to ship modules.
+         - Using "All" as an argument will not apply changes to ship modules; they must be done individually.</content>
   </entry>
   <entry>
     <title>Terraforming and Station Construction 10.1.0</title>
@@ -2016,84 +2080,6 @@ Saves: not compatible with versions: 1.x.y
 NOT COMPATIBLE WITH OLDER VERSIONS</content>
   </entry>
   <entry>
-    <title>Carter's Freetraders 3.3.2</title>
-    <id>tag:starmodder,2026:release/carter-s-freetraders/3.3.2</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/carter-s-freetraders"/>
-    <content type="text">Carter's Freetraders went from 3.3.1 to 3.3.2.
-
-Saves: Save game compatible
-
--Added a new ship, The Krage: A fast lightly armorer cruiser with good pd coverage designed to chase down and engage smaller prey - Added as a TY to KalHirol
-   -Carronade line: Increased the ammo counts - S from 6 to 8 - M 20 to 30 - L 60 to 80 - As a spammable frag torp line they drained too quickly
-   -Blackburn Wing: Increased the armor from 450 to 650 - Ty KalHirol for making the point that it gets killed before being able to fully use its' weapons
-   -Updated the mod for 0.98.5a-RC3 compatibility</content>
-  </entry>
-  <entry>
-    <title>Additional Console Commands 1.4.2</title>
-    <id>tag:starmodder,2026:release/additional-console-commands/1.4.2</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/additional-console-commands"/>
-    <content type="text">Additional Console Commands went from 1.3.16 to 1.4.2.
-
-- AddPermaMod and RemoveHullmod
-   - Now can be used without specifying a ship to apply to the one currently selected in the refit menu.
-      - This can be used to apply the commands to ship modules.
-         - Using "All" as an argument will not apply changes to ship modules; they must be done individually.</content>
-  </entry>
-  <entry>
-    <title>Suitable Star Systems 2.5.0</title>
-    <id>tag:starmodder,2026:release/suitable-star-systems/2.5.0</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/suitable-star-systems"/>
-    <content type="text">Suitable Star Systems went from 2.4.4d to 2.5.0.
-
-Saves: Not compatible with saves on 2.4.4j and below</content>
-  </entry>
-  <entry>
-    <title>Pirate Utility Pack 0.6.1</title>
-    <id>tag:starmodder,2026:release/pirate-utility-pack/0.6.1</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/pirate-utility-pack"/>
-    <content type="text">Pirate Utility Pack went from v0.6 to 0.6.1.
-
--Updated the mod for 0.98.5a-RC3 compatibility
-   -Avast: Redrew the boundary lines and re-centered the shields - TY Szasz for informing me there was an issue with collisions</content>
-  </entry>
-  <entry>
-    <title>Illustrated.Entities 2.1.a</title>
-    <id>tag:starmodder,2026:release/illustrated-entities/2.1.a</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/illustrated-entities"/>
-    <content type="text">Illustrated.Entities went from 2.0.c to 2.1.a.
-
-Saves: Save compatible with 2.0</content>
-  </entry>
-  <entry>
-    <title>Advanced Modifications 1.2a</title>
-    <id>tag:starmodder,2026:release/advanced-modifications/1.2a</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/advanced-modifications"/>
-    <content type="text">Advanced Modifications went from 1.2 to 1.2a.
-
--Advanced Hullmods with item requirements can now be installed for free on modules (Parent ship(s) are unaffected by this change).
- -Many code optimizations.</content>
-  </entry>
-  <entry>
-    <title>Radial.Menu 1.0.c</title>
-    <id>tag:starmodder,2026:release/radial-menu/1.0.c</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/radial-menu"/>
-    <content type="text">Radial.Menu went from 1.0.b to 1.0.c.</content>
-  </entry>
-  <entry>
-    <title>Progressive S-Mods 1.2.1</title>
-    <id>tag:starmodder,2026:release/progressive-s-mods/1.2.1</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/progressive-s-mods"/>
-    <content type="text">Progressive S-Mods went from 1.2.0 to 1.2.1.</content>
-  </entry>
-  <entry>
     <title>Junk Yard Dogs 3.7.1</title>
     <id>tag:starmodder,2026:release/junk-yard-dogs/3.7.1</id>
     <updated>2026-11-16T00:00:00Z</updated>
@@ -2110,43 +2096,6 @@ Updated the mod for 0.98.5a-RC3 compatibility</content>
     <updated>2026-11-16T00:00:00Z</updated>
     <link rel="alternate" type="text/html" href="index.html#/mods/corrupt-officials-lower-colony-income-more-rewarding-growth"/>
     <content type="text">Corrupt.Officials went from 1.0.b to 1.0.c.</content>
-  </entry>
-  <entry>
-    <title>Kaleidoscope 1.0.f</title>
-    <id>tag:starmodder,2026:release/kaleidoscope/1.0.f</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/kaleidoscope"/>
-    <content type="text">Kaleidoscope went from 1.0.e to 1.0.f.
-
-Saves: Unsafe to update mid-game</content>
-  </entry>
-  <entry>
-    <title>Tri-Tachyon Expansion 0.9.9</title>
-    <id>tag:starmodder,2026:release/tri-tachyon-expansion/0.9.9</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/tri-tachyon-expansion"/>
-    <content type="text">Tri-Tachyon Expansion went from 0.9.8 to 0.9.9.
-
-Saves: Save Game compatible
-
-Updated the mod for 0.98.5a-RC3 compatibility</content>
-  </entry>
-  <entry>
-    <title>Apex Design Collective 1.2.16</title>
-    <id>tag:starmodder,2026:release/apex-design-collective/1.2.16</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/apex-design-collective"/>
-    <content type="text">Apex Design Collective went from 1.2.14 to 1.2.16.
-
-- Sunbeam: Repair gantry repair bonus increased to 50%
-- Agama, Photon: System no longer locks the ship in forward thrust. The bonus is just reduced the further away from forwards you're going, down to no bonus when traveling sideways or backwards.
-- Anaconda: Reduced system duration by 0.5s (2.5 -&gt; 2)
-- Python: System reworked into a "random *** go" button that summons ~3 seconds worth of your burst DPS from the ether and points it at your target.
-- Cryocooled Armor: Reduced beam damage reduction (30% -&gt; 20%).
-- Fusion Beams: Now cap damage at 250/500/1000 per explosion to make them take slightly longer to delete Invictuses and similar ships.
-- Ultrachromatic Charge Launcher: Increased projectile speed by ~25%.
-- Toroid Mortar: Explosion no longer hits phased ships.
-- Downgraded the Collective's nanoforge to a corrupted one; slightly rewrote lore to match.</content>
   </entry>
   <entry>
     <title>Refit Filters 4.0.0</title>
@@ -2170,6 +2119,56 @@ Updated the mod for 0.98.5a-RC3 compatibility</content>
 - Updated for 0.98.5a-RC6</content>
   </entry>
   <entry>
+    <title>Grand.Colonies 2.1.c</title>
+    <id>tag:starmodder,2026:release/grand-colonies/2.1.c</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/grand-colonies"/>
+    <content type="text">Grand.Colonies went from 2.1.b to 2.1.c.</content>
+  </entry>
+  <entry>
+    <title>ClearCommands 1.0.h</title>
+    <id>tag:starmodder,2026:release/clearcommands/1.0.h</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/clearcommands"/>
+    <content type="text">ClearCommands went from 1.0.g to 1.0.h.
+
+Saves: SAVE COMPATIBLE with any prior version</content>
+  </entry>
+  <entry>
+    <title>Demand Indicators 1.0.g</title>
+    <id>tag:starmodder,2026:release/demand-indicators/1.0.g</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/demand-indicators"/>
+    <content type="text">Demand Indicators went from 1.0.f to 1.0.g.</content>
+  </entry>
+  <entry>
+    <title>Carter's Junk Hull Mods 1.0.2b</title>
+    <id>tag:starmodder,2026:release/carter-s-junk-hull-mods/1.0.2b</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/carter-s-junk-hull-mods"/>
+    <content type="text">Carter's Junk Hull Mods went from 1.0.2a to 1.0.2b.</content>
+  </entry>
+  <entry>
+    <title>Ore Refinery 1.0.1</title>
+    <id>tag:starmodder,2026:release/ore-refinery/1.0.1</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/ore-refinery"/>
+    <content type="text">Ore Refinery went from 1.0 to 1.0.1.
+
+Saves: Save game compatible</content>
+  </entry>
+  <entry>
+    <title>Hiver Swarm 1.3.8</title>
+    <id>tag:starmodder,2026:release/hiver-swarm/1.3.8</id>
+    <updated>2026-11-16T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/hiver-swarm"/>
+    <content type="text">Hiver Swarm went from 1.3.7 to 1.3.8.
+
+Saves: Save compatible
+
+-Updated the mod for 0.98.5a-RC3 compatibility</content>
+  </entry>
+  <entry>
     <title>More Military Missions 0.5.1</title>
     <id>tag:starmodder,2026:release/more-military-missions/0.5.1</id>
     <updated>2026-11-16T00:00:00Z</updated>
@@ -2191,32 +2190,35 @@ Updated the mod for 0.98.5a-RC3 compatibility</content>
 - recompiled for 0.98.5a</content>
   </entry>
   <entry>
-    <title>Carter's Junk Hull Mods 1.0.2b</title>
-    <id>tag:starmodder,2026:release/carter-s-junk-hull-mods/1.0.2b</id>
+    <title>Carter's Freetraders 3.3.2</title>
+    <id>tag:starmodder,2026:release/carter-s-freetraders/3.3.2</id>
     <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/carter-s-junk-hull-mods"/>
-    <content type="text">Carter's Junk Hull Mods went from 1.0.2a to 1.0.2b.</content>
+    <link rel="alternate" type="text/html" href="index.html#/mods/carter-s-freetraders"/>
+    <content type="text">Carter's Freetraders went from 3.3.1 to 3.3.2.
+
+Saves: Save game compatible
+
+-Added a new ship, The Krage: A fast lightly armorer cruiser with good pd coverage designed to chase down and engage smaller prey - Added as a TY to KalHirol
+   -Carronade line: Increased the ammo counts - S from 6 to 8 - M 20 to 30 - L 60 to 80 - As a spammable frag torp line they drained too quickly
+   -Blackburn Wing: Increased the armor from 450 to 650 - Ty KalHirol for making the point that it gets killed before being able to fully use its' weapons
+   -Updated the mod for 0.98.5a-RC3 compatibility</content>
   </entry>
   <entry>
-    <title>Grand.Colonies 2.1.c</title>
-    <id>tag:starmodder,2026:release/grand-colonies/2.1.c</id>
+    <title>Apex Design Collective 1.2.16</title>
+    <id>tag:starmodder,2026:release/apex-design-collective/1.2.16</id>
     <updated>2026-11-16T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/grand-colonies"/>
-    <content type="text">Grand.Colonies went from 2.1.b to 2.1.c.</content>
-  </entry>
-  <entry>
-    <title>Hyperdrive 2.7.0</title>
-    <id>tag:starmodder,2026:release/hyperdrive/2.7.0</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/hyperdrive"/>
-    <content type="text">Hyperdrive went from 2.6.0 to 2.7.0.</content>
-  </entry>
-  <entry>
-    <title>Starship Legends 2.7.1</title>
-    <id>tag:starmodder,2026:release/starship-legends/2.7.1</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/starship-legends"/>
-    <content type="text">Starship Legends went from 2.6.0 to 2.7.1.</content>
+    <link rel="alternate" type="text/html" href="index.html#/mods/apex-design-collective"/>
+    <content type="text">Apex Design Collective went from 1.2.14 to 1.2.16.
+
+- Sunbeam: Repair gantry repair bonus increased to 50%
+- Agama, Photon: System no longer locks the ship in forward thrust. The bonus is just reduced the further away from forwards you're going, down to no bonus when traveling sideways or backwards.
+- Anaconda: Reduced system duration by 0.5s (2.5 -&gt; 2)
+- Python: System reworked into a "random *** go" button that summons ~3 seconds worth of your burst DPS from the ether and points it at your target.
+- Cryocooled Armor: Reduced beam damage reduction (30% -&gt; 20%).
+- Fusion Beams: Now cap damage at 250/500/1000 per explosion to make them take slightly longer to delete Invictuses and similar ships.
+- Ultrachromatic Charge Launcher: Increased projectile speed by ~25%.
+- Toroid Mortar: Explosion no longer hits phased ships.
+- Downgraded the Collective's nanoforge to a corrupted one; slightly rewrote lore to match.</content>
   </entry>
   <entry>
     <title>Emergent Threats 1.4.5</title>
@@ -2314,26 +2316,50 @@ v1.4.3 should be compatible with v1.1+
 -Electronic Warfare Suite should no longer target fighter wrecks</content>
   </entry>
   <entry>
-    <title>Wingman Project: Online Combat Co-op battles for Starsector.(BETA) 0.9.3-beta</title>
-    <id>tag:starmodder,2026:release/wingman-project-online-combat-co-op-battles-for-starsector-beta/0.9.3-beta</id>
+    <title>Starship Legends 2.7.1</title>
+    <id>tag:starmodder,2026:release/starship-legends/2.7.1</id>
     <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/wingman-project-online-combat-co-op-battles-for-starsector-beta"/>
-    <content type="text">Wingman Project: Online Combat Co-op battles for Starsector.(BETA) went from 0.9.2-beta to 0.9.3-beta.
+    <link rel="alternate" type="text/html" href="index.html#/mods/starship-legends"/>
+    <content type="text">Starship Legends went from 2.6.0 to 2.7.1.</content>
+  </entry>
+  <entry>
+    <title>Battlegroup XVI 1.0.4</title>
+    <id>tag:starmodder,2026:release/battlegroup-xvi/1.0.4</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/battlegroup-xvi"/>
+    <content type="text">Battlegroup XVI went from 1.0 to 1.0.4.</content>
+  </entry>
+  <entry>
+    <title>Retrofitted Bridge 0.0.5</title>
+    <id>tag:starmodder,2026:release/retrofitted-bridge/0.0.5</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/retrofitted-bridge"/>
+    <content type="text">Retrofitted Bridge went from v0.0.4 to 0.0.5.
 
-updated for Starsector 0.98.5a. won't run on 0.98a anymore.
- [NEW] wish lists. joiners wish for weapons and wings, host sees them on the campaign map (WISH LISTS), buys with one click, and it's set aside in cargo for that player.
- [NEW] saved refits, up to 3 per ship.
- [NEW] refit can change weapon groups now, and shows flux, shields, weapon flux and damage like the game's refit screen.
- [NEW] joiners' controls now come straight from the game, so the fire key works wherever you bind it and quick taps don't get lost.
- [NEW] if a mod's battle script crashes a joiner's game, next time it runs guarded on that PC. if it errors again it just turns off for that battle instead of closing the game. F5 in the CO-OP panel undoes it.
- [TWEAK] the .bat for the agent is now in the zip, next to the Wingman folder. put it in your Starsector folder. works with Fast Rendering 1.0, and falls back to the normal game if it can't.
- [TWEAK] long market names fit now.
- [FIX] joiner freezing when joining with Second in Command and a big fleet.
- [FIX] venting a freshly rebuilt ship stopping co-op.
+- removed code to make automated ships recoverable by default as that's already in vanilla as of 0.08.5a</content>
+  </entry>
+  <entry>
+    <title>New Beginnings 1.6.0</title>
+    <id>tag:starmodder,2026:release/new-beginnings/1.6.0</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/new-beginnings"/>
+    <content type="text">New Beginnings went from 1.5.0 to 1.6.0.</content>
+  </entry>
+  <entry>
+    <title>Ruthless Sector 1.8.0</title>
+    <id>tag:starmodder,2026:release/ruthless-sector/1.8.0</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/ruthless-sector"/>
+    <content type="text">Ruthless Sector went from 1.7.0 to 1.8.0.</content>
+  </entry>
+  <entry>
+    <title>Another Portrait Pack 1.6</title>
+    <id>tag:starmodder,2026:release/another-portrait-pack/1.6</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/another-portrait-pack"/>
+    <content type="text">Another Portrait Pack went from 1.5 to 1.6.
 
- tested plenty, still might be bugs anyway.
-
- ▲ Host and joiners should both update.</content>
+Updated for game version 0.98.5a.</content>
   </entry>
   <entry>
     <title>More Bar Missions 0.0.7</title>
@@ -2376,43 +2402,6 @@ Fixed:
  The salvage reset command now clears Wide Horizons bonuses from both the fleet and the player while preserving bonuses from other mods</content>
   </entry>
   <entry>
-    <title>Another Portrait Pack 1.6</title>
-    <id>tag:starmodder,2026:release/another-portrait-pack/1.6</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/another-portrait-pack"/>
-    <content type="text">Another Portrait Pack went from 1.5 to 1.6.
-
-Updated for game version 0.98.5a.</content>
-  </entry>
-  <entry>
-    <title>Battlegroup XVI 1.0.4</title>
-    <id>tag:starmodder,2026:release/battlegroup-xvi/1.0.4</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/battlegroup-xvi"/>
-    <content type="text">Battlegroup XVI went from 1.0 to 1.0.4.</content>
-  </entry>
-  <entry>
-    <title>Ruthless Sector 1.8.0</title>
-    <id>tag:starmodder,2026:release/ruthless-sector/1.8.0</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/ruthless-sector"/>
-    <content type="text">Ruthless Sector went from 1.7.0 to 1.8.0.</content>
-  </entry>
-  <entry>
-    <title>New Beginnings 1.6.0</title>
-    <id>tag:starmodder,2026:release/new-beginnings/1.6.0</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/new-beginnings"/>
-    <content type="text">New Beginnings went from 1.5.0 to 1.6.0.</content>
-  </entry>
-  <entry>
-    <title>Flux Reticle 1.5.0</title>
-    <id>tag:starmodder,2026:release/flux-reticle/1.5.0</id>
-    <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/flux-reticle"/>
-    <content type="text">Flux Reticle went from 1.4.0 to 1.5.0.</content>
-  </entry>
-  <entry>
     <title>Realistic Combat 2.17.0</title>
     <id>tag:starmodder,2026:release/realistic-combat/2.17.0</id>
     <updated>2026-11-15T00:00:00Z</updated>
@@ -2422,43 +2411,40 @@ Updated for game version 0.98.5a.</content>
 Now supporting version 0.98.5a!</content>
   </entry>
   <entry>
-    <title>Retrofitted Bridge 0.0.5</title>
-    <id>tag:starmodder,2026:release/retrofitted-bridge/0.0.5</id>
+    <title>Hyperdrive 2.7.0</title>
+    <id>tag:starmodder,2026:release/hyperdrive/2.7.0</id>
     <updated>2026-11-15T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/retrofitted-bridge"/>
-    <content type="text">Retrofitted Bridge went from v0.0.4 to 0.0.5.
-
-- removed code to make automated ships recoverable by default as that's already in vanilla as of 0.08.5a</content>
+    <link rel="alternate" type="text/html" href="index.html#/mods/hyperdrive"/>
+    <content type="text">Hyperdrive went from 2.6.0 to 2.7.0.</content>
   </entry>
   <entry>
-    <title>Rogue Planets 1.0.1</title>
-    <id>tag:starmodder,2026:release/rogue-planets/1.0.1</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/rogue-planets"/>
-    <content type="text">Rogue Planets went from 1.0.0 to 1.0.1.
+    <title>Wingman Project: Online Combat Co-op battles for Starsector.(BETA) 0.9.3-beta</title>
+    <id>tag:starmodder,2026:release/wingman-project-online-combat-co-op-battles-for-starsector-beta/0.9.3-beta</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/wingman-project-online-combat-co-op-battles-for-starsector-beta"/>
+    <content type="text">Wingman Project: Online Combat Co-op battles for Starsector.(BETA) went from 0.9.2-beta to 0.9.3-beta.
 
-Saves: Save compatible with 1.0.0 no new game required.
+updated for Starsector 0.98.5a. won't run on 0.98a anymore.
+ [NEW] wish lists. joiners wish for weapons and wings, host sees them on the campaign map (WISH LISTS), buys with one click, and it's set aside in cargo for that player.
+ [NEW] saved refits, up to 3 per ship.
+ [NEW] refit can change weapon groups now, and shows flux, shields, weapon flux and damage like the game's refit screen.
+ [NEW] joiners' controls now come straight from the game, so the fire key works wherever you bind it and quick taps don't get lost.
+ [NEW] if a mod's battle script crashes a joiner's game, next time it runs guarded on that PC. if it errors again it just turns off for that battle instead of closing the game. F5 in the CO-OP panel undoes it.
+ [TWEAK] the .bat for the agent is now in the zip, next to the Wingman folder. put it in your Starsector folder. works with Fast Rendering 1.0, and falls back to the normal game if it can't.
+ [TWEAK] long market names fit now.
+ [FIX] joiner freezing when joining with Second in Command and a big fleet.
+ [FIX] venting a freshly rebuilt ship stopping co-op.
 
-In-game Codex functionality added, certain event timings modified. Save compatible with 1.0.0 no new game required.</content>
+ tested plenty, still might be bugs anyway.
+
+ ▲ Host and joiners should both update.</content>
   </entry>
   <entry>
-    <title>Domain Terraforming Initiative 0.4.5</title>
-    <id>tag:starmodder,2026:release/domain-terraforming-initiative/0.4.5</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/domain-terraforming-initiative"/>
-    <content type="text">Domain Terraforming Initiative went from 0.4.3 to 0.4.5.
-
-Before and after: when DTI changes a planet's type, its entry in the planet history shows the old and the new planet side by side.
- Planet history is easier to read: the date, a title, then one line for each change.
- Achievements (with MagicLib; DTI still runs without it): World Shaper, Second Terra, and two hidden ones.
- Ecology events: sometimes a long project gets an event with a choice, in the Terraforming tab of the Intel screen: 16 events, good, bad and disasters. After you finish 3 projects of a structure, its crews know the work: disasters are rarer, good news more common, and the costs lower. With no answer in 30 days, the last choice applies. A LunaLib setting turns them off.</content>
-  </entry>
-  <entry>
-    <title>RotcesRats 0.3.5</title>
-    <id>tag:starmodder,2026:release/rotcesrats/0.3.5</id>
-    <updated>2026-11-14T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/rotcesrats"/>
-    <content type="text">RotcesRats went from 0.3.4 to 0.3.5.</content>
+    <title>Flux Reticle 1.5.0</title>
+    <id>tag:starmodder,2026:release/flux-reticle/1.5.0</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/flux-reticle"/>
+    <content type="text">Flux Reticle went from 1.4.0 to 1.5.0.</content>
   </entry>
   <entry>
     <title>Advanced Modifications 1.2</title>
@@ -2493,6 +2479,13 @@ Before and after: when DTI changes a planet's type, its entry in the planet hist
  -Fixed a bug that forced the player to re-invest materials for installing Advanced Hullmods that were already installed on ships recovered from enemy fleets.</content>
   </entry>
   <entry>
+    <title>Draconis Fleet 0.7.91</title>
+    <id>tag:starmodder,2026:release/draconis-fleet-wip/0.7.91</id>
+    <updated>2026-11-14T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/draconis-fleet-wip"/>
+    <content type="text">Draconis Fleet went from 0.7.9 to 0.7.91.</content>
+  </entry>
+  <entry>
     <title>Amazigh's Ship Foundry 1.8.0</title>
     <id>tag:starmodder,2026:release/amazigh-s-ship-foundry/1.8.0</id>
     <updated>2026-11-14T00:00:00Z</updated>
@@ -2500,11 +2493,34 @@ Before and after: when DTI changes a planet's type, its entry in the planet hist
     <content type="text">Amazigh's Ship Foundry went from v1.7.1 to 1.8.0.</content>
   </entry>
   <entry>
-    <title>Draconis Fleet 0.7.91</title>
-    <id>tag:starmodder,2026:release/draconis-fleet-wip/0.7.91</id>
+    <title>RotcesRats 0.3.5</title>
+    <id>tag:starmodder,2026:release/rotcesrats/0.3.5</id>
     <updated>2026-11-14T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/draconis-fleet-wip"/>
-    <content type="text">Draconis Fleet went from 0.7.9 to 0.7.91.</content>
+    <link rel="alternate" type="text/html" href="index.html#/mods/rotcesrats"/>
+    <content type="text">RotcesRats went from 0.3.4 to 0.3.5.</content>
+  </entry>
+  <entry>
+    <title>Domain Terraforming Initiative 0.4.5</title>
+    <id>tag:starmodder,2026:release/domain-terraforming-initiative/0.4.5</id>
+    <updated>2026-11-14T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/domain-terraforming-initiative"/>
+    <content type="text">Domain Terraforming Initiative went from 0.4.3 to 0.4.5.
+
+Before and after: when DTI changes a planet's type, its entry in the planet history shows the old and the new planet side by side.
+ Planet history is easier to read: the date, a title, then one line for each change.
+ Achievements (with MagicLib; DTI still runs without it): World Shaper, Second Terra, and two hidden ones.
+ Ecology events: sometimes a long project gets an event with a choice, in the Terraforming tab of the Intel screen: 16 events, good, bad and disasters. After you finish 3 projects of a structure, its crews know the work: disasters are rarer, good news more common, and the costs lower. With no answer in 30 days, the last choice applies. A LunaLib setting turns them off.</content>
+  </entry>
+  <entry>
+    <title>Rogue Planets 1.0.1</title>
+    <id>tag:starmodder,2026:release/rogue-planets/1.0.1</id>
+    <updated>2026-11-14T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/rogue-planets"/>
+    <content type="text">Rogue Planets went from 1.0.0 to 1.0.1.
+
+Saves: Save compatible with 1.0.0 no new game required.
+
+In-game Codex functionality added, certain event timings modified. Save compatible with 1.0.0 no new game required.</content>
   </entry>
   <entry>
     <title>Guarantee Rare Items 0.5.0</title>
@@ -2529,6 +2545,22 @@ Update to 0.98.5a-RC4
 Tripled training camp marine xp rate</content>
   </entry>
   <entry>
+    <title>Treasure Hunt 2.3.1</title>
+    <id>tag:starmodder,2026:release/treasure-hunt/2.3.1</id>
+    <updated>2026-11-13T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/treasure-hunt"/>
+    <content type="text">Treasure Hunt went from 2.3.0 to 2.3.1.
+
+Saves: It usually is not safe to upgrade the mod version mid-save.</content>
+  </entry>
+  <entry>
+    <title>Content Unlocking Missions 1.15b</title>
+    <id>tag:starmodder,2026:release/content-unlocking-missions/1.15b</id>
+    <updated>2026-11-13T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="index.html#/mods/content-unlocking-missions"/>
+    <content type="text">Content Unlocking Missions went from 1.15a to 1.15b.</content>
+  </entry>
+  <entry>
     <title>Divisions: Command and Control | Combat AI Overhaul 1.1.2c</title>
     <id>tag:starmodder,2026:release/divisions-command-and-control-combat-ai-overhaul/1.1.2c</id>
     <updated>2026-11-13T00:00:00Z</updated>
@@ -2547,32 +2579,5 @@ Completely overhauled voidstrike system. Strike craft missions are divorced from
  Added 16 large fleet battles to the single missions menu, mostly so I could test things between LT, ML, HT, and Redacted fleets.
  Independent ships in single missions (which is all of them) automatically form divisions upon battle start.
  Reworked Nomenclatures and made Luddic fleets sound less chuuni.</content>
-  </entry>
-  <entry>
-    <title>Content Unlocking Missions 1.15b</title>
-    <id>tag:starmodder,2026:release/content-unlocking-missions/1.15b</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/content-unlocking-missions"/>
-    <content type="text">Content Unlocking Missions went from 1.15a to 1.15b.</content>
-  </entry>
-  <entry>
-    <title>Treasure Hunt 2.3.1</title>
-    <id>tag:starmodder,2026:release/treasure-hunt/2.3.1</id>
-    <updated>2026-11-13T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/treasure-hunt"/>
-    <content type="text">Treasure Hunt went from 2.3.0 to 2.3.1.
-
-Saves: It usually is not safe to upgrade the mod version mid-save.</content>
-  </entry>
-  <entry>
-    <title>Dynamic Asteroids 2.0.65</title>
-    <id>tag:starmodder,2026:release/dynamic-asteroids-1-0-0-living-asteroid-belts-combat-hazards/2.0.65</id>
-    <updated>2026-11-12T00:00:00Z</updated>
-    <link rel="alternate" type="text/html" href="index.html#/mods/dynamic-asteroids-1-0-0-living-asteroid-belts-combat-hazards"/>
-    <content type="text">Dynamic Asteroids went from 2.0.62 to 2.0.65.
-
-only googledrive 2.0.65 vers
-https://drive.google.com/drive/folders/1gEQWJM_GFgX6X_ozRUzgdiGJPdnN-53T?usp=sharing
-I haven't figured out the official version for the new game yet, so I've uploaded the fix separately to Google Drive. As soon as I finish fixing the bugs, I'll upload a new patch to GitHub for both the new and old versions of the game.</content>
   </entry>
 </feed>
