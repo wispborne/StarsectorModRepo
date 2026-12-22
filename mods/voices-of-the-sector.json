@@ -1,0 +1,128 @@
+{
+  "generatedAt": "2026-12-22T19:15:24.584548Z",
+  "listing": {
+    "id": "voices-of-the-sector",
+    "gameModId": "voices_of_the_sector",
+    "name": "Voices of the Sector",
+    "authors": [
+      "MakeTheFuture"
+    ],
+    "otherAuthorNames": {},
+    "categories": [],
+    "sources": [
+      "forum"
+    ],
+    "gameVersion": "0.98.5a",
+    "modVersion": "0.4.0",
+    "imageUrl": "https://raw.githubusercontent.com/MakeTheFuture/starsector-voices-of-the-sector/main/assets/banner.png",
+    "summary": "Voices of the Sector (VOTS) adds live voiceover to the game's dialogue and story text, along with built-in Vision Impaired Mode support.",
+    "summaryIsGenerated": false,
+    "aiSummary": "Adds live voiceover to dialogue and story text, along with built-in Vision Impaired Mode support.",
+    "hasDirectDownload": true,
+    "bestDownload": {
+      "url": "https://github.com/MakeTheFuture/starsector-voices-of-the-sector/releases/download/v0.4.0/VoicesOfTheSector-0.4.0-0.98.5a-RC10.zip",
+      "type": "direct",
+      "needsAnotherStep": false
+    },
+    "downloadCount": 1,
+    "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=36989.0",
+    "sourceIsPublic": true,
+    "isWorkInProgress": false,
+    "nicknames": [
+      "VOTS"
+    ],
+    "usesAi": true,
+    "aiUses": [
+      {
+        "area": "code",
+        "how": "assisted"
+      },
+      {
+        "area": "icons",
+        "how": "generated"
+      },
+      {
+        "area": "voice",
+        "how": "generated",
+        "extent": "all"
+      }
+    ],
+    "addedOn": "2026-12-21",
+    "threadLastPostOn": "2026-12-21",
+    "editedOn": "2026-12-21"
+  },
+  "description": "Voices of the Sector (VOTS) adds live voiceover to the game's dialogue and story text, along with built-in Vision Impaired Mode support. My initial reason for starting this mod was to make sure a good friend of mine with vision issues could continue to play this game that we both love and have played for many years. Along the way, though, I found the voice narration to be a massive benefit for normal play too. I hope you enjoy it and look forward to hearing your feedback.\n\nVoiceover and Vision Impaired Mode are the two equal halves of this mod. All voices are generated locally on your own PC — nothing is sent over the internet while you play.\n\nDownload\nVersion 0.4.0 for Starsector 0.98.5a-RC10\nDirect download (GitHub release)\nRelease page\nSource on GitHub (open source, MIT License; source is also bundled in the zip under src/)\n\nDemo Videos\n\nDemo 1: Voiceover and Character Voices (MP4)\nDemo 2: Vision Impaired Mode (MP4)\n\nVoiceover\n\n57 built-in voices: 5 Narrators, 21 named story characters, and 31 faction and role voices (including the AI cores). Each faction voice and named character was crafted by studying Starsector's story, faction lore, and character history so they feel true to the Sector.\nChoose your own Narrator: pick from 5 narrator voices in LunaLib's Voices tab, with an instant live preview the moment you click one.\nConsistent voices across your campaign: the Narrator and characters take turns naturally in conversation, and the same character always keeps their voice.\nFloating Voice Player: Pause, Stop, -5s / +5s, Replay (with a list of the last 10 lines), Skip, playback speed from 0.25x to 2.00x, Ignore, and Mute.\nQuiet for This Dialog: top item in the Ignore menu — silences only the current conversation without changing your settings.\nShip Radio Effect (optional): adds a subtle cockpit-radio sound to ship hails and comm transmissions (turns off automatically in Vision Impaired Mode for maximum clarity).\nLower Music While Speaking: gently lowers campaign music while speech is playing and fades it back up when it finishes.\n\nVision Impaired Mode\nBuilt for blind and visually impaired players (including people with central vision loss):\n\nQuick switch hotkey: press F7 anytime (rebindable) with both spoken and on-screen confirmation.\nChoose What Gets Read Aloud (LunaLib Accessibility tab): individual switches for Say Who You Are Talking To (faction, role, name), Read Choices Automatically (including calling out unavailable options), Read Choice Under Mouse, Confirm Chosen Option (\"You chose: ...\"), and Show Choices Button (Alt+C).\nMenus and prompts read aloud: Comm Directory entries, \"Are you sure?\" confirmation windows, and tutorial/hint popups (appending \"This hint won't be shown again in the future.\" when \"Don't show this again\" is ticked).\n\nRequirements and First-Time Setup\n\nRequirements: NVIDIA graphics card, about 8 GB free disk space, 16 GB RAM recommended, Starsector 0.98.5a-RC10. LunaLib is optional (needed for the in-game settings menu).\nFirst-time download (once only): running sidecar\\start_voice_engine.bat sets up its own local folder and downloads the voice models once:\nQuality (1.7B): about 6.5 GB (~15 to 20 minutes on a 50 Mbps connection).\nFast / Low VRAM (0.6B): about 4.2 GB (~10 to 12 minutes on a 50 Mbps connection).\n\nClean and self-contained: the Voice Engine runs in a visible window you can close anytime, and deleting the mod folder removes everything.\n\nGraphics Card Guide\n\nGTX 16 series (e.g. GTX 1650 / GTX 1660): Fast / Low VRAM (0.6B)\nRTX 20 series (e.g. RTX 2060 with 6 GB+ VRAM): Quality (1.7B)\nRTX 30 series (e.g. RTX 3060): Quality (1.7B)\nRTX 40 series (e.g. RTX 4060): Quality (1.7B)\nRTX 50 series (e.g. RTX 5060): Quality (1.7B)\n\nUpgrading from an Earlier Version\nClose the Voice Engine, run sidecar\\reset_voice_engine.bat, and pick option 1 (clear cached voice clips) once so older clips are not replayed. Your saves and ignored lines are not touched.\n\nCredits and Technical Details\nBuilt with Qwen3-TTS, faster-qwen3-tts, and LunaLib by Lukas04 (full list in THIRD_PARTY_NOTICES.md). For architecture and performance notes, see docs/TECHNICAL.md.\n\nHow It Works Under the Hood\n\nAI Disclosure\nAI tools were used in making this mod.\n\nCode: Parts of the mod code and unit tests were written with AI assistance (Grok Bot). I direct the design and test everything in-game myself.\n\nVoice / audio: All speech is generated locally on the player's own PC by the openly released Qwen3-TTS models (Qwen3-TTS-12Hz-1.7B VoiceDesign and Base, and Qwen3-TTS-12Hz-0.6B Base). Additional training data: none.\n\nArt: The mod icon and banner art were generated with AI image tools.\n\nLicense: MIT. Source on GitHub.\n\nIf you enjoy the mod and want to support it, you can do so optionally on Ko-fi.",
+  "descriptionHtml": "<div class=\"align-center\"><img src=\"https://raw.githubusercontent.com/MakeTheFuture/starsector-voices-of-the-sector/main/assets/banner.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></div><br><b>Voices of the Sector (VOTS)</b> adds live voiceover to the game's dialogue and story text, along with built-in Vision Impaired Mode support. My initial reason for starting this mod was to make sure a good friend of mine with vision issues could continue to play this game that we both love and have played for many years. Along the way, though, I found the voice narration to be a massive benefit for normal play too. I hope you enjoy it and look forward to hearing your feedback.<br><br>Voiceover and Vision Impaired Mode are the two equal halves of this mod. All voices are generated locally on your own PC — nothing is sent over the internet while you play.<br><br><span class=\"size-bigger\"><b>Download</b></span><br><b>Version 0.4.0</b> for Starsector 0.98.5a-RC10<br><a href=\"https://github.com/MakeTheFuture/starsector-voices-of-the-sector/releases/download/v0.4.0/VoicesOfTheSector-0.4.0-0.98.5a-RC10.zip\" rel=\"nofollow noopener\" target=\"_blank\">Direct download (GitHub release)</a><br><a href=\"https://github.com/MakeTheFuture/starsector-voices-of-the-sector/releases/tag/v0.4.0\" rel=\"nofollow noopener\" target=\"_blank\">Release page</a><br><a href=\"https://github.com/MakeTheFuture/starsector-voices-of-the-sector\" rel=\"nofollow noopener\" target=\"_blank\">Source on GitHub</a> (open source, MIT License; source is also bundled in the zip under src/)<br><br><span class=\"size-bigger\"><b>Demo Videos</b></span><br><ul><li><a href=\"https://github.com/MakeTheFuture/starsector-voices-of-the-sector/releases/download/v0.4.0/01_voiceover_and_character_voices.mp4\" rel=\"nofollow noopener\" target=\"_blank\">Demo 1: Voiceover and Character Voices (MP4)</a></li><li><a href=\"https://github.com/MakeTheFuture/starsector-voices-of-the-sector/releases/download/v0.4.0/02_vision_impaired_mode.mp4\" rel=\"nofollow noopener\" target=\"_blank\">Demo 2: Vision Impaired Mode (MP4)</a></li></ul><br><span class=\"size-bigger\"><b>Voiceover</b></span><br><ul><li><b>57 built-in voices:</b> 5 Narrators, 21 named story characters, and 31 faction and role voices (including the AI cores). Each faction voice and named character was crafted by studying Starsector's story, faction lore, and character history so they feel true to the Sector.</li><li><b>Choose your own Narrator:</b> pick from 5 narrator voices in LunaLib's Voices tab, with an instant live preview the moment you click one.</li><li><b>Consistent voices across your campaign:</b> the Narrator and characters take turns naturally in conversation, and the same character always keeps their voice.</li><li><b>Floating Voice Player:</b> Pause, Stop, -5s / +5s, Replay (with a list of the last 10 lines), Skip, playback speed from 0.25x to 2.00x, Ignore, and Mute.</li><li><b>Quiet for This Dialog:</b> top item in the Ignore menu — silences only the current conversation without changing your settings.</li><li><b>Ship Radio Effect (optional):</b> adds a subtle cockpit-radio sound to ship hails and comm transmissions (turns off automatically in Vision Impaired Mode for maximum clarity).</li><li><b>Lower Music While Speaking:</b> gently lowers campaign music while speech is playing and fades it back up when it finishes.</li></ul><br><span class=\"size-bigger\"><b>Vision Impaired Mode</b></span><br>Built for blind and visually impaired players (including people with central vision loss):<br><ul><li><b>Quick switch hotkey:</b> press <b>F7</b> anytime (rebindable) with both spoken and on-screen confirmation.</li><li><b>Choose What Gets Read Aloud (LunaLib Accessibility tab):</b> individual switches for Say Who You Are Talking To (faction, role, name), Read Choices Automatically (including calling out unavailable options), Read Choice Under Mouse, Confirm Chosen Option (\"You chose: ...\"), and Show Choices Button (Alt+C).</li><li><b>Menus and prompts read aloud:</b> Comm Directory entries, \"Are you sure?\" confirmation windows, and tutorial/hint popups (appending \"This hint won't be shown again in the future.\" when \"Don't show this again\" is ticked).</li></ul><br><span class=\"size-bigger\"><b>Requirements and First-Time Setup</b></span><br><ul><li><b>Requirements:</b> NVIDIA graphics card, about 8 GB free disk space, 16 GB RAM recommended, Starsector 0.98.5a-RC10. LunaLib is optional (needed for the in-game settings menu).</li><li><b>First-time download (once only):</b> running sidecar\\start_voice_engine.bat sets up its own local folder and downloads the voice models once:<br>  <ul><li><b>Quality (1.7B):</b> about 6.5 GB (~15 to 20 minutes on a 50 Mbps connection).</li><li><b>Fast / Low VRAM (0.6B):</b> about 4.2 GB (~10 to 12 minutes on a 50 Mbps connection).</li></ul></li><li><b>Clean and self-contained:</b> the Voice Engine runs in a visible window you can close anytime, and deleting the mod folder removes everything.</li></ul><br><span class=\"size-bigger\"><b>Graphics Card Guide</b></span><br><ul><li><b>GTX 16 series</b> (e.g. GTX 1650 / GTX 1660): Fast / Low VRAM (0.6B)</li><li><b>RTX 20 series</b> (e.g. RTX 2060 with 6 GB+ VRAM): Quality (1.7B)</li><li><b>RTX 30 series</b> (e.g. RTX 3060): Quality (1.7B)</li><li><b>RTX 40 series</b> (e.g. RTX 4060): Quality (1.7B)</li><li><b>RTX 50 series</b> (e.g. RTX 5060): Quality (1.7B)</li></ul><br><span class=\"size-bigger\"><b>Upgrading from an Earlier Version</b></span><br>Close the Voice Engine, run sidecar\\reset_voice_engine.bat, and pick option 1 (clear cached voice clips) once so older clips are not replayed. Your saves and ignored lines are not touched.<br><br><span class=\"size-bigger\"><b>Credits and Technical Details</b></span><br>Built with Qwen3-TTS, faster-qwen3-tts, and LunaLib by Lukas04 (full list in THIRD_PARTY_NOTICES.md). For architecture and performance notes, see <a href=\"https://github.com/MakeTheFuture/starsector-voices-of-the-sector/blob/main/docs/TECHNICAL.md\" rel=\"nofollow noopener\" target=\"_blank\">docs/TECHNICAL.md</a>.<br><br><details class=\"spoiler\"><summary>How It Works Under the Hood</summary><div class=\"align-center\"><img src=\"https://raw.githubusercontent.com/MakeTheFuture/starsector-voices-of-the-sector/main/assets/architecture.png\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></div></details><br><details class=\"spoiler\"><summary>AI Disclosure</summary>AI tools were used in making this mod.<br><br>Code: Parts of the mod code and unit tests were written with AI assistance (Grok Bot). I direct the design and test everything in-game myself.<br><br>Voice / audio: All speech is generated locally on the player's own PC by the openly released Qwen3-TTS models (Qwen3-TTS-12Hz-1.7B VoiceDesign and Base, and Qwen3-TTS-12Hz-0.6B Base). Additional training data: none.<br><br>Art: The mod icon and banner art were generated with AI image tools.</details><br><b>License:</b> MIT. Source on <a href=\"https://github.com/MakeTheFuture/starsector-voices-of-the-sector\" rel=\"nofollow noopener\" target=\"_blank\">GitHub</a>.<br><br>If you enjoy the mod and want to support it, you can do so optionally on <a href=\"https://ko-fi.com/makethefuture\" rel=\"nofollow noopener\" target=\"_blank\">Ko-fi</a>.",
+  "descriptionIsGenerated": false,
+  "descriptionIsForumPost": true,
+  "aiDescription": "Adds live voiceover to dialogue and story text, along with built-in Vision Impaired Mode support. All voices are generated locally on the player's PC using Qwen3-TTS models. Includes 57 built-in voices, a floating voice player, and accessibility features for blind and visually impaired players.",
+  "aiUse": {
+    "quote": "AI tools were used in making this mod.\nCode: Parts of the mod code and unit tests were written with AI assistance (Grok Bot). I direct the design and test everything in-game myself.\nVoice / audio: All speech is generated locally on the player's own PC by the openly released Qwen3-TTS models (Qwen3-TTS-12Hz-1.7B VoiceDesign and Base, and Qwen3-TTS-12Hz-0.6B Base). Additional training data: none.\nArt: The mod icon and banner art were generated with AI image tools.",
+    "usesAi": true,
+    "uses": [
+      {
+        "area": "code",
+        "how": "assisted",
+        "extent": "some"
+      },
+      {
+        "area": "voice",
+        "how": "generated",
+        "extent": "all"
+      },
+      {
+        "area": "icons",
+        "how": "generated"
+      }
+    ],
+    "tools": [
+      "Grok Bot",
+      "Qwen3-TTS"
+    ]
+  },
+  "rawCategories": [],
+  "gallery": [
+    {
+      "url": "https://raw.githubusercontent.com/MakeTheFuture/starsector-voices-of-the-sector/main/assets/banner.png",
+      "source": "forum"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MakeTheFuture/starsector-voices-of-the-sector/main/assets/architecture.png",
+      "source": "forum"
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://github.com/MakeTheFuture/starsector-voices-of-the-sector/releases/download/v0.4.0/VoicesOfTheSector-0.4.0-0.98.5a-RC10.zip",
+      "directUrl": "https://github.com/MakeTheFuture/starsector-voices-of-the-sector/releases/download/v0.4.0/VoicesOfTheSector-0.4.0-0.98.5a-RC10.zip",
+      "fileName": "VoicesOfTheSector-0.4.0-0.98.5a-RC10.zip",
+      "type": "direct",
+      "label": "Direct download (GitHub release)",
+      "host": "GitHub",
+      "needsAnotherStep": false
+    }
+  ],
+  "changelog": {},
+  "license": "MIT",
+  "sourceCodeUrl": "https://github.com/MakeTheFuture/starsector-voices-of-the-sector",
+  "supportLinks": [
+    {
+      "url": "https://ko-fi.com/makethefuture",
+      "type": "kofi",
+      "label": "Ko-fi"
+    }
+  ],
+  "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=36989.0",
+  "releases": [],
+  "threadLastPostOn": "2026-12-21",
+  "sameNameMods": [],
+  "addons": [],
+  "requirements": {
+    "optional": [
+      {
+        "name": "LunaLib",
+        "id": "lunalib"
+      }
+    ]
+  }
+}
