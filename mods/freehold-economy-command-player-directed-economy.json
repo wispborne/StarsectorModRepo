@@ -1,0 +1,135 @@
+{
+  "generatedAt": "2026-12-24T07:09:21.995902Z",
+  "listing": {
+    "id": "freehold-economy-command-player-directed-economy",
+    "name": "Freehold: Economy & Command - player-directed economy",
+    "authors": [
+      "XYX0122"
+    ],
+    "otherAuthorNames": {},
+    "categories": [],
+    "sources": [
+      "forum"
+    ],
+    "gameVersion": "0.98.5a",
+    "modVersion": "1.0.0",
+    "summary": "A player-directed economy and command suite for Starsector.",
+    "summaryIsGenerated": false,
+    "aiSummary": "Adds a player-directed economy system with national doctrines and colony directives, a simulated trade ledger, dynamic pricing, and command abilities for anti-disruption response and fleet recall.",
+    "saveCompat": {
+      "adding": {
+        "answer": "depends"
+      }
+    },
+    "hasDirectDownload": false,
+    "bestDownload": {
+      "url": "https://gofile.io/d/NGKbhHBB",
+      "type": "direct",
+      "needsAnotherStep": true
+    },
+    "downloadCount": 1,
+    "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=37001.0",
+    "sourceIsPublic": false,
+    "isWorkInProgress": false,
+    "usesAi": true,
+    "aiUses": [
+      {
+        "area": "code",
+        "how": "assisted"
+      },
+      {
+        "area": "icons",
+        "how": "generated"
+      }
+    ],
+    "addedOn": "2026-12-24",
+    "requirements": {
+      "required": [
+        {
+          "name": "Nexerelin",
+          "id": "nexerelin"
+        },
+        {
+          "name": "LazyLib",
+          "id": "lazylib",
+          "via": "Nexerelin"
+        },
+        {
+          "name": "MagicLib",
+          "id": "magiclib",
+          "via": "Nexerelin"
+        }
+      ]
+    }
+  },
+  "description": "Freehold: Economy & Command v1.0.0\nA player-directed economy and command suite for Starsector.\n\nDownload\nFreehold-1.0.0.zip - 75,756 bytes\n\nSHA-256:\n\n6212844E5A0EE4339A838DA08DD4E3E8014875F80A781E9F66BE1789E355F4BD\n\nFull source, configuration files and assets are included in the ZIP under the Freehold folder.\n\nRequirements and installation\n\nStarsector 0.98.5a-RC9.\nNexerelin, required for Fleet Recall.\nprv Starworks is optional integration for PRV Sleeper Cell response.\n\nExtract the Freehold folder into Starsector/mods, enable Freehold: Economy & Command v1.0.0, and restart Starsector. The internal mod ID is independent_trade_tax.\n\nWhat it does\n\nPlayer-directed economy\nThe clickable Economic Policy Board ability (gold chart icon) lets you choose a national doctrine - Free Trade, Balanced, Mercantilist or Domestic Fortress - and a directive for each player-owned colony: Balanced, Strategic Stockpile, Export Drive or Domestic Priority. These are real formula inputs, not cosmetic modifiers. They change export tariffs, importer discounts, smuggler premiums, local-demand offtake, production operating costs, import targets, export reserves, export access and demand-driven convoy volume. NPC markets keep the baseline terms.\n\nSimulated Trade Ledger\nAn Intel ledger with lifetime income and spending, a previous-month operating statement, recent physical-economy transactions, and the current doctrine and colony directives.\n\nDynamic pricing and shipyards\nMarket ship and weapon prices respond to physical stock, economic stress and rarity tier. Selling uncommon, rare or legendary hulls pays a direct premium. Player-owned market fleet production pays credits and real materials, with hull-rarity cost multipliers.\n\nAnti-Disruption Response\nClick the shield-and-planet ability icon to respond to hostile planet-cell conditions actually present on your colonies. It handles vanilla Luddic Path Cells and prv Starworks Sleeper Cells, and additional condition-to-faction mappings can be added in config. Negotiate pays a fee based on colony size to remove the cell. Force removes it for no credit fee, lowers relations with the owning faction, and makes that faction divert existing real fleets from normal duties to retaliate. No ships are spawned. Ignore leaves vanilla sabotage and disruption untouched. Ordinary hostile fleets, patrols, blockades and invasions are not targeted.\n\nFleet Recall\nA stateful red/green campaign ability button for player-owned Nexerelin Special Task Groups only. Red is inactive. Clicking turns it green and gives those groups Nexerelin native player-issued Follow Player orders. Clicking again returns them to normal task selection. Ordinary player-faction patrols and trade fleets and all foreign fleets are untouched.\n\nAlso included\n\nFree Camera in Combat: F8 toggles; WASD or arrows pan; mouse wheel zooms; Shift pans faster; Home recenters.\nVanilla system-map zoom reset on game load.\n\nSave compatibility and warnings\nInitial public release. Existing development saves using independent_trade_tax are intended to stay compatible and start on Balanced policy defaults. Back up saves before trying on an established campaign. The suite deliberately changes market income, production costs, upkeep, stock and trade, so expect a substantial economic change. Adding mid-save is data/script based but has not been widely tested; removing mid-save is not recommended. No known conflicts, but balance with other economy overhauls has not been tested. The free camera and changed prices may alter the intended experience.\n\nCredits, source and permissions\nAuthor: XYX0122. Scripts and simple ability icons were created for this project. Starsector belongs to Fractal Softworks; Nexerelin and prv Starworks belong to their respective authors. Source is included in the archive. No license has been chosen for this initial release; please ask before redistributing or reusing the code or assets.\n\nAI use disclaimer\nAI coding assistance was used to help design and write the Java scripts, configuration, documentation and packaging, and generated the simple ability icons programmatically. The project was directed and tested by the author on a heavily modded Starsector installation. Please review the included source and report any problems in this thread.",
+  "descriptionHtml": "<span class=\"size-bigger\"><b>Freehold: Economy &amp; Command v1.0.0</b></span><br><i>A player-directed economy and command suite for Starsector.</i><br><br><b>Download</b><br><a href=\"https://gofile.io/d/NGKbhHBB\" rel=\"nofollow noopener\" target=\"_blank\">Freehold-1.0.0.zip - 75,756 bytes</a><br><br>SHA-256: <pre><code>6212844E5A0EE4339A838DA08DD4E3E8014875F80A781E9F66BE1789E355F4BD</code></pre><br>Full source, configuration files and assets are included in the ZIP under the Freehold folder.<br><br><b>Requirements and installation</b><br><ul><li>Starsector 0.98.5a-RC9.</li><li>Nexerelin, required for Fleet Recall.</li><li>prv Starworks is optional integration for PRV Sleeper Cell response.</li></ul><br>Extract the Freehold folder into Starsector/mods, enable Freehold: Economy &amp; Command v1.0.0, and restart Starsector. The internal mod ID is independent_trade_tax.<br><br><b>What it does</b><br><br><b>Player-directed economy</b><br>The clickable Economic Policy Board ability (gold chart icon) lets you choose a national doctrine - Free Trade, Balanced, Mercantilist or Domestic Fortress - and a directive for each player-owned colony: Balanced, Strategic Stockpile, Export Drive or Domestic Priority. These are real formula inputs, not cosmetic modifiers. They change export tariffs, importer discounts, smuggler premiums, local-demand offtake, production operating costs, import targets, export reserves, export access and demand-driven convoy volume. NPC markets keep the baseline terms.<br><br><b>Simulated Trade Ledger</b><br>An Intel ledger with lifetime income and spending, a previous-month operating statement, recent physical-economy transactions, and the current doctrine and colony directives.<br><br><b>Dynamic pricing and shipyards</b><br>Market ship and weapon prices respond to physical stock, economic stress and rarity tier. Selling uncommon, rare or legendary hulls pays a direct premium. Player-owned market fleet production pays credits and real materials, with hull-rarity cost multipliers.<br><br><b>Anti-Disruption Response</b><br>Click the shield-and-planet ability icon to respond to hostile planet-cell conditions actually present on your colonies. It handles vanilla Luddic Path Cells and prv Starworks Sleeper Cells, and additional condition-to-faction mappings can be added in config. Negotiate pays a fee based on colony size to remove the cell. Force removes it for no credit fee, lowers relations with the owning faction, and makes that faction divert existing real fleets from normal duties to retaliate. No ships are spawned. Ignore leaves vanilla sabotage and disruption untouched. Ordinary hostile fleets, patrols, blockades and invasions are not targeted.<br><br><b>Fleet Recall</b><br>A stateful red/green campaign ability button for player-owned Nexerelin Special Task Groups only. Red is inactive. Clicking turns it green and gives those groups Nexerelin native player-issued Follow Player orders. Clicking again returns them to normal task selection. Ordinary player-faction patrols and trade fleets and all foreign fleets are untouched.<br><br><b>Also included</b><br><ul><li>Free Camera in Combat: F8 toggles; WASD or arrows pan; mouse wheel zooms; Shift pans faster; Home recenters.</li><li>Vanilla system-map zoom reset on game load.</li></ul><br><b>Save compatibility and warnings</b><br>Initial public release. Existing development saves using independent_trade_tax are intended to stay compatible and start on Balanced policy defaults. Back up saves before trying on an established campaign. The suite deliberately changes market income, production costs, upkeep, stock and trade, so expect a substantial economic change. Adding mid-save is data/script based but has not been widely tested; removing mid-save is not recommended. No known conflicts, but balance with other economy overhauls has not been tested. The free camera and changed prices may alter the intended experience.<br><br><b>Credits, source and permissions</b><br>Author: XYX0122. Scripts and simple ability icons were created for this project. Starsector belongs to Fractal Softworks; Nexerelin and prv Starworks belong to their respective authors. Source is included in the archive. No license has been chosen for this initial release; please ask before redistributing or reusing the code or assets.<br><br><b>AI use disclaimer</b><br>AI coding assistance was used to help design and write the Java scripts, configuration, documentation and packaging, and generated the simple ability icons programmatically. The project was directed and tested by the author on a heavily modded Starsector installation. Please review the included source and report any problems in this thread.",
+  "descriptionIsGenerated": false,
+  "descriptionIsForumPost": true,
+  "aiDescription": "Adds a player-directed economy system with national doctrines and colony directives that affect market terms. Includes a simulated trade ledger, dynamic pricing for ships and weapons, and abilities to respond to hostile planet cells and recall Nexerelin task groups. Also provides a free camera toggle in combat and a vanilla system-map zoom reset.",
+  "saveCompat": {
+    "adding": {
+      "quote": "Adding mid-save is data/script based but has not been widely tested",
+      "answer": "depends"
+    },
+    "removing": {
+      "quote": "removing mid-save is not recommended",
+      "answer": "no"
+    }
+  },
+  "aiUse": {
+    "quote": "AI coding assistance was used to help design and write the Java scripts, configuration, documentation and packaging, and generated the simple ability icons programmatically.",
+    "usesAi": true,
+    "uses": [
+      {
+        "area": "code",
+        "how": "assisted"
+      },
+      {
+        "area": "icons",
+        "how": "generated"
+      }
+    ]
+  },
+  "rawCategories": [],
+  "gallery": [],
+  "downloads": [
+    {
+      "url": "https://gofile.io/d/NGKbhHBB",
+      "type": "direct",
+      "label": "Freehold-1.0.0.zip - 75,756 bytes",
+      "host": "gofile.io",
+      "needsAnotherStep": true
+    }
+  ],
+  "changelog": {},
+  "supportLinks": [],
+  "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=37001.0",
+  "releases": [],
+  "sameNameMods": [],
+  "addons": [],
+  "requirements": {
+    "required": [
+      {
+        "name": "Nexerelin",
+        "id": "nexerelin"
+      },
+      {
+        "name": "LazyLib",
+        "id": "lazylib",
+        "via": "Nexerelin"
+      },
+      {
+        "name": "MagicLib",
+        "id": "magiclib",
+        "via": "Nexerelin"
+      }
+    ],
+    "optional": [
+      {
+        "name": "prv Starworks",
+        "id": "prv-starworks"
+      }
+    ]
+  }
+}
