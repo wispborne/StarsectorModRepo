@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:09:20.611275Z",
+  "generatedAt": "2026-12-30T19:09:49.763633Z",
   "releases": [
     {
       "modId": "multiplayer",
@@ -22,6 +22,15 @@
       "newVersion": "1.1.0",
       "gameVersion": "0.98.5a",
       "changelogNotes": "Recompiled for 0.98.5a"
+    },
+    {
+      "modId": "library-of-ruina-portrait-pack",
+      "modName": "Library of Ruina Portrait Pack",
+      "seenOn": "2026-12-30",
+      "oldVersion": "1.1.1",
+      "newVersion": "1.1.2",
+      "gameVersion": "0.98.5a",
+      "changelogNotes": "Updated to work on 0.98.5a"
     },
     {
       "modId": "mikohime-unofficial-java-28-configurator",
@@ -103,14 +112,6 @@
       "changelogNotes": "Added Legion (II) and fixed some minor issues (2026/11/28)"
     },
     {
-      "modId": "adversary",
-      "modName": "Adversary",
-      "seenOn": "2026-12-26",
-      "oldVersion": "8.0.0",
-      "newVersion": "8.0.1",
-      "gameVersion": "0.98.5a"
-    },
-    {
       "modId": "warden-protocol",
       "modName": "Warden Protocol",
       "seenOn": "2026-12-26",
@@ -163,6 +164,27 @@
       "gameVersion": "0.98.5a"
     },
     {
+      "modId": "adversary",
+      "modName": "Adversary",
+      "seenOn": "2026-12-26",
+      "oldVersion": "8.0.0",
+      "newVersion": "8.0.1",
+      "gameVersion": "0.98.5a"
+    },
+    {
+      "modId": "the-invisible-hand",
+      "modName": "The Invisible Hand",
+      "seenOn": "2026-12-25",
+      "oldVersion": "2.2.0",
+      "newVersion": "2.3.0",
+      "gameVersion": "0.98.5a",
+      "changelogNotes": "New: optional black market trading per fleet for locally banned goods, plus a black market checkbox in procurement\n New: LTV-Economy support for auto-trade, procurement and colony stockpile deliveries\n New: 0.98.5a and Extended Mode support, with three rules that default to Extended only and can be forced on or off in settings: ports have to be visited before rare items show up in procurement (with wishlists that hide locked Codex entries), trade and logistics fleets can be intercepted in combat (with 20 FP courier escorts), and a monthly auto-trade operating fee\n New: normal-mode route insurance on loaded legs, with up to 65% off the risk portion if you bring combat escorts\n New: \"Hand over cargo...\" lets you load loot straight into a nearby task group without building a cache\n New: comm-relay delays for orders outside relay range, offline cache sealing, remote handover fees and rendezvous follow timers\n New: multi-stop pickups and reorder thresholds for standing transfers, \"Hide known hullmods\" filter, and idle route diagnostics plus estimated monthly net in intel\n Changed: auto-trade now deducts cargo cost on purchase and returns it on sale while profits stay monthly; shared cash pool with procurement; no free direct trade XP by default; shorter sale notices\n Changed: reworked route planning and mixed cargo packing, travel times from actual burn level, better multi-fleet coordination, and mid-trip destination switches\n Changed: Loot Dispatch cache materials scale with the square root of cargo space and cache lifetime counts cumulative ground time; cancelling procurement or transfers flies cargo back to storage\n Changed: target gameVersion set to 0.98.5a-RC10 (still built against 0.98a so both work)\n Fixed: 0.98.5a officer salary lookups, cross-system arrival mix-ups, military market legality and sell-price bugs, offloads into unauthorized storages, Nexerelin pulling waiting groups onto patrols, rendezvous \"Arrived at ...\" notice spam, early-campaign date bugs, and LTV background-update turnbacks",
+      "updateNote": {
+        "quote": "saves from any earlier version load in v2.3.0: fleets that were auto-trading keep trading, with their trade history, and cargo already in flight from 2.2.0 finishes under the old settlement rules. Settings saved in LunaLib are kept.",
+        "answer": "yes"
+      }
+    },
+    {
       "modId": "advanced-modifications",
       "modName": "Advanced Modifications",
       "seenOn": "2026-12-25",
@@ -184,50 +206,16 @@
       }
     },
     {
-      "modId": "the-invisible-hand",
-      "modName": "The Invisible Hand",
-      "seenOn": "2026-12-25",
-      "oldVersion": "2.2.0",
-      "newVersion": "2.3.0",
+      "modId": "wide-horizons",
+      "modName": "Wide Horizons",
+      "seenOn": "2026-12-24",
+      "oldVersion": "1.5.3",
+      "newVersion": "1.5.3a",
       "gameVersion": "0.98.5a",
-      "changelogNotes": "New: optional black market trading per fleet for locally banned goods, plus a black market checkbox in procurement\n New: LTV-Economy support for auto-trade, procurement and colony stockpile deliveries\n New: 0.98.5a and Extended Mode support, with three rules that default to Extended only and can be forced on or off in settings: ports have to be visited before rare items show up in procurement (with wishlists that hide locked Codex entries), trade and logistics fleets can be intercepted in combat (with 20 FP courier escorts), and a monthly auto-trade operating fee\n New: normal-mode route insurance on loaded legs, with up to 65% off the risk portion if you bring combat escorts\n New: \"Hand over cargo...\" lets you load loot straight into a nearby task group without building a cache\n New: comm-relay delays for orders outside relay range, offline cache sealing, remote handover fees and rendezvous follow timers\n New: multi-stop pickups and reorder thresholds for standing transfers, \"Hide known hullmods\" filter, and idle route diagnostics plus estimated monthly net in intel\n Changed: auto-trade now deducts cargo cost on purchase and returns it on sale while profits stay monthly; shared cash pool with procurement; no free direct trade XP by default; shorter sale notices\n Changed: reworked route planning and mixed cargo packing, travel times from actual burn level, better multi-fleet coordination, and mid-trip destination switches\n Changed: Loot Dispatch cache materials scale with the square root of cargo space and cache lifetime counts cumulative ground time; cancelling procurement or transfers flies cargo back to storage\n Changed: target gameVersion set to 0.98.5a-RC10 (still built against 0.98a so both work)\n Fixed: 0.98.5a officer salary lookups, cross-system arrival mix-ups, military market legality and sell-price bugs, offloads into unauthorized storages, Nexerelin pulling waiting groups onto patrols, rendezvous \"Arrived at ...\" notice spam, early-campaign date bugs, and LTV background-update turnbacks",
+      "changelogNotes": "Save compatible with 1.5.x\n\nModified:\n    The boss fight from Origo was also implemented dynamically.\n    Made the story's conclusion easier to understand and added more options for the HUB. (Thanks, Conrad1991)\n\nFixed:\n    The \"Rules\" dialog has been adjusted again to be correct for both versions of Starsector.\n\nNote:\n    I'm counting on your feedback to help me adjust the default settings for the current system sizes.",
       "updateNote": {
-        "quote": "saves from any earlier version load in v2.3.0: fleets that were auto-trading keep trading, with their trade history, and cargo already in flight from 2.2.0 finishes under the old settlement rules. Settings saved in LunaLib are kept.",
+        "quote": "Save compatible with 1.5.x",
         "answer": "yes"
-      }
-    },
-    {
-      "modId": "captains-crews-consciousness",
-      "modName": "Captains, Crews & Consciousness",
-      "seenOn": "2026-12-24",
-      "oldVersion": "0.83.0",
-      "newVersion": "0.84.0",
-      "gameVersion": "0.98.5a",
-      "changelogNotes": "Three new captain groups, AI personality overhaul, voice playback\n\n    New: three captain groups with ten new captains, taking the roster to 63. The Quiet Hours (Anouk Bisset, Oswald Nkrumah, Leonie Sokolov), The Unclaimed (Bridget Penrose, Felix Dumas, Dr Priya Deshmukh, Oksana Belov) and The Last Word (Beatrice Havelock, Rafael Montoya, Edith Farrow).\n    Groups: founding and joining conversations, and a team paintjob set that unlocks when a group forms (it also unlocks every member's own starting and upgrade paintjobs).\n    AI personalities: a much larger pool, with 488 portraits across the core types (at least five per temperament in each) and a look (female, male, robotic, animalistic or other) for every portrait. Remnant paintjobs are now earned through AI personalities: five finishes on eight hulls, plus matching Flare and Lux fighters.\n    AI personalities now prefer a ship class (frigate, destroyer, cruiser, capital, carrier or phase). After enough service on a ship of that class with every subroutine slot filled, the personality is attuned and gets that class's bonus on any ship of the class.\n    New AI core window: a button on the Fleet screen (top right of the ship tile) and next to the Command Crew box on the Refit screen opens a window with picture cards for the cores in cargo and the personalities of the chosen core. Install, swap or remove a personality or core from there.\n    Combat chatter: every captain now has 27 takes across the eight combat events, repeats are avoided, critical-hull warnings take priority, and dozens of lines were reworded. Captains whose ship is destroyed say a last, cut-off line.\n    New: AI personalities speak in combat from a line set for their temperament, with their own quirk lines. Each also has last words when their ship is destroyed.\n    New: optional voice acting through the separate CCC Voice Pack mod. CCC announces each spoken line and plays the pack's recordings for your side only, with \"Play captain voices\" and \"Voice volume\" settings in LunaLib. Captains do not talk over each other: deployment and victory lines queue, and overloaded, damaged, badly damaged and death lines are on their own layer that always plays.\n    Captains who join you now bring their minimum crew.\n    Fleet Command: fleet bases can use abandoned stations such as derelict terraforming platforms. Traders skip fuel stock runs the trip would use up, and buy fuel capacity when small tanks stop them stocking the base.\n    Hero upgrades accept any version of the donor hull."
-    },
-    {
-      "modId": "custom-autofit",
-      "modName": "Custom Autofit",
-      "seenOn": "2026-12-24",
-      "oldVersion": "1.4.6",
-      "newVersion": "1.4.7",
-      "gameVersion": "0.98.5a",
-      "changelogNotes": "Fixed Refit Apply sync. Builds now apply immediately and match the Live Build Preview to the credit.\n Mirrored left/right weapon symmetry placement.\n Smart Weapon Groups default to autofire ON for non-missile groups.\n Pixel-aligned Custom Autofit ... button with the B hotkey.\n Checked and fixed the UI at 100% / 125% / 150% scaling, plus cleaner preview panel spacing.\n Blocked mouse-move bleed-through so Refit tooltips behind the modal don't pop up.\n New shipyard engineer artwork.",
-      "updateNote": {
-        "quote": "Nothing changes in-game, and existing saves keep all of their saved hull recipes.",
-        "answer": "yes"
-      }
-    },
-    {
-      "modId": "missing-ships-mod",
-      "modName": "Missing Ships Mod",
-      "seenOn": "2026-12-24",
-      "oldVersion": "0.98.5",
-      "newVersion": "0.98.5a-RC10",
-      "gameVersion": "0.98.5a-RC9",
-      "updateNote": {
-        "quote": "Updates might not be save compatible; there is usually a note in the changelog post whether it it isnt.",
-        "answer": "depends"
       }
     },
     {
@@ -258,36 +246,44 @@
       "modId": "wide-horizons",
       "modName": "Wide Horizons",
       "seenOn": "2026-12-24",
-      "oldVersion": "1.5.3",
-      "newVersion": "1.5.3a",
-      "gameVersion": "0.98.5a",
-      "changelogNotes": "Save compatible with 1.5.x\n\nModified:\n    The boss fight from Origo was also implemented dynamically.\n    Made the story's conclusion easier to understand and added more options for the HUB. (Thanks, Conrad1991)\n\nFixed:\n    The \"Rules\" dialog has been adjusted again to be correct for both versions of Starsector.\n\nNote:\n    I'm counting on your feedback to help me adjust the default settings for the current system sizes.",
-      "updateNote": {
-        "quote": "Save compatible with 1.5.x",
-        "answer": "yes"
-      }
-    },
-    {
-      "modId": "wide-horizons",
-      "modName": "Wide Horizons",
-      "seenOn": "2026-12-24",
       "oldVersion": "1.5.2a",
       "newVersion": "1.5.3",
       "gameVersion": "0.98.5a",
       "changelogNotes": "Save compatible with 1.5.x\n\nModified:\n    The final boss fight has been rebalanced for larger mod fleets, and new abilities have been added.\n    The appearances have been completely revamped in terms of the story.\n    New content has been added.\n\nFixed:\n\nNote:\n    I'm counting on your feedback to help me adjust the default settings for the current system sizes."
     },
     {
-      "modId": "ore-refinery",
-      "modName": "Ore Refinery",
-      "seenOn": "2026-12-23",
-      "oldVersion": "1.0.2",
-      "newVersion": "1.0.5",
-      "gameVersion": "0.98.5a",
-      "changelogNotes": "Even more detailed Hotfix*\n   -Went though the superalloy script line by line and found/fixed more oopsies - Ty Nanoelite001 for informing me\n      - I have no more words for how ashamed I am that I released such a bug ridden (1.0.2) update - This *should* be the final fix",
+      "modId": "missing-ships-mod",
+      "modName": "Missing Ships Mod",
+      "seenOn": "2026-12-24",
+      "oldVersion": "0.98.5",
+      "newVersion": "0.98.5a-RC10",
+      "gameVersion": "0.98.5a-RC9",
       "updateNote": {
-        "quote": "Save game compatible",
+        "quote": "Updates might not be save compatible; there is usually a note in the changelog post whether it it isnt.",
+        "answer": "depends"
+      }
+    },
+    {
+      "modId": "custom-autofit",
+      "modName": "Custom Autofit",
+      "seenOn": "2026-12-24",
+      "oldVersion": "1.4.6",
+      "newVersion": "1.4.7",
+      "gameVersion": "0.98.5a",
+      "changelogNotes": "Fixed Refit Apply sync. Builds now apply immediately and match the Live Build Preview to the credit.\n Mirrored left/right weapon symmetry placement.\n Smart Weapon Groups default to autofire ON for non-missile groups.\n Pixel-aligned Custom Autofit ... button with the B hotkey.\n Checked and fixed the UI at 100% / 125% / 150% scaling, plus cleaner preview panel spacing.\n Blocked mouse-move bleed-through so Refit tooltips behind the modal don't pop up.\n New shipyard engineer artwork.",
+      "updateNote": {
+        "quote": "Nothing changes in-game, and existing saves keep all of their saved hull recipes.",
         "answer": "yes"
       }
+    },
+    {
+      "modId": "captains-crews-consciousness",
+      "modName": "Captains, Crews & Consciousness",
+      "seenOn": "2026-12-24",
+      "oldVersion": "0.83.0",
+      "newVersion": "0.84.0",
+      "gameVersion": "0.98.5a",
+      "changelogNotes": "Three new captain groups, AI personality overhaul, voice playback\n\n    New: three captain groups with ten new captains, taking the roster to 63. The Quiet Hours (Anouk Bisset, Oswald Nkrumah, Leonie Sokolov), The Unclaimed (Bridget Penrose, Felix Dumas, Dr Priya Deshmukh, Oksana Belov) and The Last Word (Beatrice Havelock, Rafael Montoya, Edith Farrow).\n    Groups: founding and joining conversations, and a team paintjob set that unlocks when a group forms (it also unlocks every member's own starting and upgrade paintjobs).\n    AI personalities: a much larger pool, with 488 portraits across the core types (at least five per temperament in each) and a look (female, male, robotic, animalistic or other) for every portrait. Remnant paintjobs are now earned through AI personalities: five finishes on eight hulls, plus matching Flare and Lux fighters.\n    AI personalities now prefer a ship class (frigate, destroyer, cruiser, capital, carrier or phase). After enough service on a ship of that class with every subroutine slot filled, the personality is attuned and gets that class's bonus on any ship of the class.\n    New AI core window: a button on the Fleet screen (top right of the ship tile) and next to the Command Crew box on the Refit screen opens a window with picture cards for the cores in cargo and the personalities of the chosen core. Install, swap or remove a personality or core from there.\n    Combat chatter: every captain now has 27 takes across the eight combat events, repeats are avoided, critical-hull warnings take priority, and dozens of lines were reworded. Captains whose ship is destroyed say a last, cut-off line.\n    New: AI personalities speak in combat from a line set for their temperament, with their own quirk lines. Each also has last words when their ship is destroyed.\n    New: optional voice acting through the separate CCC Voice Pack mod. CCC announces each spoken line and plays the pack's recordings for your side only, with \"Play captain voices\" and \"Voice volume\" settings in LunaLib. Captains do not talk over each other: deployment and victory lines queue, and overloaded, damaged, badly damaged and death lines are on their own layer that always plays.\n    Captains who join you now bring their minimum crew.\n    Fleet Command: fleet bases can use abandoned stations such as derelict terraforming platforms. Traders skip fuel stock runs the trip would use up, and buy fuel capacity when small tanks stop them stocking the base.\n    Hero upgrades accept any version of the donor hull."
     },
     {
       "modId": "ore-refinery",
@@ -312,6 +308,19 @@
       "changelogNotes": "Update to game version: 0.98.5a-RC9\n Mixed spelling error corrections and bug fixes\n Background code structure completely rewritten; this shouldn't change anything for the player, though"
     },
     {
+      "modId": "ore-refinery",
+      "modName": "Ore Refinery",
+      "seenOn": "2026-12-23",
+      "oldVersion": "1.0.2",
+      "newVersion": "1.0.5",
+      "gameVersion": "0.98.5a",
+      "changelogNotes": "Even more detailed Hotfix*\n   -Went though the superalloy script line by line and found/fixed more oopsies - Ty Nanoelite001 for informing me\n      - I have no more words for how ashamed I am that I released such a bug ridden (1.0.2) update - This *should* be the final fix",
+      "updateNote": {
+        "quote": "Save game compatible",
+        "answer": "yes"
+      }
+    },
+    {
       "modId": "oak-brotherhood",
       "modName": "Oak Brotherhood",
       "seenOn": "2026-12-23",
@@ -330,6 +339,15 @@
         "quote": "Save compatible with 1.2.1 and any earlier versions of this mod.",
         "answer": "yes"
       }
+    },
+    {
+      "modId": "wide-horizons",
+      "modName": "Wide Horizons",
+      "seenOn": "2026-12-22",
+      "oldVersion": "1.5.2",
+      "newVersion": "1.5.2a",
+      "gameVersion": "0.98.5a",
+      "changelogNotes": "Story systems have been adjusted in terms of balancing.\n    A mission was adjusted where certain points were unclear.\n    Terrain effects were fixed in terms of how they are displayed.\n    The final boss battle has been rebalanced and adjusted.\n    Many story missions have been adjusted to make the path to the objective more visible.\n\nFixed:\n    Boss battles have been adjusted in terms of special abilities.\n    The music for the final boss battle has been fixed.\n\nNote:\n    I'm counting on your feedback to help me adjust the default settings for the current system sizes."
     },
     {
       "modId": "night-at-derinkuyu",
@@ -351,15 +369,6 @@
         "quote": "Save compatible with v1.11.x (new game recommended for Acheron economy & population updates)",
         "answer": "depends"
       }
-    },
-    {
-      "modId": "wide-horizons",
-      "modName": "Wide Horizons",
-      "seenOn": "2026-12-22",
-      "oldVersion": "1.5.2",
-      "newVersion": "1.5.2a",
-      "gameVersion": "0.98.5a",
-      "changelogNotes": "Story systems have been adjusted in terms of balancing.\n    A mission was adjusted where certain points were unclear.\n    Terrain effects were fixed in terms of how they are displayed.\n    The final boss battle has been rebalanced and adjusted.\n    Many story missions have been adjusted to make the path to the objective more visible.\n\nFixed:\n    Boss battles have been adjusted in terms of special abilities.\n    The music for the final boss battle has been fixed.\n\nNote:\n    I'm counting on your feedback to help me adjust the default settings for the current system sizes."
     },
     {
       "modId": "refit-filters",
@@ -444,6 +453,18 @@
       }
     },
     {
+      "modId": "industrial-evolution",
+      "modName": "Industrial.Evolution",
+      "seenOn": "2026-12-17",
+      "oldVersion": "5.1.c",
+      "newVersion": "5.1.d",
+      "gameVersion": "0.98.5a",
+      "updateNote": {
+        "quote": "Save compatible with 5.1",
+        "answer": "yes"
+      }
+    },
+    {
       "modId": "the-abyssal-war",
       "modName": "The Abyssal War",
       "seenOn": "2026-12-17",
@@ -453,18 +474,6 @@
       "changelogNotes": "Hives live on their supply lines now: a blockade or a broken port cuts them, and your fleets and the factions' bomb, raid and land on whole systems. Saves from 0.9 carry on.",
       "updateNote": {
         "quote": "Saves from 0.9 carry on.",
-        "answer": "yes"
-      }
-    },
-    {
-      "modId": "industrial-evolution",
-      "modName": "Industrial.Evolution",
-      "seenOn": "2026-12-17",
-      "oldVersion": "5.1.c",
-      "newVersion": "5.1.d",
-      "gameVersion": "0.98.5a",
-      "updateNote": {
-        "quote": "Save compatible with 5.1",
         "answer": "yes"
       }
     },
@@ -490,19 +499,19 @@
       }
     },
     {
-      "modId": "terraforming-made-easy",
-      "modName": "Terraforming Made Easy",
-      "seenOn": "2026-12-15",
-      "oldVersion": "2.10.6",
-      "newVersion": "2.10.15",
-      "gameVersion": "0.98.5a"
-    },
-    {
       "modId": "fast-rendering",
       "modName": "Fast Rendering",
       "seenOn": "2026-12-15",
       "oldVersion": "1.0.9",
       "newVersion": "1.0.10",
+      "gameVersion": "0.98.5a"
+    },
+    {
+      "modId": "terraforming-made-easy",
+      "modName": "Terraforming Made Easy",
+      "seenOn": "2026-12-15",
+      "oldVersion": "2.10.6",
+      "newVersion": "2.10.15",
       "gameVersion": "0.98.5a"
     },
     {
@@ -515,6 +524,14 @@
       "changelogNotes": "-Added a new ship, The Bloodskipper: A mash up of the mudskipper mk2, buffalo mk2 and Shepherd that acts as a destroyer sized combat capable salvage hauler\n      -Note: The base image (modified by me) and name of the Bloodskipper were provided by IntoCombat on Spiral Arms II - TY for the submission and inspiration\n   -Added a new weapon, The mining laser(p): Longer range but uses more energy and has a darker glow - A request from some users that find the standard too flashy\n   -Replaced all instances of the standard mining laser used on PUP ships and wings with the new (p) version - The Dory was the main complaint and this should fix that\n   -Phase Venture(p): added two built-in side facing pirate mining lasers - For increased PD coverage\n   -Added a new line of torpedoes, the Mallet: A Hammer analog (Double, Single, Pod (medium) and Rack (large)) with shorter engagement, poor guidance and pirate flair\n   -Added all the new weapons to the \"pirates\" tag so it will show up on standard pirate ships as well as their markets\n   -Replaced the Vanilla Hammer torpedoes used on PUP ships and wings with the corresponding Mallet variant\n   -Added the new ship to the \"All Ships Image\" posted on the forum page and discord post (top right if interested)\n   -Updated the mod info to reflect 0.98.5a-RC10 compatibility"
     },
     {
+      "modId": "industrial-evolution",
+      "modName": "Industrial.Evolution",
+      "seenOn": "2026-12-13",
+      "oldVersion": "5.1.a",
+      "newVersion": "5.1.c",
+      "gameVersion": "0.98.5a"
+    },
+    {
       "modId": "the-invisible-hand",
       "modName": "The Invisible Hand",
       "seenOn": "2026-12-13",
@@ -522,14 +539,6 @@
       "newVersion": "2.0.0",
       "gameVersion": "0.98a",
       "changelogNotes": "Rewrite of the whole mod. Saves from v0.1.0 to v1.0.2 load as they are.\n New: Loot Dispatch ability, which sells your loot at a market or hauls it to one of your storages\n New: \"Auto-trade, starting from a market...\" order\n New: fleets that find no route for 10 days move to a busier area\n New: on/off toggle for every notification type; weekly report covering all trade fleets\n New: fuel trading, commodity and market blacklists, more details in the fleet's intel entry\n New: Chinese translation (separate download)\n Fixed: fleets only traded from surplus to shortage, so they found almost nothing in a stable sector; they now also trade on price differences\n Fixed: the minimum profit per day setting had no effect\n Fixed: fleets tried to trade goods that are illegal at a market\n Fixed: a fleet carrying cargo that could only be sold at a loss could keep changing its destination\n Fixed: the intel entry disappeared unless it was marked important\n Fixed: stopping auto-trade left the task group flying to \"Unknown\" for 99999 days\n Fixed: offloading sold the fleet's crew and marines\n Fixed: fleets could wait forever for the shared trade budget"
-    },
-    {
-      "modId": "industrial-evolution",
-      "modName": "Industrial.Evolution",
-      "seenOn": "2026-12-13",
-      "oldVersion": "5.1.a",
-      "newVersion": "5.1.c",
-      "gameVersion": "0.98.5a"
     },
     {
       "modId": "refit-inspector",
@@ -552,6 +561,14 @@
       }
     },
     {
+      "modId": "seed-reporter",
+      "modName": "SEED Reporter",
+      "seenOn": "2026-12-12",
+      "oldVersion": "2.2.0",
+      "newVersion": "2.3.0",
+      "gameVersion": "0.98.5a"
+    },
+    {
       "modId": "captains-crews-consciousness",
       "modName": "Captains, Crews & Consciousness",
       "seenOn": "2026-12-12",
@@ -559,14 +576,6 @@
       "newVersion": "0.83.0",
       "gameVersion": "0.98.5a",
       "changelogNotes": "Recruitment Intel entries, mission marker artwork, tab rename\n\n    New: every captain recruitment mission now has its own \"Recruitment - \" Intel entry, listed on the Intel map and under Fleet management. It shows progress, what to do next, the opposition fleet and its ships, and a Show on map button that points at the next stage or meeting point. The entry ends itself when the captain is recruited.\n    New mission marker artwork: six site sprites (rendezvous beacon, survey probe, listening post, supply depot, cargo cache, rescue wreck), drawn in the sector at twice the previous size, with brighter icons on the map. Each objective uses the sprite that fits its mission.\n    The Command Crew Intel tabs are now Fleet & crew, Officer roster, Missions and AI personalities. In-game text that mentioned the old names now uses the new ones.\n    Job-done text (Intel list, mission details and the update popup) now names the bar where the captain waits, and no longer suggests recruiting through the Intel entry. The Intel Contact button now appears only while a job is on offer.\n    Captains who are physically with you when their mission ends are recruited straight away through their conversation.\n    Eight captains are now steady instead of cautious or timid: Hana Imani, Amara Sayegh, Dr. Elian Vey, Dr. Nadiya Sol, Petra Korr, Mei Arakawa, Dr. Ivo Reznik and Cmdr. Gideon Shaw. Saves are updated once. Wiki openings now read Careful or Nervous where they said Cautious or Timid.\n    Fixed a double Leave conversation press on Intel contacts."
-    },
-    {
-      "modId": "seed-reporter",
-      "modName": "SEED Reporter",
-      "seenOn": "2026-12-12",
-      "oldVersion": "2.2.0",
-      "newVersion": "2.3.0",
-      "gameVersion": "0.98.5a"
     },
     {
       "modId": "rogue-planets",
@@ -582,15 +591,6 @@
       }
     },
     {
-      "modId": "luddic-path-retrofitting",
-      "modName": "Luddic Retrofitting",
-      "seenOn": "2026-12-11",
-      "oldVersion": "0.5.3",
-      "newVersion": "0.5.4",
-      "gameVersion": "0.98.5a",
-      "changelogNotes": "Updated for 0.98.5a-RC10"
-    },
-    {
       "modId": "pre-battle-deployment-orders",
       "modName": "Pre-battle Deployment Orders",
       "seenOn": "2026-12-11",
@@ -598,6 +598,15 @@
       "newVersion": "1.4.1",
       "gameVersion": "0.98.5a",
       "changelogNotes": "updated for 0.98.5a-RC10"
+    },
+    {
+      "modId": "luddic-path-retrofitting",
+      "modName": "Luddic Retrofitting",
+      "seenOn": "2026-12-11",
+      "oldVersion": "0.5.3",
+      "newVersion": "0.5.4",
+      "gameVersion": "0.98.5a",
+      "changelogNotes": "Updated for 0.98.5a-RC10"
     },
     {
       "modId": "refit-inspector",
