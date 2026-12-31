@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-30T19:09:49.763633Z",
+  "generatedAt": "2026-12-31T07:09:21.015278Z",
   "listing": {
     "id": "xcore-multi-core-cpu-support",
-    "name": "xCORE Multi-Core CPU Support",
+    "gameModId": "xcore",
+    "name": "xCORE Multi-Core CPU and CUDA Support",
     "authors": [
       "mordzerat"
     ],
@@ -12,17 +13,25 @@
       "forum"
     ],
     "gameVersion": "0.98.5a",
-    "summary": "Runs Starsector 0.98.5a-RC10 ship and fighter AI on several CPU cores for smoother large battles. Standalone mod, automatic thread count.",
+    "modVersion": "2.2.6",
+    "summary": "Starsector runs much of its simulation on a single CPU thread. Meanwhile, you probably have several CPU cores and a powerful GPU sitting around with spare computing capacity.",
     "summaryIsGenerated": false,
-    "aiSummary": "Runs ship and fighter AI on several CPU cores for smoother large battles.",
-    "hasDirectDownload": false,
-    "downloadCount": 0,
+    "aiSummary": "Distributes simulation calculations across multiple CPU threads and NVIDIA CUDA cores to improve performance.",
+    "saveCompat": {
+      "adding": {
+        "answer": "yes"
+      }
+    },
+    "hasDirectDownload": true,
+    "bestDownload": {
+      "url": "https://github.com/mordzerat/xCORE/archive/498a2e0ff3eb1ae6e2d5bd27cc496d8845ef10eb.zip",
+      "type": "direct",
+      "needsAnotherStep": false
+    },
+    "downloadCount": 1,
     "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=37050.0",
     "sourceIsPublic": true,
     "isWorkInProgress": false,
-    "nicknames": [
-      "XCORE"
-    ],
     "usesAi": true,
     "aiUses": [
       {
@@ -32,13 +41,23 @@
     ],
     "addedOn": "2026-12-30"
   },
-  "description": "AI use disclaimer : this mod uses AI EVERYWHERE and FOR EVERYTHING.\nIf I could think it and AI just plucks it out of my mind, I would of done it.\nAI model used : ALL of them, mostly QWEN4-35b-A3B UD-Q8_K_XL\n\nXCORE Github\nXCORE Github Recommended Mods\n\nRuns Starsector 0.98.5a-RC10 ship and fighter AI on several CPU cores for smoother large battles. Standalone mod, automatic thread count.\n\nRecommended with xCORE\n\nxCORE works on its own. These speed up other parts of the game, and it has been tested together with all three:\n\nMikohime   Runs the game on a newer Java with tuned settings\nFast Rendering (FR)   Drawing, which xCORE leaves alone\nVRAM Optimizer   Uses less graphics memory, which matters with many mods\n\nThey are made by other people. Follow the install steps on their own pages, and pick downloads for your Starsector version.\n\nThis mod gets updated when I play, which may be 1 year+ sometimes.",
-  "descriptionHtml": "<blockquote>AI use disclaimer : this mod uses AI EVERYWHERE and FOR EVERYTHING. <br>If I could think it and AI just plucks it out of my mind, I would of done it. <br>AI model used : ALL of them, mostly <a href=\"http://unsloth/Qwen4-35B-A3B-GGUF\" rel=\"nofollow noopener\" target=\"_blank\">QWEN4-35b-A3B UD-Q8_K_XL</a></blockquote><br><a href=\"https://github.com/mordzerat/xCORE\" rel=\"nofollow noopener\" target=\"_blank\">XCORE Github</a><br><a href=\"https://github.com/mordzerat/xCORE#recommended-with-xcore\" rel=\"nofollow noopener\" target=\"_blank\">XCORE Github Recommended Mods</a><br><br>Runs Starsector 0.98.5a-RC10 ship and fighter AI on several CPU cores for smoother large battles. Standalone mod, automatic thread count.<br><br>Recommended with xCORE<br><br>xCORE works on its own. These speed up other parts of the game, and it has been tested together with all three:<br><ul><li><a href=\"https://github.com/GaiusCassiusL/Starsector_Mikohime-Unofficial-Java28-Configurator\" rel=\"nofollow noopener\" target=\"_blank\">Mikohime</a>   Runs the game on a newer Java with tuned settings</li><li><a href=\"https://github.com/cyrrp/starsector-render\" rel=\"nofollow noopener\" target=\"_blank\">Fast Rendering (FR)</a>   Drawing, which xCORE leaves alone</li><li><a href=\"https://github.com/DeCEll-1/VramOptimizer\" rel=\"nofollow noopener\" target=\"_blank\">VRAM Optimizer</a>   Uses less graphics memory, which matters with many mods</li></ul><br>They are made by other people. Follow the install steps on their own pages, and pick downloads for your Starsector version.<br><br>This mod gets updated when I play, which may be 1 year+ sometimes.",
+  "description": "AI use disclaimer\n\nThis mod uses AI EVERYWHERE and FOR EVERYTHING.\nIf I could just think it and have AI pluck it straight out of my mind, I would've done that too.\n\nAI models used? ALL of them, mostly QWEN4-35B-A3B UD-Q8_K_XL\n\nxCORE 2.2.6\nMulticore CPU and GPU acceleration for Starsector\n\nStarsector 0.98.5a-RC10 | Java 28\n\nDOWNLOAD xCORE 2.2.6\n\nGitHub | Recommended Mods | Supported Mod Optimisations\n\nWhat does xCORE do?\n\nStarsector runs much of its simulation on a single CPU thread. Meanwhile, you probably have several CPU cores and a powerful GPU sitting around with spare computing capacity.\n\nxCORE takes calculations that can safely run in parallel and distributes them across your available CPU threads and, where beneficial, your GPU.\n\nThe goal is smoother large battles, faster campaign calculations and better performance in heavily modded games.\n\nStandalone. Automatic configuration. No Prepatcher required.\n\nCombat optimisations\n\nMultithreaded ship and fighter AI.\nParallel automatic weapon targeting.\nCombat grids for ships, fighters, missiles, asteroids and other objects.\nWeapon range checks and nearby target searches.\nAutomatic CPU thread tuning during battles.\n\nCampaign optimisations\n\nFleet sensor and detection calculations.\nPlanetary and other circular orbit calculations.\nMarket production, consumption and trade share calculations.\nSector map object selection and distance calculations.\nNearby fleet, market and star system searches.\nComm relay distance calculations.\nSkipping unnecessary fleet comparisons, jump point checks and empty memory updates.\n\nGPU acceleration\n\nHave an NVIDIA GPU? xCORE can use its CUDA cores for supported calculations in both campaign and combat.\n\nTransferring work to the GPU takes time. Sometimes the CPU can finish the calculation before the GPU even gets started.\n\nxCORE automatically measures both approaches and learns which is faster on your machine for each calculation type and workload size.\n\nAutomatically distributes suitable work between CPU and GPU.\nAccounts for the cost of transferring data to and from the GPU.\nContinues learning and adapting during gameplay.\nRemembers what it learned between game launches.\nFalls back to the CPU when the GPU is busy or unavailable.\n\nYour individual performance profile is stored inside the mod's profiles folder.\n\nCUDA acceleration requires a compatible NVIDIA GPU, driver and Java native access. No CUDA Toolkit installation is required.\n\nAMD and Intel GPU users can still use the multicore CPU optimisations.\n\nHow many CPU cores does it use?\n\nAs many as it can use effectively.\n\nAs of 2.2.6, combat AI starts with 50% of your available logical CPU threads, rounded up, and automatically adjusts during gameplay.\n\n4 cores / 8 threads — starts at 4, up to 8.\n6 cores / 12 threads — starts at 6, up to 12.\n8 cores / 16 threads — starts at 8, up to 16.\n12 cores / 24 threads — starts at 12, up to 24.\n16 cores / 32 threads — starts at 16, up to 32.\n\nCampaign and other supported mathematical calculations have access to the full CPU thread budget from launch.\n\nEverything is automatic. You can manually configure it if you prefer.\n\nMod optimisations\n\nxCORE also includes specific optimisations for supported versions of other mods, including:\n\nAshes of the Domain (supported unofficial forks of Kaysaar's mods)\nIndustrial Evolution\nExiled Sector\nRandom Assortment of Things\nUnderworld\nLazyLib\nShip/Weapon Pack\nAnd others.\n\nThe additional mod integrations cover 226 optimisation points across 150 classes in 18 projects.\n\nFull list of supported mod optimisations\n\nMod authors can also use the xCORE Jobs API to offload their own calculations to background CPU workers.\n\nRecommended with xCORE\n\nxCORE has been tested alongside all three.\n\nMikohime — Runs the game on Java 28 with tuned settings.\nFast Rendering (FR) — Improves rendering performance.\nVRAM Optimizer — Reduces graphics memory usage, particularly useful with large mod lists.\n\nThese are made by other people. Follow the installation instructions on their respective pages and pick downloads for your Starsector version.\n\nInstallation\n\nMake sure you are running Java 28.\nDownload and extract the ZIP.\nRename the extracted folder to xCORE and place it inside your mods folder.\nCheck that you have mods/xCORE/mod_info.json.\nEnable xCORE in the launcher.\nPlay the game.\n\nExisting saves do not require conversion.\n\nWhen updating, keep your profiles folder so xCORE remembers what it learned about your machine.\n\nIf you are carrying over settings from an older version, set xcoreThreads to -1 to enable automatic CPU tuning.\n\nWill this improve my FPS?\n\nThat depends on your hardware, mods, battle size and what's currently slowing down your game.\n\nThe more calculations that can be grouped together and processed in parallel, the more opportunity xCORE has to help.\n\nDon't expect every CPU thread or your GPU to constantly sit at 100% utilisation. Sometimes using fewer threads is faster.\n\nCredits\n\nThanks to Oddisz for contributing improvements to combat worker safety and adaptive CPU thread tuning.\n\nBug reports, feedback and contributions are welcome.\n\nI update this mod when I play Starsector, which sometimes means a year or more between updates.",
+  "descriptionHtml": "<blockquote><b>AI use disclaimer</b><br><br>This mod uses AI EVERYWHERE and FOR EVERYTHING.<br>If I could just think it and have AI pluck it straight out of my mind, I would've done that too.<br><br>AI models used? ALL of them, mostly <a href=\"https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF\" rel=\"nofollow noopener\" target=\"_blank\">QWEN4-35B-A3B UD-Q8_K_XL</a></blockquote><br><div class=\"align-center\"><span class=\"size-biggest\"><b>xCORE 2.2.6</b></span><br><span class=\"size-big\">Multicore CPU and GPU acceleration for Starsector</span><br><br><b>Starsector 0.98.5a-RC10 | Java 28</b><br><br><a href=\"https://github.com/mordzerat/xCORE/archive/498a2e0ff3eb1ae6e2d5bd27cc496d8845ef10eb.zip\" rel=\"nofollow noopener\" target=\"_blank\"><span class=\"size-bigger\"><b>DOWNLOAD xCORE 2.2.6</b></span></a><br><br><a href=\"https://github.com/mordzerat/xCORE\" rel=\"nofollow noopener\" target=\"_blank\">GitHub</a> | <a href=\"https://github.com/mordzerat/xCORE#recommended-with-xcore\" rel=\"nofollow noopener\" target=\"_blank\">Recommended Mods</a> | <a href=\"https://github.com/mordzerat/xCORE/blob/main/docs/MODS.md\" rel=\"nofollow noopener\" target=\"_blank\">Supported Mod Optimisations</a></div><br><hr><br><span class=\"size-bigger\"><b>What does xCORE do?</b></span><br><br>Starsector runs much of its simulation on a single CPU thread. Meanwhile, you probably have several CPU cores and a powerful GPU sitting around with spare computing capacity.<br><br>xCORE takes calculations that can safely run in parallel and distributes them across your available CPU threads and, where beneficial, your GPU.<br><br>The goal is smoother large battles, faster campaign calculations and better performance in heavily modded games.<br><br>Standalone. Automatic configuration. No Prepatcher required.<br><br><span class=\"size-bigger\"><b>Combat optimisations</b></span><br><br><ul><li>Multithreaded ship and fighter AI.</li><li>Parallel automatic weapon targeting.</li><li>Combat grids for ships, fighters, missiles, asteroids and other objects.</li><li>Weapon range checks and nearby target searches.</li><li>Automatic CPU thread tuning during battles.</li></ul><br><span class=\"size-bigger\"><b>Campaign optimisations</b></span><br><br><ul><li>Fleet sensor and detection calculations.</li><li>Planetary and other circular orbit calculations.</li><li>Market production, consumption and trade share calculations.</li><li>Sector map object selection and distance calculations.</li><li>Nearby fleet, market and star system searches.</li><li>Comm relay distance calculations.</li><li>Skipping unnecessary fleet comparisons, jump point checks and empty memory updates.</li></ul><br><span class=\"size-bigger\"><b>GPU acceleration</b></span><br><br>Have an NVIDIA GPU? xCORE can use its CUDA cores for supported calculations in both campaign and combat.<br><br>Transferring work to the GPU takes time. Sometimes the CPU can finish the calculation before the GPU even gets started.<br><br>xCORE automatically measures both approaches and learns which is faster on your machine for each calculation type and workload size.<br><br><ul><li>Automatically distributes suitable work between CPU and GPU.</li><li>Accounts for the cost of transferring data to and from the GPU.</li><li>Continues learning and adapting during gameplay.</li><li>Remembers what it learned between game launches.</li><li>Falls back to the CPU when the GPU is busy or unavailable.</li></ul><br>Your individual performance profile is stored inside the mod's profiles folder.<br><br>CUDA acceleration requires a compatible NVIDIA GPU, driver and Java native access. No CUDA Toolkit installation is required.<br><br>AMD and Intel GPU users can still use the multicore CPU optimisations.<br><br><span class=\"size-bigger\"><b>How many CPU cores does it use?</b></span><br><br>As many as it can use effectively.<br><br>As of 2.2.6, combat AI starts with 50% of your available logical CPU threads, rounded up, and automatically adjusts during gameplay.<br><br><ul><li>4 cores / 8 threads — starts at 4, up to 8.</li><li>6 cores / 12 threads — starts at 6, up to 12.</li><li>8 cores / 16 threads — starts at 8, up to 16.</li><li>12 cores / 24 threads — starts at 12, up to 24.</li><li>16 cores / 32 threads — starts at 16, up to 32.</li></ul><br>Campaign and other supported mathematical calculations have access to the full CPU thread budget from launch.<br><br>Everything is automatic. You can manually configure it if you prefer.<br><br><span class=\"size-bigger\"><b>Mod optimisations</b></span><br><br>xCORE also includes specific optimisations for supported versions of other mods, including:<br><br><ul><li>Ashes of the Domain (supported unofficial forks of Kaysaar's mods)</li><li>Industrial Evolution</li><li>Exiled Sector</li><li>Random Assortment of Things</li><li>Underworld</li><li>LazyLib</li><li>Ship/Weapon Pack</li><li>And others.</li></ul><br>The additional mod integrations cover 226 optimisation points across 150 classes in 18 projects.<br><br><a href=\"https://github.com/mordzerat/xCORE/blob/main/docs/MODS.md\" rel=\"nofollow noopener\" target=\"_blank\">Full list of supported mod optimisations</a><br><br>Mod authors can also use the <a href=\"https://github.com/mordzerat/xCORE/blob/main/docs/JOBS.md\" rel=\"nofollow noopener\" target=\"_blank\">xCORE Jobs API</a> to offload their own calculations to background CPU workers.<br><br><span class=\"size-bigger\"><b>Recommended with xCORE</b></span><br><br>xCORE has been tested alongside all three.<br><br><ul><li><a href=\"https://github.com/GaiusCassiusL/Starsector_Mikohime-Unofficial-Java28-Configurator\" rel=\"nofollow noopener\" target=\"_blank\">Mikohime</a> — Runs the game on Java 28 with tuned settings.</li><li><a href=\"https://github.com/cyrrp/starsector-render\" rel=\"nofollow noopener\" target=\"_blank\">Fast Rendering (FR)</a> — Improves rendering performance.</li><li><a href=\"https://github.com/DeCEll-1/VramOptimizer\" rel=\"nofollow noopener\" target=\"_blank\">VRAM Optimizer</a> — Reduces graphics memory usage, particularly useful with large mod lists.</li></ul><br>These are made by other people. Follow the installation instructions on their respective pages and pick downloads for your Starsector version.<br><br><span class=\"size-bigger\"><b>Installation</b></span><br><br><ul><li>Make sure you are running Java 28.</li><li>Download and extract the ZIP.</li><li>Rename the extracted folder to xCORE and place it inside your mods folder.</li><li>Check that you have mods/xCORE/mod_info.json.</li><li>Enable xCORE in the launcher.</li><li>Play the game.</li></ul><br>Existing saves do not require conversion.<br><br>When updating, keep your profiles folder so xCORE remembers what it learned about your machine.<br><br>If you are carrying over settings from an older version, set xcoreThreads to -1 to enable automatic CPU tuning.<br><br><span class=\"size-bigger\"><b>Will this improve my FPS?</b></span><br><br>That depends on your hardware, mods, battle size and what's currently slowing down your game.<br><br>The more calculations that can be grouped together and processed in parallel, the more opportunity xCORE has to help.<br><br>Don't expect every CPU thread or your GPU to constantly sit at 100% utilisation. Sometimes using fewer threads is faster.<br><br><span class=\"size-bigger\"><b>Credits</b></span><br><br>Thanks to <a href=\"https://github.com/andrzejsokolowski\" rel=\"nofollow noopener\" target=\"_blank\">Oddisz</a> for contributing improvements to combat worker safety and adaptive CPU thread tuning.<br><br>Bug reports, feedback and contributions are welcome.<br><br><hr><br>I update this mod when I play Starsector, which sometimes means a year or more between updates.",
   "descriptionIsGenerated": false,
   "descriptionIsForumPost": true,
-  "aiDescription": "Runs ship and fighter AI on several CPU cores for smoother large battles. It is a standalone mod with automatic thread count.",
+  "aiDescription": "Multithreads ship and fighter AI, weapon targeting, and campaign calculations. Automatically tunes thread usage and GPU acceleration based on hardware performance. Includes specific optimizations for various popular mods.",
+  "saveCompat": {
+    "adding": {
+      "quote": "Existing saves do not require conversion.",
+      "answer": "yes"
+    },
+    "latestUpdateNote": {
+      "quote": "When updating, keep your profiles folder so xCORE remembers what it learned about your machine.",
+      "answer": "depends"
+    }
+  },
   "aiUse": {
-    "quote": "this mod uses AI EVERYWHERE and FOR EVERYTHING.\nIf I could think it and AI just plucks it out of my mind, I would of done it.\nAI model used : ALL of them, mostly QWEN4-35b-A3B UD-Q8_K_XL",
+    "quote": "This mod uses AI EVERYWHERE and FOR EVERYTHING.\nIf I could just think it and have AI pluck it straight out of my mind, I would've done that too.\nAI models used? ALL of them, mostly QWEN4-35B-A3B UD-Q8_K_XL",
     "usesAi": true,
     "uses": [
       {
@@ -47,17 +66,42 @@
       }
     ],
     "tools": [
-      "QWEN4-35b-A3B UD-Q8_K_XL"
+      "QWEN4-35B-A3B UD-Q8_K_XL"
     ]
   },
   "rawCategories": [],
   "gallery": [],
-  "downloads": [],
+  "downloads": [
+    {
+      "url": "https://github.com/mordzerat/xCORE/archive/498a2e0ff3eb1ae6e2d5bd27cc496d8845ef10eb.zip",
+      "directUrl": "https://github.com/mordzerat/xCORE/archive/498a2e0ff3eb1ae6e2d5bd27cc496d8845ef10eb.zip",
+      "fileName": "498a2e0ff3eb1ae6e2d5bd27cc496d8845ef10eb.zip",
+      "type": "direct",
+      "label": "DOWNLOAD xCORE 2.2.6",
+      "host": "GitHub",
+      "needsAnotherStep": false
+    }
+  ],
   "changelog": {},
   "sourceCodeUrl": "https://github.com/mordzerat/xCORE",
   "supportLinks": [],
   "forumUrl": "https://fractalsoftworks.com/forum/index.php?topic=37050.0",
   "releases": [],
   "sameNameMods": [],
-  "addons": []
+  "addons": [],
+  "requirements": {
+    "optional": [
+      {
+        "name": "Java 24 [Mikohime 27] [Win/Linux]",
+        "id": "java-24-mikohime-27-win-linux"
+      },
+      {
+        "name": "Fast Rendering (FR)"
+      },
+      {
+        "name": "VRAM Optimizer",
+        "id": "vram-optimizer"
+      }
+    ]
+  }
 }
